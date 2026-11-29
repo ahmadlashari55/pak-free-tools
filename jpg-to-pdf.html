@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JPG to PDF Converter Free Online — A4, No Sign-Up</title>
+<meta name="description" content="Convert JPG to PDF free in your browser. Combine multiple JPGs into one A4 PDF — CNIC front and back on one page. No sign-up, no upload, works on mobile.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/jpg-to-pdf.html">
+<meta property="og:title" content="JPG to PDF Converter Free Online — A4, No Sign-Up">
+<meta property="og:description" content="Convert JPG to PDF free in your browser. Combine multiple JPGs into one A4 PDF — CNIC front and back on one page. No sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/jpg-to-pdf.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JPG to PDF Converter","url":"https://ahmadlashari55.github.io/pak-free-tools/jpg-to-pdf.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I convert JPG to PDF for free?","acceptedAnswer":{"@type":"Answer","text":"Choose one or more JPG photos on this page and press 'Convert to PDF'. The tool fits each photo on an A4 page and makes a single PDF in your browser, which you can download with one tap. There is no sign-up, no payment and no limit on how many photos you convert. It works on mobile and computer, and your photos never leave your device."}},{"@type":"Question","name":"Can I put my CNIC front and back on one PDF page?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tick the CNIC preset, then choose the front photo first and the back photo second. The tool places the front on the top half of one A4 page and the back on the bottom half, so both sides are in a single one-page PDF. This is exactly what most Pakistani bank, admission and job forms ask for, and it avoids the common rejection for sending two separate files."}},{"@type":"Question","name":"How many JPGs can I convert into one PDF?","acceptedAnswer":{"@type":"Answer","text":"You can choose as many JPG photos as you like, and each one normally becomes one A4 page in the same PDF. With the CNIC preset, the first two photos share one page and the rest become one page each. Very large photos can make a big PDF, so compress them first with our image compressor if the form has a size limit."}},{"@type":"Question","name":"Is my photo uploaded to any server?","acceptedAnswer":{"@type":"Answer","text":"No. The PDF is made in your own browser with the jsPDF library, and your photos never leave your device. There is no sign-up and nothing is stored on our side. The only outside file is the jsPDF library itself, which loads from a public CDN so the tool can run — your photos are not sent to that CDN or anywhere else."}},{"@type":"Question","name":"What if the PDF does not download or the page shows an error?","acceptedAnswer":{"@type":"Answer","text":"That usually means the jsPDF library did not load, because the internet was off or the CDN was blocked. This tool will tell you clearly instead of giving a fake download. Turn the internet on, refresh the page and try again. As an alternative, open the photos in your browser, press Ctrl+P, choose 'Save as PDF' and select A4 size."}},{"@type":"Question","name":"Can I convert JPG to PDF on my mobile phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open this page in your phone's browser, tap 'Choose File' and pick photos from your gallery or take new ones. Press Convert to PDF, then download the file to your phone's Downloads folder. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or pay anything."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to convert JPG to PDF","step":[{"@type":"HowToStep","text":"Choose one or more JPG photos — tap 'Choose File' or drag the photos into the box. PNG photos also work."},{"@type":"HowToStep","text":"Tick the CNIC preset if you have the front and back of your CNIC — the first two photos will go on one A4 page."},{"@type":"HowToStep","text":"Press 'Convert to PDF'. The tool fits each photo on an A4 page, keeping its shape."},{"@type":"HowToStep","text":"Check the result — the number of photos, the number of PDF pages and the PDF size are all shown."},{"@type":"HowToStep","text":"Tap 'Download PDF' to save the file, then upload it to your form, email or WhatsApp."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Image Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":3,"name":"JPG to PDF Converter","item":"https://ahmadlashari55.github.io/pak-free-tools/jpg-to-pdf.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="jpg-to-pdf.html">JPG to PDF</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Image Tools</a> › JPG to PDF Converter</p>
+<h1>JPG to PDF Converter Free Online</h1>
+<p class="sub">Apni JPG photos ko aik A4 PDF me badlein — CNIC ke dono sides aik page par bhi. File aap ke device se kahin nahi jati; PDF aap ke browser me banta hai.</p>
+<label for="jpgFiles">JPG photos choose karein (aik ya zyada):</label>
+<div id="dropZone" style="border:2px dashed #bbf7d0;border-radius:10px;padding:18px;text-align:center;background:#f0fdf4">
+<p style="margin:0 0 10px">📷 Photos ko yahan drag karke chor dein, ya neeche se choose karein</p>
+<input type="file" id="jpgFiles" accept="image/jpeg,image/png" multiple>
+</div>
+<label class="check"><input type="checkbox" id="cnicMode"> 🪪 CNIC preset — front aur back (2 photos) aik hi A4 page par (upar neeche)</label>
+<p class="muted">Har photo aik A4 page par aati hai — CNIC preset ke saath 2 photos aik page par. PDF jsPDF se aap ke browser me banta hai.</p>
+<div class="row"><button class="btn" type="button" onclick="makePdf()">📄 Convert to PDF</button><a class="btn btn-outline" id="downloadBtn" href="#" download="converted.pdf" style="display:none">⬇️ Download PDF</a><button class="btn btn-outline" type="button" onclick="copyText('pdfResult')">📋 Copy Result</button></div>
+<div class="result" id="pdfResult">Photos choose karein — result yahan dikhega.</div>
+<div id="previewWrap" style="display:none">
+<p><b>Selected photos:</b></p>
+<div id="thumbList"></div>
+</div>
+<p class="muted">🔒 100% in your browser · No sign-up · No upload</p>
+</section>
+<section class="guide">
+<h2>Why a JPG to PDF Converter Matters in Pakistan</h2>
+<p>Pakistan me har form, har application aur har job ke liye PDF manga jata hai. CNIC ki photo, degree ki scan copy, ya admission form ke documents — sab ko PDF me bhejna hota hai. Lekin phone se li hui photo JPG hoti hai, aur bohat se logon ko ye nahi pata ke JPG ko PDF me kaise badla jaye, is liye wo dukaan par jate hain ya paisay de kar ye kaam karwate hain.</p><p>CNIC ka masla khaas tor par aam hai. Aksar forms CNIC ke front aur back dono mangte hain, aur log do alag JPG files bhej dete hain — jo form reject bhi kar deta hai. Is tool ka CNIC preset dono sides ko aik hi A4 page par laga deta hai, bilkul waisa jaisa Pakistani forms mangte hain.</p><p>Ye tool bilkul muft hai aur koi account nahi mangta. Aap apni photos yahan choose karte hain, PDF aap ke browser me banta hai, aur aap use download karke form par upload kar dete hain — bina kisi app ya payment ke, aur bina apni photos kisi server par bheje.</p>
+<h2>How to Use the JPG to PDF Converter</h2>
+<p>JPG ko PDF me badalna asaan hai — bas neeche diye gaye steps follow karein:</p>
+<ol><li>Choose one or more JPG photos — tap 'Choose File' or drag the photos into the box. PNG photos also work.</li><li>Tick the CNIC preset if you have the front and back of your CNIC — the first two photos will go on one A4 page.</li><li>Press 'Convert to PDF'. The tool fits each photo on an A4 page, keeping its shape so nothing is stretched.</li><li>Check the result — the number of photos, the number of PDF pages and the PDF size are all shown.</li><li>Tap 'Download PDF' to save the file, then upload it to your form, email or WhatsApp.</li></ol>
+<h2>A Worked Example</h2>
+<p>Suppose you need to send your CNIC for a bank account. You take two photos — front and back — and choose them here with the CNIC preset ticked. The tool places the front photo on the top half of one A4 page and the back photo on the bottom half.</p><p>The result is a single one-page A4 PDF, about 200 to 400 KB in size, with both sides of your CNIC clearly visible. You download it and upload it to the bank form — one file, one page, exactly what the form asked for.</p><p>Without the preset, the same two photos would make a two-page PDF, one photo per page. That also works, but many Pakistani forms prefer the CNIC on a single page, so the preset saves you a rejection and a second try.</p>
+<h2>Tips for the Best Result</h2>
+<ul><li><b>Use clear, straight photos:</b> Take the photo straight above the document, in good light, with no shadows. A clear photo makes a clear PDF, and the file stays small.</li><li><b>Tick CNIC preset for CNIC:</b> If you are sending a CNIC, always use the preset — front and back on one A4 page is what most Pakistani forms expect.</li><li><b>Keep photos in order:</b> Choose the photos in the order you want them in the PDF. The first photo becomes the first page, and so on.</li><li><b>Check the PDF size:</b> A PDF with many large photos can become very big. If it is too big for a form, compress your photos first with our image compressor, then convert.</li></ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul><li><b>Sending JPGs instead of a PDF:</b> Many forms only accept PDF files. Sending JPGs gets the form rejected, even if the photos are clear. Always convert first, then upload.</li><li><b>Stretching the photo to fill the page:</b> A photo stretched to fill the whole A4 page looks distorted and hard to read. This tool fits the photo inside the page, keeping its real shape.</li><li><b>Uploading a blurry photo:</b> A blurry photo makes a blurry PDF. Retake the photo in good light before converting — no converter can fix a blurry original.</li><li><b>Forgetting the back of the CNIC:</b> Most forms need both sides of the CNIC. Sending only the front is the most common reason for rejection — always include the back, on the same page if you can.</li></ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I convert JPG to PDF for free?</h3><p>Choose one or more JPG photos on this page and press &#x27;Convert to PDF&#x27;. The tool fits each photo on an A4 page and makes a single PDF in your browser, which you can download with one tap. There is no sign-up, no payment and no limit on how many photos you convert. It works on mobile and computer, and your photos never leave your device.</p>
+<h3>Can I put my CNIC front and back on one PDF page?</h3><p>Yes. Tick the CNIC preset, then choose the front photo first and the back photo second. The tool places the front on the top half of one A4 page and the back on the bottom half, so both sides are in a single one-page PDF. This is exactly what most Pakistani bank, admission and job forms ask for, and it avoids the common rejection for sending two separate files.</p>
+<h3>How many JPGs can I convert into one PDF?</h3><p>You can choose as many JPG photos as you like, and each one normally becomes one A4 page in the same PDF. With the CNIC preset, the first two photos share one page and the rest become one page each. Very large photos can make a big PDF, so compress them first with our image compressor if the form has a size limit.</p>
+<h3>Is my photo uploaded to any server?</h3><p>No. The PDF is made in your own browser with the jsPDF library, and your photos never leave your device. There is no sign-up and nothing is stored on our side. The only outside file is the jsPDF library itself, which loads from a public CDN so the tool can run — your photos are not sent to that CDN or anywhere else.</p>
+<h3>What if the PDF does not download or the page shows an error?</h3><p>That usually means the jsPDF library did not load, because the internet was off or the CDN was blocked. This tool will tell you clearly instead of giving a fake download. Turn the internet on, refresh the page and try again. As an alternative, open the photos in your browser, press Ctrl+P, choose &#x27;Save as PDF&#x27; and select A4 size.</p>
+<h3>Can I convert JPG to PDF on my mobile phone?</h3><p>Yes. Open this page in your phone&#x27;s browser, tap &#x27;Choose File&#x27; and pick photos from your gallery or take new ones. Press Convert to PDF, then download the file to your phone&#x27;s Downloads folder. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or pay anything.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="jpg-to-png.html">🖼️ JPG to PNG Converter →</a><a href="image-compressor.html">🗜️ Image Compressor →</a><a href="compress-image-to-20kb.html">🪪 Compress Image to 20KB →</a><a href="compress-image-to-50kb.html">🖼️ Compress Image to 50KB →</a><a href="word-counter.html">📝 Word Counter →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. PDF is made with jsPDF in your browser — your photos never leave your device.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+var currentFiles = [], currentPdfUrl = null;
+function showFiles(files){
+  currentFiles = Array.prototype.slice.call(files || []);
+  var list = document.getElementById("thumbList");
+  list.innerHTML = "";
+  currentFiles.forEach(function(f, i){
+    var d = document.createElement("div");
+    d.textContent = (i + 1) + ". " + f.name + " — " + pftBytes(f.size);
+    list.appendChild(d);
+  });
+  document.getElementById("previewWrap").style.display = currentFiles.length ? "block" : "none";
+  document.getElementById("pdfResult").innerHTML = currentFiles.length ? ("<b>" + currentFiles.length + " photo(s) selected.</b><br>Convert to PDF dabayein.") : "Photos choose karein — result yahan dikhega.";
+  document.getElementById("downloadBtn").style.display = "none";
+}
+function loadImg(file){
+  return new Promise(function(res, rej){
+    var url = URL.createObjectURL(file), img = new Image();
+    img.onload = function(){ res({img: img, url: url}); };
+    img.onerror = function(){ rej(new Error("Image load nahi hui")); };
+    img.src = url;
+  });
+}
+async function makePdf(){
+  var res = document.getElementById("pdfResult");
+  if(!currentFiles.length){ res.textContent = "Pehle aik ya zyada JPG photos choose karein."; return; }
+  if(typeof window.jspdf === "undefined" || !window.jspdf.jsPDF){
+    res.innerHTML = "<b>PDF library load nahi hui.</b><br>jsPDF CDN (cdnjs.cloudflare.com) se connect nahi ho saka — shayad internet band hai ya CDN block hai. Internet on karke page refresh karein aur dobara try karein.<br><br><b>Alternative — Print to PDF:</b> photos ko browser me kholein, Ctrl+P (ya phone par Share → Print) dabayein, printer me 'Save as PDF' chunein aur A4 size select karein. Is tarah bhi aik PDF ban jayega, bina is tool ke.";
+    return;
+  }
+  res.innerHTML = "PDF ban raha hai…";
+  try{
+    var jsPDF = window.jspdf.jsPDF;
+    var doc = new jsPDF({unit: "mm", format: "a4", orientation: "portrait"});
+    var cnic = document.getElementById("cnicMode").checked && currentFiles.length >= 2;
+    var pageW = 210, pageH = 297, margin = 10;
+    if(cnic){
+      var halfH = (pageH - margin * 3) / 2;
+      for(var i = 0; i < 2; i++){
+        var l = await loadImg(currentFiles[i]);
+        var ratio = Math.min((pageW - margin * 2) / l.img.naturalWidth, halfH / l.img.naturalHeight);
+        var w = l.img.naturalWidth * ratio, h = l.img.naturalHeight * ratio;
+        doc.addImage(l.img, "JPEG", (pageW - w) / 2, margin + i * (halfH + margin), w, h);
+      }
+      var rest = currentFiles.slice(2);
+      for(var j = 0; j < rest.length; j++){
+        doc.addPage();
+        var l2 = await loadImg(rest[j]);
+        var r2 = Math.min((pageW - margin * 2) / l2.img.naturalWidth, (pageH - margin * 2) / l2.img.naturalHeight);
+        var w2 = l2.img.naturalWidth * r2, h2 = l2.img.naturalHeight * r2;
+        doc.addImage(l2.img, "JPEG", (pageW - w2) / 2, (pageH - h2) / 2, w2, h2);
+      }
+    } else {
+      for(var k = 0; k < currentFiles.length; k++){
+        if(k > 0) doc.addPage();
+        var lk = await loadImg(currentFiles[k]);
+        var rk = Math.min((pageW - margin * 2) / lk.img.naturalWidth, (pageH - margin * 2) / lk.img.naturalHeight);
+        var wk = lk.img.naturalWidth * rk, hk = lk.img.naturalHeight * rk;
+        doc.addImage(lk.img, "JPEG", (pageW - wk) / 2, (pageH - hk) / 2, wk, hk);
+      }
+    }
+    var blob = doc.output("blob");
+    if(currentPdfUrl) URL.revokeObjectURL(currentPdfUrl);
+    currentPdfUrl = URL.createObjectURL(blob);
+    var dl = document.getElementById("downloadBtn");
+    dl.href = currentPdfUrl; dl.download = "converted.pdf"; dl.style.display = "inline-block";
+    var pages = cnic ? (1 + Math.max(0, currentFiles.length - 2)) : currentFiles.length;
+    res.innerHTML = "<b>PDF tayyar hai!</b><br><b>Photos:</b> " + currentFiles.length + "<br><b>PDF pages:</b> " + pages + " (A4)<br><b>PDF size:</b> " + pftBytes(blob.size) + (cnic ? "<br><b>CNIC preset:</b> front aur back aik hi A4 page par." : "") + "<br><span class='muted small'>Download dabayein — PDF aap ke Downloads folder me save ho jayega.</span>";
+    showToast("PDF ban gaya!");
+  }catch(e){
+    res.textContent = "PDF nahi bana. Koi aur JPG photo try karein, ya page refresh karke dobara koshish karein.";
+  }
+}
+document.getElementById("jpgFiles").addEventListener("change", function(){ showFiles(this.files); });
+var dz = document.getElementById("dropZone");
+dz.addEventListener("dragover", function(e){ e.preventDefault(); dz.style.borderColor = "#0b7a3e"; });
+dz.addEventListener("dragleave", function(){ dz.style.borderColor = "#bbf7d0"; });
+dz.addEventListener("drop", function(e){
+  e.preventDefault(); dz.style.borderColor = "#bbf7d0";
+  if(e.dataTransfer.files.length) showFiles(e.dataTransfer.files);
+});
+</script>
+</body>
+</html>

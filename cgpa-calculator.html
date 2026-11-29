@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CGPA Calculator Pakistan — HEC 4.0 GPA Free</title>
+<meta name="description" content="Free CGPA calculator Pakistan on the HEC 4.0 scale. Add your courses, credit hours and grades to find your CGPA, total points and classification instantly.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/cgpa-calculator.html">
+<meta property="og:title" content="CGPA Calculator Pakistan — HEC 4.0 GPA Free">
+<meta property="og:description" content="Calculate your CGPA on the HEC 4.0 scale. Add courses, credit hours and grades — get CGPA, total points and classification free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/cgpa-calculator.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"CGPA Calculator Pakistan","url":"https://ahmadlashari55.github.io/pak-free-tools/cgpa-calculator.html","applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is CGPA calculated in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"CGPA is calculated by multiplying each course grade point by its credit hours, adding all the grade points together, and dividing by the total credit hours. For example, if you earn 53.7 grade points across 15 credit hours, your CGPA is 53.7 divided by 15, which equals 3.58. Most Pakistani universities use the HEC 4.0 scale for this calculation."}},{"@type":"Question","name":"What is a good CGPA in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"In Pakistan, a CGPA of 3.5 or above is considered excellent and usually puts you on the Dean's List. A CGPA between 3.0 and 3.49 is very good, 2.5 to 2.99 is good, and 2.0 to 2.49 is satisfactory. Most employers and scholarship programmes look for at least 3.0 CGPA, while a CGPA below 2.0 can put you on academic probation."}},{"@type":"Question","name":"What is the HEC grading scale for CGPA?","acceptedAnswer":{"@type":"Answer","text":"The HEC 4.0 grading scale is: A equals 4.0 grade points, A- equals 3.7, B+ equals 3.3, B equals 3.0, B- equals 2.7, C+ equals 2.3, C equals 2.0, C- equals 1.7, D+ equals 1.3, D equals 1.0, and F equals 0. This scale is used by most public and private universities in Pakistan, including NUST, COMSATS and FAST."}},{"@type":"Question","name":"Do NUST, FAST and COMSATS use the same CGPA scale?","acceptedAnswer":{"@type":"Answer","text":"Yes, NUST, FAST and COMSATS all use the same HEC 4.0 grade point scale, so an A is worth 4.0 and a B+ is worth 3.3 at all three universities. However, FAST uses relative grading, which means the marks needed for an A or B can shift depending on how the whole class performs. Always check your own university handbook for the exact grade boundaries."}},{"@type":"Question","name":"How do I convert my percentage to CGPA?","acceptedAnswer":{"@type":"Answer","text":"There is no single official formula to convert percentage to CGPA in Pakistan, because CGPA depends on your grades in each course, not on one overall percentage. Some universities use rough guides, such as 85% and above equals 4.0, but these are only estimates. For official purposes, always use your transcript grades and the HEC 4.0 scale instead of converting a percentage."}},{"@type":"Question","name":"Do I need IBCC equivalence for my CGPA?","acceptedAnswer":{"@type":"Answer","text":"IBCC equivalence is a separate process and it is not the same as CGPA. IBCC converts foreign or O/A Level qualifications into Pakistani Matric and Intermediate marks, while CGPA is used for university degrees inside Pakistan. If you studied abroad or did O/A Levels, you may need IBCC equivalence for admission, but your university CGPA itself does not need IBCC approval."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use the CGPA Calculator Pakistan","step":[{"@type":"HowToStep","text":"Check the five example courses, or change them to your own subjects, credit hours and grades."},{"@type":"HowToStep","text":"Press Add Course to add more subjects, or the remove button to delete a row."},{"@type":"HowToStep","text":"Press Calculate CGPA — the result updates automatically whenever you change anything."},{"@type":"HowToStep","text":"Read your CGPA, total credit hours, total grade points and classification, then press Copy Result to save it."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":2,"name":"Education Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":3,"name":"CGPA Calculator Pakistan","item":"https://ahmadlashari55.github.io/pak-free-tools/cgpa-calculator.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="cgpa-calculator.html">CGPA Calculator</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Education Tools</a> › CGPA Calculator Pakistan</p>
+<h1>CGPA Calculator Pakistan — HEC 4.0 GPA Free</h1>
+<p class="sub">Apne courses, credit hours aur grades likhein — HEC 4.0 scale par aap ki CGPA foran nikal jayegi. NUST, FAST, COMSATS aur tamam Pakistani universities ke liye free hai.</p>
+<div id="courseRows"></div>
+<div class="row"><button class="btn btn-outline" onclick="addCourse()">＋ Add Course</button><button class="btn" onclick="calcCgpa()">Calculate CGPA →</button><button class="btn btn-outline" onclick="copyText('cgpaResult')">📋 Copy Result</button></div>
+<div class="result" id="cgpaResult">Calculate dabayein — result yahan dikhega.</div>
+<p class="muted small">100% in your browser · No sign-up · No upload</p>
+<table class="bill">
+<tr><th>Grade</th><th>Grade Points (HEC 4.0)</th><th>Grade</th><th>Grade Points (HEC 4.0)</th></tr>
+<tr><td>A</td><td class="num">4.0</td><td>C</td><td class="num">2.0</td></tr>
+<tr><td>A−</td><td class="num">3.7</td><td>C−</td><td class="num">1.7</td></tr>
+<tr><td>B+</td><td class="num">3.3</td><td>D+</td><td class="num">1.3</td></tr>
+<tr><td>B</td><td class="num">3.0</td><td>D</td><td class="num">1.0</td></tr>
+<tr><td>B−</td><td class="num">2.7</td><td>F</td><td class="num">0.0</td></tr>
+<tr><td>C+</td><td class="num">2.3</td><td></td><td></td></tr>
+</table>
+<p class="muted small">HEC 4.0 scale — NUST, FAST aur COMSATS bhi yehi scale use karte hain. FAST me relative grading hoti hai, is liye grade boundaries shift ho sakti hain — apni university handbook check karein.</p>
+</section>
+<section class="guide">
+<h2>Why CGPA Matters in Pakistan</h2>
+<p>Pakistan me university ki degree ke baad aap ki CGPA aap ki pehchan ban jati hai. Job applications, scholarships aur foreign universities me admission — har jagah sab se pehle CGPA poochi jati hai. HEC scholarships, PEEF aur university ki merit scholarships ke liye aksar kam se kam 3.0 ya 3.5 CGPA chahiye hoti hai. Aik achi CGPA aap ke CV ko hazaron dosre graduates se alag kar deti hai, khaas tor par jab aap ke paas experience kam ho.</p>
+<p>CGPA sirf aik number nahi, ye aap ki chaar saal ki mehnat ka aik khulasa hai. Har semester ke baad apni CGPA check karna aap ko batata hai ke aap kis direction me ja rahe hain. Agar aap ki CGPA 3.2 hai aur aap 3.5 tak jana chahte hain, to aap ko pata hona chahiye ke agle semester me kin grades ki zaroorat hai. Ye calculator aap ko wohi planning karne me madad karta hai — aap alag alag grades daal kar dekh sakte hain ke CGPA par kya asar parega.</p>
+<p>Foreign study ke liye bhi CGPA bohat important hai. UK, USA, Canada aur Germany ki universities Pakistani students ki CGPA ko HEC 4.0 scale par hi samajhti hain. Aam tor par 3.0 CGPA ko achi aur 3.5 ko excellent mana jata hai. Is liye agar aap MS ya PhD ke liye bahar jane ka soch rahe hain, to aaj se hi apni CGPA par nazar rakhein — aakhri semester me is ko theek karna bohat mushkil hota hai.</p>
+<h2>How to Use the CGPA Calculator Pakistan</h2>
+<ol>
+<li>Check the five example courses, or change them to your own subjects, credit hours and grades.</li>
+<li>Press Add Course to add more subjects, or the remove button to delete a row.</li>
+<li>Press Calculate CGPA — the result updates automatically whenever you change anything.</li>
+<li>Read your CGPA, total credit hours, total grade points and classification, then press Copy Result to save it.</li>
+</ol>
+<p>Har course ke liye teen cheezein chahiye: course ka naam, credit hours (aam tor par 2 ya 3) aur grade (A se F tak). Credit hours aap ko apne transcript ya university ki course list se mil jayenge. Grade wohi likhein jo aap ke result me hai.</p>
+<h2>A Worked Example</h2>
+<p>Maan lein ke aap ke is semester me paanch courses the. English — 3 credit hours, grade A (4.0 points); Maths — 3 credit hours, grade B+ (3.3 points); Physics — 4 credit hours, grade A− (3.7 points); Programming — 3 credit hours, grade B (3.0 points); aur Islamiat — 2 credit hours, grade A (4.0 points).</p>
+<p>Ab hisaab karte hain: English se 3 × 4.0 = 12.0 points, Maths se 3 × 3.3 = 9.9 points, Physics se 4 × 3.7 = 14.8 points, Programming se 3 × 3.0 = 9.0 points, aur Islamiat se 2 × 4.0 = 8.0 points. Kul grade points = 12.0 + 9.9 + 14.8 + 9.0 + 8.0 = <b>53.7 points</b>, aur kul credit hours = 3 + 3 + 4 + 3 + 2 = <b>15 credits</b>. CGPA = 53.7 ÷ 15 = <b>3.58</b>, jo ke <b>"Distinction / Dean's List level"</b> hai. Calculator ke upar wali paanch example rows me yehi courses pehle se likhe hue hain — Calculate dabayein aur 3.58 khud dekh lein.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Transcript se grades lein:</b> Apne official transcript ya result card se hi grade aur credit hours likhein — andaze se likhne par CGPA ghalat ho jayegi.</li>
+<li><b>Credit hours ka khayal rakhein:</b> 4 credit hours wala course 2 credit hours wale course se dugna asar dalta hai, is liye heavy courses me achay grade par zyada tawajjo dein.</li>
+<li><b>What-if planning karein:</b> Agle semester ke expected grades daal kar dekh lein ke aap ki CGPA kitni ho jayegi — is se aap ko pata chalega ke 3.5 ke target ke liye kitni mehnat chahiye.</li>
+<li><b>Semester-wise aur overall dono check karein:</b> Aik semester ki GPA (SGPA) aur poori degree ki CGPA alag cheezein hain — dono ka hisaab alag alag rows se karein.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Credit hours ghalat likhna:</b> Sab se aam ghalti credit hours ghalat likhna hai — lab courses aam tor par 1 credit hour ke hote hain, jab ke theory courses 3 ya 4 ke.</li>
+<li><b>Percentage ko CGPA samajhna:</b> 80% marks ka matlab 4.0 CGPA nahi hota. CGPA sirf grades aur credit hours se banti hai, percentage se nahi.</li>
+<li><b>F grade ko nazar andaz karna:</b> Fail hone wale course ke credit hours bhi total me shamil hote hain (0 points ke saath), is liye F ko list se nikalna CGPA ko ghalat tareeqe se zyada dikhata hai.</li>
+<li><b>Retake ka hisaab bhoolna:</b> Agar aap ne koi course dobara (retake) kiya hai, to aap ki university ke rules ke mutabiq purana ya naya grade count hoga — handbook check kiye baghair retake ka hisaab na lagayein.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How is CGPA calculated in Pakistan?</h3><p>CGPA is calculated by multiplying each course grade point by its credit hours, adding all the grade points together, and dividing by the total credit hours. For example, if you earn 53.7 grade points across 15 credit hours, your CGPA is 53.7 divided by 15, which equals 3.58. Most Pakistani universities use the HEC 4.0 scale for this calculation.</p>
+<h3>What is a good CGPA in Pakistan?</h3><p>In Pakistan, a CGPA of 3.5 or above is considered excellent and usually puts you on the Dean's List. A CGPA between 3.0 and 3.49 is very good, 2.5 to 2.99 is good, and 2.0 to 2.49 is satisfactory. Most employers and scholarship programmes look for at least 3.0 CGPA, while a CGPA below 2.0 can put you on academic probation.</p>
+<h3>What is the HEC grading scale for CGPA?</h3><p>The HEC 4.0 grading scale is: A equals 4.0 grade points, A- equals 3.7, B+ equals 3.3, B equals 3.0, B- equals 2.7, C+ equals 2.3, C equals 2.0, C- equals 1.7, D+ equals 1.3, D equals 1.0, and F equals 0. This scale is used by most public and private universities in Pakistan, including NUST, COMSATS and FAST.</p>
+<h3>Do NUST, FAST and COMSATS use the same CGPA scale?</h3><p>Yes, NUST, FAST and COMSATS all use the same HEC 4.0 grade point scale, so an A is worth 4.0 and a B+ is worth 3.3 at all three universities. However, FAST uses relative grading, which means the marks needed for an A or B can shift depending on how the whole class performs. Always check your own university handbook for the exact grade boundaries.</p>
+<h3>How do I convert my percentage to CGPA?</h3><p>There is no single official formula to convert percentage to CGPA in Pakistan, because CGPA depends on your grades in each course, not on one overall percentage. Some universities use rough guides, such as 85% and above equals 4.0, but these are only estimates. For official purposes, always use your transcript grades and the HEC 4.0 scale instead of converting a percentage.</p>
+<h3>Do I need IBCC equivalence for my CGPA?</h3><p>IBCC equivalence is a separate process and it is not the same as CGPA. IBCC converts foreign or O/A Level qualifications into Pakistani Matric and Intermediate marks, while CGPA is used for university degrees inside Pakistan. If you studied abroad or did O/A Levels, you may need IBCC equivalence for admission, but your university CGPA itself does not need IBCC approval.</p>
+</section>
+<div class="tools-list"><a href="marks-percentage-calculator.html">📊 Marks Percentage Calculator →</a><a href="word-counter.html">📝 Word Counter →</a><a href="english-to-urdu.html">🌐 English to Urdu Translator →</a><a href="zakat-calculator.html">🕌 Zakat Calculator →</a><a href="index.html">🏠 All Tools →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="cgpa-calculator.html">CGPA Calculator</a><br><a href="marks-percentage-calculator.html">Marks Percentage Calculator</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. HEC 4.0 scale; check your university handbook for exact rules.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+var GRADE_LIST=["A","A-","B+","B","B-","C+","C","C-","D+","D","F"];
+var EXAMPLES=[
+  {name:"English", credits:3, grade:"A"},
+  {name:"Maths", credits:3, grade:"B+"},
+  {name:"Physics", credits:4, grade:"A-"},
+  {name:"Programming", credits:3, grade:"B"},
+  {name:"Islamiat", credits:2, grade:"A"}
+];
+function gradeOptions(sel){
+  var h="";
+  GRADE_LIST.forEach(function(g){ h+="<option value='"+g+"'"+(g===sel?" selected":"")+">"+g+" ("+PFT_GRADE_POINTS[g].toFixed(1)+")</option>"; });
+  return h;
+}
+function courseRow(c){
+  var div=document.createElement("div");
+  div.className="course-row";
+  div.innerHTML =
+    "<input type='text' class='c-name' value='"+(c.name||"")+"' placeholder='Course name, e.g. English' aria-label='Course name'>"+
+    "<input type='number' class='c-credits' value='"+(c.credits||3)+"' min='0' max='6' aria-label='Credit hours'>"+
+    "<select class='c-grade' aria-label='Grade'>"+gradeOptions(c.grade||"A")+"</select>"+
+    "<button class='btn btn-outline btn-small' onclick='removeCourse(this)'>✕ Remove</button>";
+  return div;
+}
+function addCourse(c){
+  document.getElementById("courseRows").appendChild(courseRow(c||{name:"", credits:3, grade:"A"}));
+  calcCgpa();
+}
+function removeCourse(btn){
+  var rows=document.querySelectorAll("#courseRows .course-row");
+  if(rows.length<=1){ showToast("Kam se kam aik course hona chahiye"); return; }
+  btn.parentNode.remove();
+  calcCgpa();
+}
+function readCourses(){
+  var out=[];
+  document.querySelectorAll("#courseRows .course-row").forEach(function(row){
+    out.push({
+      name: row.querySelector(".c-name").value,
+      credits: parseFloat(row.querySelector(".c-credits").value)||0,
+      grade: row.querySelector(".c-grade").value
+    });
+  });
+  return out;
+}
+function calcCgpa(){
+  var courses=readCourses();
+  var r=pftCgpa(courses);
+  var el=document.getElementById("cgpaResult");
+  if(r.credits===0){ el.innerHTML="Credit hours 0 se zyada hone chahiye."; return; }
+  el.innerHTML =
+    "<span class='big-num'>CGPA: "+r.gpa.toFixed(2)+" / 4.0</span><br>"+
+    "<b>Classification:</b> "+r.classification+"<br>"+
+    "<div class='kv'><div><b>"+r.credits+"</b><span>Total Credit Hours</span></div>"+
+    "<div><b>"+r.points.toFixed(1)+"</b><span>Total Grade Points</span></div>"+
+    "<div><b>"+courses.length+"</b><span>Courses</span></div>"+
+    "<div><b>"+(r.points/r.credits).toFixed(2)+"</b><span>CGPA (HEC 4.0)</span></div></div>"+
+    "<br><span class='muted small'>HEC 4.0 scale: A 4.0, A− 3.7, B+ 3.3, B 3.0, B− 2.7, C+ 2.3, C 2.0, C− 1.7, D+ 1.3, D 1.0, F 0.</span>";
+  showToast("CGPA calculate ho gayi!");
+}
+document.getElementById("courseRows").addEventListener("input", calcCgpa);
+document.getElementById("courseRows").addEventListener("change", calcCgpa);
+EXAMPLES.forEach(function(c){ document.getElementById("courseRows").appendChild(courseRow(c)); });
+calcCgpa();
+</script>
+</body>
+</html>

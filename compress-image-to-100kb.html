@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compress Image to 100KB Online Free — No Sign-Up</title>
+<meta name="description" content="Compress any image to 100KB free in your browser. JPG, PNG and WebP supported — no sign-up, no upload. Shrink photos for forms, WhatsApp and email.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/compress-image-to-100kb.html">
+<meta property="og:title" content="Compress Image to 100KB Online Free — No Sign-Up">
+<meta property="og:description" content="Compress any image to 100KB free in your browser. JPG, PNG and WebP — no sign-up, no upload.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/compress-image-to-100kb.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Compress Image to 100KB","url":"https://ahmadlashari55.github.io/pak-free-tools/compress-image-to-100kb.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How can I compress an image to exactly 100KB?","acceptedAnswer":{"@type":"Answer","text":"Choose your photo, keep the 100KB target selected, and press Compress. The tool first tries different quality levels from 95 down to 5, and if the file is still too big it reduces the photo's dimensions step by step until the result fits under 100KB. You then see the exact final size, so you can download it or try another target."}},{"@type":"Question","name":"Will compressing to 100KB reduce the quality a lot?","acceptedAnswer":{"@type":"Answer","text":"It depends on the photo. A simple portrait or a document scan usually stays sharp at 100KB, because there is not much fine detail to lose. A very detailed photo, like a busy landscape, may look a little softer, because the tool has to shrink it to fit. Always check the before-and-after preview before you download, and try the 200KB target if the result looks too soft."}},{"@type":"Question","name":"Which image formats can I compress to 100KB?","acceptedAnswer":{"@type":"Answer","text":"You can upload JPG, PNG and WebP photos. The compressed file is always saved as a JPG, because JPG gives the smallest size for photos. If your PNG has a transparent background, that transparency will be lost, because JPG does not support it — the transparent area becomes a solid colour. For normal photos, screenshots and scanned documents, JPG is the best choice."}},{"@type":"Question","name":"Is my photo uploaded to any server?","acceptedAnswer":{"@type":"Answer","text":"No. The whole compression runs in your own browser on your own phone or computer, using JavaScript. Your photo never leaves your device, so it is safe for personal photos, CNIC scans and family pictures. There is no sign-up, no account and nothing stored on our side. You can even turn off the internet after the page loads and the tool will still work."}},{"@type":"Question","name":"Why do Pakistani forms ask for a 100KB photo?","acceptedAnswer":{"@type":"Answer","text":"Most Pakistani admission portals, job application systems and government websites were built to work on slow connections, so they limit uploads to 100KB to keep their servers fast and their forms usable on mobile data. NADRA, passport and university forms often use the same limit. A photo under 100KB uploads in seconds, even on a weak 3G or 4G signal in a small town."}},{"@type":"Question","name":"Can I compress an image to 100KB on my mobile phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. This tool is made for mobile — just open the page in your phone's browser, tap 'Choose File', pick a photo from your gallery or take a new one, and compress it. The download goes straight to your phone's Downloads folder. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to compress an image to 100KB","step":[{"@type":"HowToStep","text":"Choose a target size — 100KB is already selected. If your form asks for 50KB or 200KB, tap that button instead."},{"@type":"HowToStep","text":"Choose your photo — tap 'Choose File' or drag the photo into the box. JPG, PNG and WebP files all work."},{"@type":"HowToStep","text":"Wait for the compression — the tool first finds the best quality, then shrinks the photo a little only if it is still too big."},{"@type":"HowToStep","text":"Check the result — original size, compressed size, percent saved, dimensions and quality are all shown. Compare the before and after preview."},{"@type":"HowToStep","text":"Tap 'Download' and save the compressed photo. Then use it in your form, on WhatsApp or in an email."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Image Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":3,"name":"Compress Image to 100KB","item":"https://ahmadlashari55.github.io/pak-free-tools/compress-image-to-100kb.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="compress-image-to-100kb.html">Compress to 100KB</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › Image Tools › Compress Image to 100KB</p>
+<h1>Compress Image to 100KB Online Free</h1>
+<p class="sub">Apni photo ko 100KB tak chhota karein — JPG, PNG ya WebP. File aap ke device se kahin nahi jati; compression aap ke browser me hoti hai.</p>
+<label>Target size:</label>
+<div class="preset-row" id="presetRow">
+<button class="preset" type="button" onclick="setTarget(20,this)">20 KB</button>
+<button class="preset" type="button" onclick="setTarget(50,this)">50 KB</button>
+<button class="preset active" type="button" onclick="setTarget(100,this)">100 KB</button>
+<button class="preset" type="button" onclick="setTarget(200,this)">200 KB</button>
+</div>
+<p class="muted">Selected target: <b id="targetLabel">100 KB</b></p>
+<label for="imgFile">Photo choose karein (JPG, PNG ya WebP):</label>
+<div id="dropZone" style="border:2px dashed #bbf7d0;border-radius:10px;padding:18px;text-align:center;background:#f0fdf4">
+<p style="margin:0 0 10px">📷 Photo ko yahan drag karke chor dein, ya neeche se choose karein</p>
+<input type="file" id="imgFile" accept="image/jpeg,image/png,image/webp">
+</div>
+<div class="row"><button class="btn" type="button" onclick="compressCurrent()">🗜️ Compress Image</button><a class="btn btn-outline" id="downloadBtn" href="#" download="compressed-100kb.jpg" style="display:none">⬇️ Download Compressed Image</a></div>
+<div class="result" id="imgResult">Photo choose karein — result yahan dikhega.</div>
+<div id="previewWrap" style="display:none">
+<p><b>Before (original):</b></p>
+<img class="preview" id="origPreview" alt="Original photo preview">
+<p><b>After (compressed):</b></p>
+<img class="preview" id="compPreview" alt="Compressed photo preview">
+</div>
+<p class="muted">🔒 100% in your browser · No sign-up · No upload — your photo never leaves your device. Compression ke doran photo dobara encode hoti hai, is liye EXIF data (jaise GPS location) remove ho jata hai.</p>
+</section>
+<section class="guide">
+<h2>Why Compressing an Image to 100KB Matters in Pakistan</h2>
+<p>In Pakistan, a 100KB photo limit is everywhere. University admission portals, government job applications, NADRA and passport forms, bank account opening pages and many scholarship forms all ask you to upload a photo or a scanned document under 100KB. A normal phone photo is 3 to 5 MB — thirty to fifty times bigger than the limit — so the form simply rejects it, and many people get stuck at the very last step.</p>
+<p>The same problem appears on WhatsApp and email. A 4 MB photo takes a long time to send on a slow mobile connection, eats your data package, and fills up the other person's phone. A 100KB version sends in a second, looks fine on a phone screen, and still prints well at small sizes like a form photo or an ID card picture.</p>
+<p>That is why a 100KB target is so useful: it is small enough for almost every Pakistani form and fast enough for mobile data, but big enough to keep a clear, recognisable photo. This tool reaches that exact size for you, in your own browser, without uploading your photo to any server.</p>
+<h2>How to Use the Compress Image to 100KB Tool</h2>
+<p>Is tool ko use karna bohat asaan hai — koi app install nahi karni, koi account nahi banana. Bas neeche diye gaye steps follow karein:</p>
+<ol>
+<li>Choose a target size — 100KB is already selected. If your form asks for 50KB or 200KB, tap that button instead.</li>
+<li>Choose your photo — tap 'Choose File' or drag the photo into the box. JPG, PNG and WebP files all work.</li>
+<li>Wait for the compression — the tool first finds the best quality, then shrinks the photo a little only if it is still too big.</li>
+<li>Check the result — original size, compressed size, percent saved, dimensions and quality are all shown. Compare the before and after preview.</li>
+<li>Tap 'Download' and save the compressed photo. Then use it in your form, on WhatsApp or in an email.</li>
+</ol>
+<h2>A Worked Example</h2>
+<p>Suppose your phone photo is 4.2 MB in size (4032 × 3024 pixels). You upload it here with the 100KB target. The tool first tries lower and lower quality — quality 85, then 70, then 55 — but quality alone is not enough, because the photo is very detailed and still bigger than 100KB.</p>
+<p>So the tool also makes the photo a little smaller, for example down to about 1600 pixels wide, and then checks the quality again. In the end the photo comes out at about 96 KB — almost 98% smaller than the original 4.2 MB — and it still looks clear on a phone screen or a printed form.</p>
+<p>This is the quality-versus-size trade-off, and it is honest: the more detail a photo has, the more the tool has to shrink it to fit 100KB. A simple photo with a plain background often fits 100KB without shrinking at all, while a busy, detailed photo needs to be made smaller first.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Start with the best original:</b> Always compress from the original, best-quality photo. A photo that was already compressed, or a screenshot, loses much more quality when you compress it again.</li>
+<li><b>Crop first:</b> Keep only the part you need — crop the photo before compressing. Removing useless background makes the file smaller and keeps the important part clear.</li>
+<li><b>Use JPG for photos:</b> JPG is best for photos. Use PNG only when you need a transparent background or very sharp text — otherwise JPG is always smaller.</li>
+<li><b>Check the preview:</b> Always look at the before-and-after preview before downloading. If a face or text looks blurry, try the 200KB target, or crop the photo a little and compress it again.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Compressing the same file again and again:</b> Every round of compression lowers the quality further. Always start again from the original file instead of compressing an already compressed copy.</li>
+<li><b>Using screenshots instead of photos:</b> Screenshots and photos forwarded on WhatsApp are already compressed once. Compressing them again makes the quality much worse, so use the original photo when you can.</li>
+<li><b>Checking only the size, not the dimensions:</b> Some forms need a 100KB file and also a specific width and height. Read the form's instructions first, and if it asks for a passport size, use our Compress Image to 20KB tool with the passport preset.</li>
+<li><b>Expecting every photo to look exactly like the original:</b> A very detailed photo has to be shrunk to fit in 100KB, so a little quality loss is normal. For a form photo or a phone screen, the result is still perfectly usable.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How can I compress an image to exactly 100KB?</h3><p>Choose your photo, keep the 100KB target selected, and press Compress. The tool first tries different quality levels from 95 down to 5, and if the file is still too big it reduces the photo's dimensions step by step until the result fits under 100KB. You then see the exact final size, so you can download it or try another target.</p>
+<h3>Will compressing to 100KB reduce the quality a lot?</h3><p>It depends on the photo. A simple portrait or a document scan usually stays sharp at 100KB, because there is not much fine detail to lose. A very detailed photo, like a busy landscape, may look a little softer, because the tool has to shrink it to fit. Always check the before-and-after preview before you download, and try the 200KB target if the result looks too soft.</p>
+<h3>Which image formats can I compress to 100KB?</h3><p>You can upload JPG, PNG and WebP photos. The compressed file is always saved as a JPG, because JPG gives the smallest size for photos. If your PNG has a transparent background, that transparency will be lost, because JPG does not support it — the transparent area becomes a solid colour. For normal photos, screenshots and scanned documents, JPG is the best choice.</p>
+<h3>Is my photo uploaded to any server?</h3><p>No. The whole compression runs in your own browser on your own phone or computer, using JavaScript. Your photo never leaves your device, so it is safe for personal photos, CNIC scans and family pictures. There is no sign-up, no account and nothing stored on our side. You can even turn off the internet after the page loads and the tool will still work.</p>
+<h3>Why do Pakistani forms ask for a 100KB photo?</h3><p>Most Pakistani admission portals, job application systems and government websites were built to work on slow connections, so they limit uploads to 100KB to keep their servers fast and their forms usable on mobile data. NADRA, passport and university forms often use the same limit. A photo under 100KB uploads in seconds, even on a weak 3G or 4G signal in a small town.</p>
+<h3>Can I compress an image to 100KB on my mobile phone?</h3><p>Yes. This tool is made for mobile — just open the page in your phone's browser, tap 'Choose File', pick a photo from your gallery or take a new one, and compress it. The download goes straight to your phone's Downloads folder. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="compress-image-to-20kb.html">🪪 Compress Image to 20KB →</a><a href="image-compressor.html">🗜️ Image Compressor →</a><a href="jpg-to-png.html">🖼️ JPG to PNG Converter →</a><a href="whatsapp-link-generator.html">💬 WhatsApp Link Generator →</a><a href="word-counter.html">📝 Word Counter →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. This tool gives an estimate only for file size results.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+var targetKB = 100, currentFile = null, currentBlob = null;
+function setTarget(kb, btn){
+  targetKB = kb;
+  document.getElementById("targetLabel").textContent = kb + " KB";
+  var btns = document.querySelectorAll("#presetRow .preset");
+  for(var i=0;i<btns.length;i++){ btns[i].classList.remove("active"); }
+  if(btn) btn.classList.add("active");
+  var dl = document.getElementById("downloadBtn");
+  dl.download = "compressed-" + kb + "kb.jpg";
+  if(currentFile) compressCurrent();
+}
+function handleFile(file){
+  if(!file) return;
+  if(file.type.indexOf("image/") !== 0){ document.getElementById("imgResult").textContent = "Please choose an image file (JPG, PNG ya WebP)."; return; }
+  currentFile = file;
+  var url = URL.createObjectURL(file);
+  var orig = document.getElementById("origPreview");
+  orig.src = url;
+  orig.onload = function(){
+    document.getElementById("imgResult").innerHTML = "<b>Original:</b> " + pftBytes(file.size) + " (" + orig.naturalWidth + " × " + orig.naturalHeight + " px)<br>Compress ho raha hai…";
+  };
+  document.getElementById("previewWrap").style.display = "block";
+  document.getElementById("downloadBtn").style.display = "none";
+  compressCurrent();
+}
+async function compressCurrent(){
+  if(!currentFile) { document.getElementById("imgResult").textContent = "Pehle photo choose karein."; return; }
+  var res = document.getElementById("imgResult");
+  res.innerHTML = "Compress ho raha hai…";
+  try{
+    var out = await pftCompressToTarget(currentFile, targetKB * 1024, {format: "image/jpeg"});
+    currentBlob = out.blob;
+    var url = URL.createObjectURL(out.blob);
+    document.getElementById("compPreview").src = url;
+    var dl = document.getElementById("downloadBtn");
+    dl.href = url;
+    dl.download = "compressed-" + targetKB + "kb.jpg";
+    dl.style.display = "inline-block";
+    res.innerHTML =
+      "<b>Original size:</b> " + pftBytes(out.originalSize) + "<br>" +
+      "<b>Compressed size:</b> <span style='font-size:22px;color:#0b7a3e'>" + pftBytes(out.size) + "</span><br>" +
+      "<b>Saved:</b> " + out.savedPct.toFixed(1) + "% smaller<br>" +
+      "<b>Dimensions:</b> " + out.width + " × " + out.height + " px<br>" +
+      "<b>Quality used:</b> " + out.quality + " / 100<br>" +
+      "<span class='muted small'>Target " + targetKB + " KB tha — result " + pftBytes(out.size) + " hai. Agar quality kam lag rahi ho to 200 KB target try karein.</span>";
+    showToast("Photo compress ho gayi!");
+  }catch(e){
+    res.textContent = "Image compress nahi hui. Koi aur JPG ya PNG photo try karein.";
+  }
+}
+document.getElementById("imgFile").addEventListener("change", function(){ handleFile(this.files[0]); });
+var dz = document.getElementById("dropZone");
+dz.addEventListener("dragover", function(e){ e.preventDefault(); dz.style.borderColor = "#0b7a3e"; });
+dz.addEventListener("dragleave", function(){ dz.style.borderColor = "#bbf7d0"; });
+dz.addEventListener("drop", function(e){
+  e.preventDefault(); dz.style.borderColor = "#bbf7d0";
+  if(e.dataTransfer.files.length) handleFile(e.dataTransfer.files[0]);
+});
+</script>
+</body>
+</html>

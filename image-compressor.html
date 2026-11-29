@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Compressor — Shrink Photos Free | Pak Free Tools</title>
+<meta name="description" content="Image Compressor: shrink JPG and PNG photos in your browser and reduce file size for WhatsApp and websites. Free image compressor, no sign-up, no upload.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/image-compressor.html">
+<meta property="og:title" content="Image Compressor — Shrink Photos Free | Pak Free Tools">
+<meta property="og:description" content="Image Compressor: shrink JPG and PNG photos in your browser and reduce file size for WhatsApp and websites. Free image compressor, no sign-up, no upload.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/image-compressor.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Image Compressor","url":"https://ahmadlashari55.github.io/pak-free-tools/image-compressor.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this image compressor free?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is 100 percent free with no sign-up and no payment. You can compress as many photos as you like. Your photos are processed inside your own browser and are never uploaded to any server, so your private and family photos stay completely safe on your own device."}},{"@type":"Question","name":"Will compression reduce quality a lot?","acceptedAnswer":{"@type":"Answer","text":"At 80 percent quality, most photos look almost the same as the original but become 80 to 90 percent smaller. Use 90 percent when you want the best quality, for example for printing, and 60 percent when you want the smallest file, for example for WhatsApp. Below 50 percent, faces and text start looking blurry."}},{"@type":"Question","name":"What formats are supported?","acceptedAnswer":{"@type":"Answer","text":"JPG, PNG and WebP images can be uploaded. The compressed output is JPG, because JPG is the smallest format for photos. If you need a PNG file instead — for a logo or a screenshot — use the JPG to PNG Converter after compressing, or compress the PNG on the Compress Image to 20KB page."}},{"@type":"Question","name":"Is there a size limit on photos?","acceptedAnswer":{"@type":"Answer","text":"There is no fixed limit on this page, but very large photos — for example, a 20 MB photo from a DSLR camera — can take a few seconds to process on a slow phone. For best results, use photos up to about 10 MB. The tool works fully in your browser, so the speed depends on your own phone or computer."}},{"@type":"Question","name":"Are my photos uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Your photo is read and compressed inside your own browser using canvas technology. It is never sent to any server, never stored and never shared with anyone. You can even turn off your internet after the page loads and the compressor will still work."}},{"@type":"Question","name":"Can I compress a photo to exactly 20KB?","acceptedAnswer":{"@type":"Answer","text":"Not with this general compressor — it reduces size by quality, not to an exact target. For an exact size, use the Compress Image to 20KB page for passport photos and the Compress Image to 100KB page for job portals. Those pages adjust quality and size again and again until the file reaches your target size."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use the Image Compressor","step":[{"@type":"HowToStep","text":"Choose a JPG, PNG or WebP image from your phone or computer."},{"@type":"HowToStep","text":"Set the quality slider — 80 percent is the best balance of size and quality."},{"@type":"HowToStep","text":"Set the max width if you want, for example 1600 pixels for a website photo."},{"@type":"HowToStep","text":"Tap “Compress Image” and compare the before and after sizes below."},{"@type":"HowToStep","text":"Tap “Download Compressed Image” to save the smaller photo."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Image Compressor","item":"https://ahmadlashari55.github.io/pak-free-tools/image-compressor.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a class="active" href="image-compressor.html">Image Compressor</a><a href="jpg-to-png.html">JPG to PNG</a><a href="compress-image-to-20kb.html">Compress to 20KB</a></nav></div></header>
+<main>
+<section class="toolbox"><p class="breadcrumb"><a href="index.html">Home</a> › Image Compressor</p>
+<p class="breadcrumb"><a href="index.html">Home</a> › Image Compressor</p>
+<p class="breadcrumb"><a href="index.html">Home</a> › Image Compressor</p>
+
+<h1>Image Compressor — Compress JPG &amp; PNG Photos Free</h1>
+<p class="sub">JPG ya PNG photo chunein, quality set karein, size kam karein. Photo aap ke browser me hi compress hoti hai — server par upload nahi hoti.</p>
+<label for="imgInput">Image choose karein (JPG / PNG):</label>
+<input type="file" id="imgInput" accept="image/jpeg,image/png,image/webp">
+<label for="quality">Quality: <span id="qVal">80%</span> <span class="muted">(zyada quality = bara size, kam quality = chhota size)</span></label>
+<input type="range" id="quality" min="10" max="95" value="80">
+<label for="maxWidth">Max width (pixels, optional):</label>
+<input type="number" id="maxWidth" value="1600" min="200" max="4000">
+<div class="row"><button class="btn" onclick="compressImage()">Compress Image →</button><a class="btn btn-outline" id="downloadBtn" style="display:none" download="compressed.jpg">⬇ Download Compressed Image</a></div>
+<div id="imgResult"></div>
+<img id="preview" class="preview" style="display:none" alt="Compressed image preview">
+<p class="muted small">Privacy: aap ki photo sirf aap ke browser me process hoti hai, kisi server par nahi jati.</p>
+<p class="muted">🔒 100% in your browser, no sign-up, no upload — your photos never leave your device.</p>
+<p class="muted">🔒 100% in your browser, no sign-up, no upload — your photos never leave your device.</p>
+<p class="muted">🔒 100% in your browser, no sign-up, no upload — your photos never leave your device.</p>
+</section>
+<section class="guide">
+<h2>Why Image Compressor Matters in Pakistan</h2><p>Pakistan me har koi rozana photos bhejta hai — WhatsApp par family ko, Facebook par doston ko, aur Daraz ya apni website par products ki photos. Lekin aaj kal ke mobile phones ki photos boht bari hoti hain: aik photo 2 se 5 MB ki ho sakti hai. Bari photo bhejne me waqt lagta hai, mobile data zyada kharch hota hai, aur slow internet par to photo kabhi kabhi bheji hi nahi jati.</p><p>Website owners ke liye bari photos aur bhi bara masla hain. Agar aap ki website par 10 photos hain aur har photo 3 MB ki hai, to page khulne me 30 MB download karna parta hai. Aise page ko khulne me 10 se 20 second lag sakte hain, aur zyada tar log itna intezar kiye baghair wapis chale jate hain. Google bhi slow websites ko neeche rank karta hai.</p><p>Is image compressor se aap photo ko apne browser me hi chhota kar sakte hain. Photo kisi server par upload nahi hoti, is liye aap ki private photos mehfooz rehti hain. Quality 80 percent par photo dekhne me lagbhag waisi hi lagti hai, lekin size 80 se 90 percent tak kam ho jata hai. Ye passport photo, job application aur online form ke liye bhi kaam aata hai.</p><h2>How to Use the Image Compressor</h2><p>Photo compress karna aik minute ka kaam hai — bas neeche diye gaye steps follow karein:</p><ol><li>Choose a JPG, PNG or WebP image from your phone or computer.</li><li>Set the quality slider — 80 percent is the best balance of size and quality.</li><li>Set the max width if you want, for example 1600 pixels for a website photo.</li><li>Tap “Compress Image” and compare the before and after sizes below.</li><li>Tap “Download Compressed Image” to save the smaller photo.</li></ol><h2>A Worked Example</h2><p>Suppose aap ne apne phone se aik photo li hai jo 2.4 MB ki hai aur us ka size 4032 by 3024 pixels hai. Aap is tool me wo photo chunte hain, quality 80 percent aur max width 1600 pixels rakhte hain. “Compress Image” dabate hi aap ko dikhega ke nayi photo sirf 220 KB ki hai — yani 91 percent chhoti, lekin mobile screen par dekhne me wo pehli jaisi hi lagti hai.</p><p>Aik aur example: passport photo ya online form ke liye photo 20 KB ki chahiye hoti hai. Aam compressor se photo 100 KB tak to aa jati hai, lekin 20 KB ke liye aap ko <a href="compress-image-to-20kb.html">Compress Image to 20KB</a> wala page use karna chahiye, jo khaas isi kaam ke liye bana hai. Isi tarah 100 KB ki limit ke liye <a href="compress-image-to-100kb.html">Compress Image to 100KB</a> page hai.</p><p>Website ke liye example: agar aap ki shop ki website par 10 product photos hain aur har aik 3 MB ki hai, to page 30 MB ka ho jata hai. Har photo ko 80 percent quality aur 1600 pixels par compress karne ke baad har photo 200 KB ki reh jati hai, aur poora page sirf 2 MB ka ho jata hai — yani 15 guna tez. Aap ke customers ko page foran khul kar dikhega.</p><h2>Tips for Best Results</h2><ul><li><b>80 percent quality rakhein:</b> Ye behtareen balance hai — photo dekhne me lagbhag waisi hi rehti hai aur size boht kam ho jata hai. Sirf print ke liye 90 percent use karein, aur sirf WhatsApp ke liye 60 percent bhi kaafi hai.</li><li><b>Max width 1600 rakhein:</b> Website aur social media par photo 1600 pixels se zyada chaudi dikhayi nahi deti. Is se zyada width sirf file ka size barhati hai, quality nahi.</li><li><b>Pehle original ki copy rakhein:</b> Compress karne se pehle apni original photo ki aik copy alag folder me rakh lein. Compressed photo se original wapis nahi banti, aur baad me aap ko bari photo chahiye ho sakti hai.</li><li><b>PNG ko JPG me badalna theek hai:</b> Photos ke liye JPG, PNG se chhota hota hai. Is tool se PNG photo compress karne par wo JPG me badal jati hai — ye theek hai, lekin agar aap ko PNG hi chahiye to <a href="jpg-to-png.html">JPG to PNG Converter</a> use karein.</li></ul><h2>Common Mistakes to Avoid</h2><ul><li><b>Quality 10 percent rakhna:</b> Quality jitni kam hogi, photo utni hi kharab dikhegi. 10 ya 20 percent par chehre aur likhai dhundli ho jati hai. Aam kaam ke liye 60 se 80 percent ke darmiyan rakhein.</li><li><b>Pehle se chhoti photo ko compress karna:</b> Agar photo pehle se 50 KB ki hai, to compress karne se wo 45 KB ki hogi — koi khaas farq nahi parega. Ye tool bari photos ke liye hai, chhoti photos ke liye nahi.</li><li><b>Download karna bhoolna:</b> Compress karne ke baad “Download Compressed Image” dabana zaroori hai. Agar aap page band kar dein to compressed photo khatam ho jayegi, kyunki ye sirf aap ke browser me banti hai.</li><li><b>Original photo delete karna:</b> Compressed photo download karne ke baad foran original delete na karein. Pehle compressed photo khol kar dekh lein ke wo theek hai, phir original ko backup me rakhein.</li></ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>Is this image compressor free?</h3><p>Yes, it is 100 percent free with no sign-up and no payment. You can compress as many photos as you like. Your photos are processed inside your own browser and are never uploaded to any server, so your private and family photos stay completely safe on your own device.</p><h3>Will compression reduce quality a lot?</h3><p>At 80 percent quality, most photos look almost the same as the original but become 80 to 90 percent smaller. Use 90 percent when you want the best quality, for example for printing, and 60 percent when you want the smallest file, for example for WhatsApp. Below 50 percent, faces and text start looking blurry.</p><h3>What formats are supported?</h3><p>JPG, PNG and WebP images can be uploaded. The compressed output is JPG, because JPG is the smallest format for photos. If you need a PNG file instead — for a logo or a screenshot — use the JPG to PNG Converter after compressing, or compress the PNG on the Compress Image to 20KB page.</p><h3>Is there a size limit on photos?</h3><p>There is no fixed limit on this page, but very large photos — for example, a 20 MB photo from a DSLR camera — can take a few seconds to process on a slow phone. For best results, use photos up to about 10 MB. The tool works fully in your browser, so the speed depends on your own phone or computer.</p><h3>Are my photos uploaded to a server?</h3><p>No. Your photo is read and compressed inside your own browser using canvas technology. It is never sent to any server, never stored and never shared with anyone. You can even turn off your internet after the page loads and the compressor will still work.</p><h3>Can I compress a photo to exactly 20KB?</h3><p>Not with this general compressor — it reduces size by quality, not to an exact target. For an exact size, use the Compress Image to 20KB page for passport photos and the Compress Image to 100KB page for job portals. Those pages adjust quality and size again and again until the file reaches your target size.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="jpg-to-png.html">🖼️ JPG to PNG Converter →</a><a href="compress-image-to-20kb.html">🪪 Compress Image to 20KB →</a><a href="compress-image-to-100kb.html">📄 Compress Image to 100KB →</a><a href="whatsapp-link-generator.html">💬 WhatsApp Link Generator →</a><a href="word-counter.html">📝 Word Counter →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="jpg-to-png.html">🖼️ JPG to PNG Converter</a><br><a href="compress-image-to-20kb.html">🪪 Compress Image to 20KB</a><br><a href="compress-image-to-100kb.html">📄 Compress Image to 100KB</a><br></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Your photos are never uploaded to any server.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+var origFile=null, origSize=0;
+document.getElementById("quality").addEventListener("input",function(){ document.getElementById("qVal").textContent=this.value+"%"; });
+document.getElementById("imgInput").addEventListener("change",function(){ origFile=this.files[0]; if(origFile){ origSize=origFile.size; showPreview(origFile); } });
+function fmt(b){ if(b<1024) return b+" B"; if(b<1024*1024) return (b/1024).toFixed(1)+" KB"; return (b/1024/1024).toFixed(2)+" MB"; }
+function showPreview(file){ var r=new FileReader(); r.onload=function(e){ var p=document.getElementById("preview"); p.src=e.target.result; p.style.display="block"; }; r.readAsDataURL(file); }
+function compressImage(){
+  if(!origFile){ showToast("Pehle image choose karein"); return; }
+  var q=document.getElementById("quality").value/100;
+  var maxW=parseInt(document.getElementById("maxWidth").value)||1600;
+  var img=new Image();
+  img.onload=function(){
+    var scale=Math.min(1, maxW/img.width);
+    var c=document.createElement("canvas"); c.width=Math.round(img.width*scale); c.height=Math.round(img.height*scale);
+    var ctx=c.getContext("2d"); ctx.drawImage(img,0,0,c.width,c.height);
+    c.toBlob(function(blob){
+      if(!blob){ showToast("Compress nahi hua, dobara try karein"); return; }
+      var url=URL.createObjectURL(blob);
+      var saved=origSize-blob.size, pct=origSize?Math.round(saved/origSize*100):0;
+      document.getElementById("imgResult").innerHTML='<div class="result"><b>Original:</b> '+fmt(origSize)+' &nbsp; <b>Compressed:</b> '+fmt(blob.size)+' &nbsp; <b>Saved:</b> '+fmt(saved)+' ('+pct+'% chhota)</div>';
+      var d=document.getElementById("downloadBtn"); d.href=url; d.style.display="inline-block";
+      d.download="compressed-"+origFile.name.replace(/\.[^.]+$/,"")+".jpg";
+      var p=document.getElementById("preview"); p.src=url; p.style.display="block";
+      showToast("Image compress ho gayi!");
+    },"image/jpeg",q);
+  };
+  img.onerror=function(){ showToast("Image load nahi hui, dosri image try karein"); };
+  img.src=URL.createObjectURL(origFile);
+}
+</script>
+</body>
+</html>

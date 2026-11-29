@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Code Generator Free Online — No Sign-Up</title>
+<meta name="description" content="Create a free QR code online for any text, link or WhatsApp number. Download the QR image, no sign-up, no upload. Works on mobile in Pakistan, free.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/qr-code-generator.html">
+<meta property="og:title" content="QR Code Generator Free Online — No Sign-Up">
+<meta property="og:description" content="Create a free QR code online for any text, link or WhatsApp number. Download the QR image — no sign-up, no upload.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/qr-code-generator.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"QR Code Generator","url":"https://ahmadlashari55.github.io/pak-free-tools/qr-code-generator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I create a QR code for free?","acceptedAnswer":{"@type":"Answer","text":"Type your text or link in the box above and press 'Generate QR Code'. The QR image appears instantly, and you can download it with one tap. There is no sign-up, no payment and no limit on how many codes you make. Use 300 by 300 pixels for screens and 500 by 500 pixels if you want to print the code on a banner or card."}},{"@type":"Question","name":"Can I make a QR code for my WhatsApp number?","acceptedAnswer":{"@type":"Answer","text":"Yes. Type your Pakistani mobile number, for example 03001234567, and the tool will offer a WhatsApp Chat QR. It first turns your number into a wa.me link, like https://wa.me/923001234567, and then makes a QR code for that link. When someone scans it, WhatsApp opens straight into a chat with you, without saving your number."}},{"@type":"Question","name":"What can I put in a QR code?","acceptedAnswer":{"@type":"Answer","text":"You can put almost any text in a QR code — a website link, a WhatsApp number, an email address, a Wi-Fi password, or a short message. Most people in Pakistan use it for a website link or a WhatsApp chat link, because those are the two things customers need most. Keep the text short, so the code stays simple and scans fast."}},{"@type":"Question","name":"Is my text or number uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"Your text is only used in your own browser to build the QR request, and it is not stored anywhere. The QR image itself is made by api.qrserver.com from your text or link only, and nothing else is sent. There is no sign-up and no account. But remember that anyone who scans your QR can read what is inside it, so do not put private details in a public code."}},{"@type":"Question","name":"Why is my QR code not scanning?","acceptedAnswer":{"@type":"Answer","text":"The most common reason is that the code is printed too small or too blurry, so the phone camera cannot read it. Print it at 500 by 500 pixels and at least 3 to 4 centimetres wide, with good contrast on a white background. A very long link also makes a dense code that is harder to scan — shorten the link and try again, and test it with your own phone first."}},{"@type":"Question","name":"Can I generate a QR code on my mobile phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open this page in your phone's browser, type your text or link, and press Generate. The QR appears instantly, and you can download the image to your phone's Downloads folder. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or pay anything."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to generate a QR code","step":[{"@type":"HowToStep","text":"Type your text or link — a website address, a WhatsApp number like 03001234567, or any text."},{"@type":"HowToStep","text":"Choose the QR size — 300 by 300 for screens, and 500 by 500 for printing."},{"@type":"HowToStep","text":"Press 'Generate QR Code'. The QR image appears instantly below."},{"@type":"HowToStep","text":"Scan it with your phone camera to test that it opens the right link or chat."},{"@type":"HowToStep","text":"Tap 'Download QR Code' to save the image, then print it on your banner, card or parcel."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Generators","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":3,"name":"QR Code Generator","item":"https://ahmadlashari55.github.io/pak-free-tools/qr-code-generator.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="qr-code-generator.html">QR Code Generator</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Generators</a> › QR Code Generator</p>
+<h1>QR Code Generator Free Online</h1>
+<p class="sub">Apna text, link ya WhatsApp number likhein — QR code foran ban jayega. Dukaan, visiting card ya parcel par print karne ke liye download karein.</p>
+<label for="qrText">Text ya link likhein (website, WhatsApp number, ya koi bhi text):</label>
+<input type="text" id="qrText" value="https://ahmadlashari55.github.io/pak-free-tools/" placeholder="Example: https://example.com ya 03001234567">
+<label for="qrSize">QR code size:</label>
+<select id="qrSize"><option value="200">200 × 200 px (chhota)</option><option value="300" selected>300 × 300 px (standard)</option><option value="500">500 × 500 px (print ke liye)</option></select>
+<div class="row"><button class="btn" onclick="makeQR()">Generate QR Code →</button><button class="btn btn-outline" onclick="copyText('qrText')">📋 Copy Text</button><a class="btn btn-outline" id="downloadBtn" href="#" download="qr-code.png" target="_blank" rel="noopener">⬇️ Download QR Code</a></div>
+<div class="result" id="qrResult">QR code yahan dikhega.</div>
+<div class="qr-box" id="qrBox" style="display:none"><img id="qrImg" src="" alt="Generated QR code" width="300" height="300"></div>
+<div id="waBox" style="display:none;margin-top:12px"><p><b>WhatsApp number lagta hai!</b> Is number ke liye WhatsApp chat QR bhi bana sakte hain:</p><div class="row"><button class="btn btn-outline" type="button" onclick="makeWaQR()">💬 WhatsApp Chat QR Banayein</button></div><p class="muted small" id="waLinkOut"></p></div>
+<p class="small muted">QR code api.qrserver.com se banta hai — sirf aap ka text ya link use hota hai. QR ko scan karne se wahi text ya link khulta hai.</p>
+<p class="muted">🔒 100% in your browser · No sign-up · No upload</p>
+</section>
+<section class="guide">
+<h2>Why a QR Code Generator Matters in Pakistan</h2>
+<p>Pakistan me QR code har jagah kaam aata hai. Dukaan-daar apne counter par QR lagate hain, sellers apne parcel par QR print karte hain, aur students apne assignment ya project ka link QR me badal kar share karte hain. Aik scan se number save kiye baghair chat khul jati hai ya website khul jati hai — likhne aur ghalti ki koi gunjaish nahi rehti.</p><p>WhatsApp ke liye QR khaas tor par mufeed hai. Pakistan me WhatsApp hi sab se bara business channel hai, aur wa.me link ka QR code dukaan ke banner, visiting card ya parcel par print karwa dein to customer sirf phone se scan karke aap ko message kar sakta hai. Number likhne, save karne ya ghalat dial karne ki zaroorat nahi.</p><p>Ye tool bilkul muft hai aur koi account nahi mangta. Aap apna text, link ya WhatsApp number likhte hain, QR code foran ban jata hai, aur aap use download karke print kar sakte hain — bina kisi app ya payment ke.</p>
+<h2>How to Use the QR Code Generator</h2>
+<p>QR code banana asaan hai — bas neeche diye gaye steps follow karein:</p>
+<ol><li>Type your text or link — a website address, a WhatsApp number like 03001234567, or any text you want to share.</li><li>Choose the QR size — 300 by 300 is best for screens, and 500 by 500 is best for printing on a banner or card.</li><li>Press 'Generate QR Code'. The QR image appears instantly below — scan it with your phone camera to test it.</li><li>Tap 'Download QR Code' to save the image, then print it on your shop banner, visiting card or parcel.</li><li>If you typed a Pakistani mobile number, tap 'WhatsApp Chat QR' to make a QR that opens a WhatsApp chat directly.</li></ol>
+<h2>A Worked Example</h2>
+<p>Suppose you run a small shop in Rahim Yar Khan and your WhatsApp number is 03001234567. You type the number here and tap 'WhatsApp Chat QR'. The tool first turns the number into a wa.me link — https://wa.me/923001234567 — and then makes a QR code for that link.</p><p>You download the QR at 500 by 500 pixels and print it on your shop banner. A customer walks in, points their phone camera at the QR, and WhatsApp opens straight into a chat with you — no number to type, no number to save, and no wrong number.</p><p>The same idea works for a website. Type your Daraz store link or your portfolio link, generate the QR, and print it on your visiting card. Anyone who scans it lands on your page in one tap, even if they have never heard of you before.</p>
+<h2>Tips for the Best Result</h2>
+<ul><li><b>Use 500px for printing:</b> A 200-pixel QR looks fine on a screen but blurry in print. Use 500 by 500 pixels for banners, cards and parcels, so the code stays sharp.</li><li><b>Test the QR before you print:</b> Scan the QR with your own phone before printing hundreds of copies. Check that it opens the right link or the right WhatsApp chat.</li><li><b>Keep the link short:</b> Short links make simpler QR codes that scan faster. Use a short wa.me link or a short page link instead of a very long address.</li><li><b>Print it big enough:</b> A QR on a banner should be at least 3 to 4 centimetres wide, so a phone can scan it from a normal distance. Too small, and the camera cannot read it.</li></ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul><li><b>Using a long, messy link:</b> Very long links make dense, hard-to-scan QR codes. Shorten the link first, or use a wa.me link, which is already short and clean.</li><li><b>Printing too small:</b> A tiny QR on a card looks neat but does not scan. Print it big enough for a phone camera to read it easily from arm's length.</li><li><b>Not testing after printing:</b> Printers sometimes blur the code or cut its edges. Always scan a printed copy before you hand it out or stick it on a banner.</li><li><b>Putting private text in a public QR:</b> Anyone who scans a QR can read what is inside it. Do not put passwords, CNIC numbers or private details in a QR you share publicly.</li></ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I create a QR code for free?</h3><p>Type your text or link in the box above and press &#x27;Generate QR Code&#x27;. The QR image appears instantly, and you can download it with one tap. There is no sign-up, no payment and no limit on how many codes you make. Use 300 by 300 pixels for screens and 500 by 500 pixels if you want to print the code on a banner or card.</p>
+<h3>Can I make a QR code for my WhatsApp number?</h3><p>Yes. Type your Pakistani mobile number, for example 03001234567, and the tool will offer a WhatsApp Chat QR. It first turns your number into a wa.me link, like https://wa.me/923001234567, and then makes a QR code for that link. When someone scans it, WhatsApp opens straight into a chat with you, without saving your number.</p>
+<h3>What can I put in a QR code?</h3><p>You can put almost any text in a QR code — a website link, a WhatsApp number, an email address, a Wi-Fi password, or a short message. Most people in Pakistan use it for a website link or a WhatsApp chat link, because those are the two things customers need most. Keep the text short, so the code stays simple and scans fast.</p>
+<h3>Is my text or number uploaded to a server?</h3><p>Your text is only used in your own browser to build the QR request, and it is not stored anywhere. The QR image itself is made by api.qrserver.com from your text or link only, and nothing else is sent. There is no sign-up and no account. But remember that anyone who scans your QR can read what is inside it, so do not put private details in a public code.</p>
+<h3>Why is my QR code not scanning?</h3><p>The most common reason is that the code is printed too small or too blurry, so the phone camera cannot read it. Print it at 500 by 500 pixels and at least 3 to 4 centimetres wide, with good contrast on a white background. A very long link also makes a dense code that is harder to scan — shorten the link and try again, and test it with your own phone first.</p>
+<h3>Can I generate a QR code on my mobile phone?</h3><p>Yes. Open this page in your phone&#x27;s browser, type your text or link, and press Generate. The QR appears instantly, and you can download the image to your phone&#x27;s Downloads folder. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or pay anything.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="whatsapp-link-generator.html">💬 WhatsApp Link Generator →</a><a href="password-generator.html">🔐 Strong Password Generator →</a><a href="word-counter.html">📝 Word Counter →</a><a href="english-to-urdu.html">🌐 English to Urdu Translator →</a><a href="jpg-to-pdf.html">🖼️ JPG to PDF Converter →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. The QR code image is made by api.qrserver.com from your text or link only.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function qrUrl(text, size){
+  return "https://api.qrserver.com/v1/create-qr-code/?size=" + size + "x" + size + "&data=" + encodeURIComponent(text);
+}
+function makeQR(){
+  var text = document.getElementById("qrText").value.trim();
+  if(!text){ document.getElementById("qrResult").textContent = "Pehle kuch likhein — link, number ya koi bhi text."; return; }
+  var size = document.getElementById("qrSize").value;
+  var url = qrUrl(text, size);
+  var img = document.getElementById("qrImg");
+  img.src = url; img.width = size; img.height = size;
+  document.getElementById("qrBox").style.display = "block";
+  var dl = document.getElementById("downloadBtn");
+  dl.href = url; dl.download = "qr-code.png";
+  document.getElementById("qrResult").innerHTML = "<b>QR code tayyar hai:</b> " + escHtml(text) + "<br><span class='muted small'>Scan karein to yehi text ya link khulega. Download par QR image save ho jayegi.</span>";
+  var wa = pftWaLink(text, "");
+  var box = document.getElementById("waBox");
+  if(wa.valid || text.indexOf("wa.me") === 0 || /^\+?92\d{10}$/.test(text.replace(/\s/g,"")) || /^03\d{9}$/.test(text.replace(/\s/g,""))){
+    box.style.display = "block";
+    document.getElementById("waLinkOut").textContent = "WhatsApp link: " + wa.url;
+  } else box.style.display = "none";
+  showToast("QR code ban gaya!");
+}
+function escHtml(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function makeWaQR(){
+  var text = document.getElementById("qrText").value.trim();
+  var wa = pftWaLink(text, "");
+  if(!wa.valid){ document.getElementById("qrResult").textContent = "Ye number WhatsApp link ke liye theek nahi hai. Pakistani number jaise 03001234567 likhein."; return; }
+  var size = document.getElementById("qrSize").value;
+  var url = qrUrl(wa.url, size);
+  var img = document.getElementById("qrImg");
+  img.src = url;
+  document.getElementById("qrBox").style.display = "block";
+  var dl = document.getElementById("downloadBtn");
+  dl.href = url; dl.download = "whatsapp-qr-code.png";
+  document.getElementById("qrResult").innerHTML = "<b>WhatsApp QR code tayyar hai:</b> " + escHtml(wa.url) + "<br><span class='muted small'>Scan karne se WhatsApp me aap ki chat khul jayegi — number save karne ki zaroorat nahi.</span>";
+  document.getElementById("waLinkOut").textContent = "WhatsApp link: " + wa.url;
+  showToast("WhatsApp QR code ban gaya!");
+}
+document.getElementById("qrText").addEventListener("input", makeQR);
+document.getElementById("qrSize").addEventListener("change", makeQR);
+makeQR();
+</script>
+</body>
+</html>

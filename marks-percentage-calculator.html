@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marks Percentage Calculator — BISE Grade & Division</title>
+<meta name="description" content="Free marks percentage calculator for Pakistan. Enter obtained and total marks to get your percentage, BISE grade and division instantly — free, no sign-up.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/marks-percentage-calculator.html">
+<meta property="og:title" content="Marks Percentage Calculator — BISE Grade & Division">
+<meta property="og:description" content="Calculate your marks percentage, BISE grade and division in seconds. Free, simple and private — Matric, FSc and university marks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/marks-percentage-calculator.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Marks Percentage Calculator","url":"https://ahmadlashari55.github.io/pak-free-tools/marks-percentage-calculator.html","applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my marks percentage?","acceptedAnswer":{"@type":"Answer","text":"Divide your obtained marks by the total marks and multiply the answer by 100. For example, 850 marks out of 1100 is 850 divided by 1100, which equals 0.7727, and multiplied by 100 it becomes 77.27%. You can also type both numbers into the calculator above and it will do the same maths for you instantly."}},{"@type":"Question","name":"What is the BISE grading scale in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Most Punjab boards (BISE) use this scale: A+ for 80% and above, A for 70% to 79%, B for 60% to 69%, C for 50% to 59%, D for 40% to 49%, E for 33% to 39%, and Fail below 33%. Boards in other provinces follow a very similar scale, but the exact grade boundaries can differ slightly, so always confirm with your own board."}},{"@type":"Question","name":"What percentage is 1st division in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"In Pakistan, 1st division starts at 60% marks. A student with 60% or more gets 1st division, 45% to 59% is 2nd division, and 33% to 44% is 3rd division. Below 33% is a fail. Universities and employers in Pakistan usually ask for 1st division, so 60% is the target most students aim for."}},{"@type":"Question","name":"How many marks do I need for an A+ grade?","acceptedAnswer":{"@type":"Answer","text":"You need 80% of the total marks for an A+ grade. For example, if your paper is out of 1100 marks, you need 880 marks for A+. The calculator above tells you exactly how many more marks you need for the next grade, so if you have 850 out of 1100, it will show that 30 more marks would take you to A+."}},{"@type":"Question","name":"Is 33% the passing marks in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Yes, 33% is the passing marks for most BISE board exams in Pakistan, including Matric and Intermediate. A student who scores below 33% fails that subject. Some universities and professional exams use higher passing marks, such as 40% or 50%, so check the rules of your own board or university before assuming 33% is enough."}},{"@type":"Question","name":"Can I use this calculator for Matric, FSc and university marks?","acceptedAnswer":{"@type":"Answer","text":"Yes, this calculator works for any exam where you know your obtained marks and total marks. It works for Matric, FSc, FA, ICS, ICom, university semesters, entry tests and even class tests. Just type the obtained and total marks from your result card and you will get the percentage, grade and division in one click."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use the Marks Percentage Calculator","step":[{"@type":"HowToStep","text":"Type your obtained marks in the first box, for example 850."},{"@type":"HowToStep","text":"Type the total marks of the exam in the second box, for example 1100."},{"@type":"HowToStep","text":"Press Calculate, or just wait — the result updates automatically as you type."},{"@type":"HowToStep","text":"Read your percentage, BISE grade, division and the marks needed for the next grade, then press Copy Result to save it."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":2,"name":"Education Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":3,"name":"Marks Percentage Calculator","item":"https://ahmadlashari55.github.io/pak-free-tools/marks-percentage-calculator.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="marks-percentage-calculator.html">Marks Percentage</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Education Tools</a> › Marks Percentage Calculator</p>
+<h1>Marks Percentage Calculator — BISE Grade &amp; Division</h1>
+<p class="sub">Obtained marks aur total marks likhein — percentage, BISE grade aur division foran mil jayegi. Matric, FSc, FA aur university ke result ke liye free hai.</p>
+<label for="obtained">Obtained Marks (jitne number aaye):</label>
+<input type="number" id="obtained" value="850" min="0" placeholder="Example: 850">
+<label for="total">Total Marks (kul number):</label>
+<input type="number" id="total" value="1100" min="1" placeholder="Example: 1100">
+<div class="preset-row"><button class="preset active" onclick="setMarks(850,1100,this)">850 / 1100</button><button class="preset" onclick="setMarks(900,1100,this)">900 / 1100</button><button class="preset" onclick="setMarks(450,550,this)">450 / 550</button><button class="preset" onclick="setMarks(1050,1100,this)">1050 / 1100</button></div>
+<div class="row"><button class="btn" onclick="calcMarks()">Calculate Percentage →</button><button class="btn btn-outline" onclick="copyText('marksResult')">📋 Copy Result</button></div>
+<div class="result" id="marksResult">Calculate dabayein — result yahan dikhega.</div>
+<p class="muted small">100% in your browser · No sign-up · No upload</p>
+<table class="bill">
+<tr><th>Percentage</th><th>Grade</th><th>Division</th></tr>
+<tr><td>80% and above</td><td>A+</td><td>1st Division</td></tr>
+<tr><td>70% – 79%</td><td>A</td><td>1st Division</td></tr>
+<tr><td>60% – 69%</td><td>B</td><td>1st Division</td></tr>
+<tr><td>50% – 59%</td><td>C</td><td>2nd Division</td></tr>
+<tr><td>45% – 49%</td><td>D</td><td>2nd Division</td></tr>
+<tr><td>40% – 44%</td><td>D</td><td>3rd Division</td></tr>
+<tr><td>33% – 39%</td><td>E</td><td>3rd Division</td></tr>
+<tr><td>Below 33%</td><td>Fail</td><td>Fail</td></tr>
+</table>
+<p class="muted small">Grade scale Punjab BISE style hai — boards me thora farq ho sakta hai, apne board ki official grading scheme check kar lein.</p>
+</section>
+<section class="guide">
+<h2>Why Marks Percentage Matters in Pakistan</h2>
+<p>Pakistan me aap ke marks sirf aik number nahi hote — ye aap ka mustaqbil tay karte hain. Matric aur FSc ke marks se merit banta hai, aur merit se tay hota hai ke aap ko medical college, engineering university ya achi government job milegi ya nahi. MBBS, engineering aur CSS jaisi fields me aik ya do number ka farq bhi merit list me aap ki position badal sakta hai. Is liye apni percentage sahi tareeqe se nikalna bohat zaroori hai.</p>
+<p>Percentage aap ko ye bhi batati hai ke aap kahan khare hain. Agar aap ki percentage 77% hai, to aap ko pata hona chahiye ke aap A grade me hain aur 1st division me hain — aur sirf 3% aur mehnat se aap A+ tak pohanch sakte hain. Ye choti si maloomat aap ko agle exam ke liye aik clear target deti hai. Parents, teachers aur admission offices bhi percentage hi poochte hain, raw marks nahi, kyunki percentage har exam ko aik hi scale par compare karne ka tareeqa hai.</p>
+<p>Scholarships ke liye bhi percentage hi dekhi jati hai. Pakistan me HEC, Punjab Education Endowment Fund (PEEF) aur boht si universities ki scholarships ke liye kam se kam 60% ya 70% marks chahiye hote hain. Agar aap ko apni percentage ka theek andaza nahi hoga, to aap scholarship ke liye apply karne ka mauqa bhi kho sakte hain. Is liye result aate hi apni percentage, grade aur division nikal lein — aur is calculator se ye kaam aik second me ho jata hai.</p>
+<h2>How to Use the Marks Percentage Calculator</h2>
+<ol>
+<li>Type your obtained marks in the first box, for example 850.</li>
+<li>Type the total marks of the exam in the second box, for example 1100.</li>
+<li>Press Calculate, or just wait — the result updates automatically as you type.</li>
+<li>Read your percentage, BISE grade, division and the marks needed for the next grade, then press Copy Result to save it.</li>
+</ol>
+<p>Calculator khud-ba-khud hisaab karta hai, aap ko koi formula yaad rakhne ki zaroorat nahi. Result card ya DMC (Detailed Marks Certificate) se numbers copy karke yahan likhein, aur foran percentage dekh lein.</p>
+<h2>A Worked Example</h2>
+<p>Maan lein ke aap ne Matric me <b>850 marks</b> liye hain aur total marks <b>1100</b> the. Formula ye hai: 850 ÷ 1100 × 100 = <b>77.27%</b>. Punjab BISE grading scale ke mutabiq 77.27% par aap ko <b>Grade A</b> milta hai, aur kyunki 77.27% 60% se zyada hai, aap ki division <b>1st Division</b> banti hai.</p>
+<p>Ab dekhte hain ke agla grade kitni door hai. A+ ke liye 80% chahiye, aur 1100 ka 80% hota hai 880 marks. Aap ke paas 850 hain, to aap ko A+ ke liye <b>30 mazeed marks (880)</b> chahiye honge. Ye 30 marks aik ya do subjects me behtari se hasil ho sakte hain — yehi woh clear target hai jo aap ko agle exam ya rechecking ki darkhwast ke waqt kaam aata hai. Calculator ye "next grade" wala hisaab bhi khud karta hai.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Result card se numbers lein:</b> Apne DMC ya result card par likhe obtained aur total marks hi likhein — andaze se likhe numbers ghalat percentage denge.</li>
+<li><b>Total marks check karein:</b> Matric ka total 1100 hota hai, lekin kuch exams ka total 550 ya 1000 bhi hota hai. Ghalat total likhne se percentage bilkul ghalat ho jayegi.</li>
+<li><b>Next grade ka target set karein:</b> Calculator jo "marks needed for next grade" batata hai, us ko apna target bana lein aur us hisaab se mehnat ki planning karein.</li>
+<li><b>Percentage ko grade ke saath samjhein:</b> Sirf percentage na dekhein — grade aur division bhi dekhein, kyunki admission forms aur job applications me teeno cheezein poochi jati hain.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Obtained aur total ulta likhna:</b> Sab se aam ghalti ye hai ke log obtained ki jagah total aur total ki jagah obtained likh dete hain, jis se percentage 100% se bhi zyada aa jati hai.</li>
+<li><b>Practical marks bhool jana:</b> Science subjects me practical ke marks bhi total me shamil hote hain — sirf theory ke marks likhne se percentage ghalat ho jayegi.</li>
+<li><b>Rounding par ladna:</b> 77.27% aur 77.3% me koi farq nahi — boards do decimal tak hi percentage likhte hain, is liye choti rounding par pareshan na hon.</li>
+<li><b>Har board ka scale aik jaisa samajhna:</b> Punjab BISE ka scale aur kisi dosre board ya university ka scale thora mukhtalif ho sakta hai — apne board ki official scheme zaroor check karein.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I calculate my marks percentage?</h3><p>Divide your obtained marks by the total marks and multiply the answer by 100. For example, 850 marks out of 1100 is 850 divided by 1100, which equals 0.7727, and multiplied by 100 it becomes 77.27%. You can also type both numbers into the calculator above and it will do the same maths for you instantly.</p>
+<h3>What is the BISE grading scale in Pakistan?</h3><p>Most Punjab boards (BISE) use this scale: A+ for 80% and above, A for 70% to 79%, B for 60% to 69%, C for 50% to 59%, D for 40% to 49%, E for 33% to 39%, and Fail below 33%. Boards in other provinces follow a very similar scale, but the exact grade boundaries can differ slightly, so always confirm with your own board.</p>
+<h3>What percentage is 1st division in Pakistan?</h3><p>In Pakistan, 1st division starts at 60% marks. A student with 60% or more gets 1st division, 45% to 59% is 2nd division, and 33% to 44% is 3rd division. Below 33% is a fail. Universities and employers in Pakistan usually ask for 1st division, so 60% is the target most students aim for.</p>
+<h3>How many marks do I need for an A+ grade?</h3><p>You need 80% of the total marks for an A+ grade. For example, if your paper is out of 1100 marks, you need 880 marks for A+. The calculator above tells you exactly how many more marks you need for the next grade, so if you have 850 out of 1100, it will show that 30 more marks would take you to A+.</p>
+<h3>Is 33% the passing marks in Pakistan?</h3><p>Yes, 33% is the passing marks for most BISE board exams in Pakistan, including Matric and Intermediate. A student who scores below 33% fails that subject. Some universities and professional exams use higher passing marks, such as 40% or 50%, so check the rules of your own board or university before assuming 33% is enough.</p>
+<h3>Can I use this calculator for Matric, FSc and university marks?</h3><p>Yes, this calculator works for any exam where you know your obtained marks and total marks. It works for Matric, FSc, FA, ICS, ICom, university semesters, entry tests and even class tests. Just type the obtained and total marks from your result card and you will get the percentage, grade and division in one click.</p>
+</section>
+<div class="tools-list"><a href="cgpa-calculator.html">🎓 CGPA Calculator Pakistan →</a><a href="word-counter.html">📝 Word Counter →</a><a href="english-to-urdu.html">🌐 English to Urdu Translator →</a><a href="zakat-calculator.html">🕌 Zakat Calculator →</a><a href="index.html">🏠 All Tools →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="marks-percentage-calculator.html">Marks Percentage Calculator</a><br><a href="cgpa-calculator.html">CGPA Calculator</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Grades follow the Punjab BISE style scale; boards can differ slightly.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)?0:v; }
+function setMarks(ob, tot, btn){
+  document.getElementById("obtained").value=ob;
+  document.getElementById("total").value=tot;
+  var ps=document.querySelectorAll(".preset"); for(var i=0;i<ps.length;i++){ ps[i].classList.remove("active"); }
+  if(btn) btn.classList.add("active");
+  calcMarks();
+}
+function calcMarks(){
+  var ob=num("obtained"), tot=num("total");
+  var el=document.getElementById("marksResult");
+  if(tot<=0){ el.innerHTML="Total marks 0 se zyada hone chahiye."; return; }
+  if(ob<0){ el.innerHTML="Obtained marks 0 se kam nahi ho sakte."; return; }
+  var r=pftMarks(ob, tot);
+  var nextName={80:"A+",70:"A",60:"B",50:"C",40:"D",33:"E"}[r.nextBound]||"";
+  var nextLine = r.nextBound===null
+    ? "<b>Next grade:</b> A+ — aap already top grade par hain! 🎉"
+    : "<b>Marks needed for next grade ("+nextName+" — "+r.nextBound+"%):</b> "+r.needed+" more marks (total "+Math.ceil(tot*r.nextBound/100)+" / "+tot+")";
+  el.innerHTML =
+    "<span class='big-num'>"+r.pct.toFixed(2)+"%</span><br>"+
+    "<b>Grade:</b> "+r.grade+" &nbsp;·&nbsp; <b>Division:</b> "+r.division+"<br>"+
+    "<b>Marks:</b> "+ob+" / "+tot+"<br>"+nextLine+
+    "<br><span class='muted small'>Grade scale: A+ 80%+, A 70–79, B 60–69, C 50–59, D 40–49, E 33–39, Fail below 33 (Punjab BISE style).</span>";
+  showToast("Percentage calculate ho gayi!");
+}
+["obtained","total"].forEach(function(id){ document.getElementById(id).addEventListener("input",calcMarks); });
+calcMarks();
+</script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Converter — UPPER, lower &amp; Title Case Free</title>
+<meta name="description" content="Free case converter. Change text to UPPER CASE, lower case, Title Case, Sentence case or Capitalized Case instantly in your browser — no sign-up needed.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/case-converter.html">
+<meta property="og:title" content="Case Converter — UPPER, lower & Title Case Free">
+<meta property="og:description" content="Convert text to UPPER CASE, lower case, Title Case, Sentence case or Capitalized Case instantly. Free and private, right in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/case-converter.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Case Converter","url":"https://ahmadlashari55.github.io/pak-free-tools/case-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a case converter?","acceptedAnswer":{"@type":"Answer","text":"A case converter is a free online tool that changes the capitalisation of your text. It can turn text into UPPER CASE, lower case, Title Case, Sentence case or Capitalised Case with one click. You just paste your text, choose a case, and copy the result. It saves you from retyping long paragraphs when the capital letters are wrong."}},{"@type":"Question","name":"How do I convert text to Title Case?","acceptedAnswer":{"@type":"Answer","text":"Paste your text in the box above, then press the Title Case button. Every word will start with a capital letter, so 'hello world' becomes 'Hello World'. The result updates live as you type, and you can press Copy Result or Download .txt to save it. Title Case is the standard style for headings, book titles and YouTube video titles."}},{"@type":"Question","name":"What is the difference between Title Case and Capitalized Case?","acceptedAnswer":{"@type":"Answer","text":"Title Case makes the first letter of every word capital, so 'hello world' becomes 'Hello World'. Capitalized Case only makes the first letter of the first word capital, so 'hello world' becomes 'Hello world'. Use Title Case for headings and titles, and Capitalized Case when you only want the start of a line or sentence to be capital."}},{"@type":"Question","name":"Is my text uploaded anywhere when I use this tool?","acceptedAnswer":{"@type":"Answer","text":"No, your text is never uploaded anywhere. All conversion happens inside your own browser on your own device, and nothing is sent to any server. You can even disconnect your internet after the page loads and the tool will still work. That means your assignments, essays and business text stay completely private."}},{"@type":"Question","name":"Can I use this for Fiverr gig titles and YouTube titles?","acceptedAnswer":{"@type":"Answer","text":"Yes, this tool is very useful for Fiverr gig titles, YouTube video titles, and assignment headings. On Fiverr, a clean Title Case gig title looks professional and helps buyers trust you. On YouTube, Title Case titles get more clicks because they are easier to read. Just type your title, choose Title Case, and copy it into your gig or video."}},{"@type":"Question","name":"Does the case converter work with Urdu text?","acceptedAnswer":{"@type":"Answer","text":"Urdu script has no capital and small letters, so case conversion only changes English (Latin) letters. If your text mixes Urdu and English, the Urdu words will stay exactly the same and only the English words will change case. The tool works fine with mixed text, and the word and character counts will count all the words, Urdu and English alike."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use the Case Converter","step":[{"@type":"HowToStep","text":"Paste or type your text in the box above — for example, 'hello world. this is pakistan.'"},{"@type":"HowToStep","text":"Choose a case: UPPER CASE, lower case, Title Case, Sentence case or Capitalized Case."},{"@type":"HowToStep","text":"Watch the result update live below the box — no button press is needed."},{"@type":"HowToStep","text":"Press Copy Result to copy the converted text, or Download .txt to save it as a file."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":2,"name":"Text Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":3,"name":"Case Converter","item":"https://ahmadlashari55.github.io/pak-free-tools/case-converter.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="case-converter.html">Case Converter</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Text Tools</a> › Case Converter</p>
+<h1>Case Converter — UPPER, lower &amp; Title Case Free</h1>
+<p class="sub">Apna text yahan likhein ya paste karein — UPPER CASE, lower case, Title Case, Sentence case ya Capitalized Case me foran convert ho jayega. Assignments, essays aur YouTube titles ke liye free hai.</p>
+<label for="caseInput">Your Text:</label>
+<textarea id="caseInput" placeholder="Type or paste your text here... Example: hello world. this is pakistan.">hello world. this is pakistan.</textarea>
+<div class="preset-row" id="modeRow">
+<button class="preset" data-mode="upper" onclick="setMode('upper',this)">UPPER CASE</button>
+<button class="preset" data-mode="lower" onclick="setMode('lower',this)">lower case</button>
+<button class="preset active" data-mode="title" onclick="setMode('title',this)">Title Case</button>
+<button class="preset" data-mode="sentence" onclick="setMode('sentence',this)">Sentence case</button>
+<button class="preset" data-mode="capitalized" onclick="setMode('capitalized',this)">Capitalized Case</button>
+</div>
+<label for="caseOutput">Converted Text:</label>
+<textarea id="caseOutput" readonly placeholder="Converted text will appear here..."></textarea>
+<div class="row"><button class="btn" onclick="copyText('caseOutput')">📋 Copy Result</button><button class="btn btn-outline" onclick="downloadTxt()">⬇ Download .txt</button></div>
+<div class="result" id="caseStats">Words: 0 · Characters: 0</div>
+<p class="muted small">100% in your browser · No sign-up · No upload</p>
+<table class="bill">
+<tr><th>Case</th><th>Example Input</th><th>Result</th></tr>
+<tr><td>UPPER CASE</td><td>hello world</td><td>HELLO WORLD</td></tr>
+<tr><td>lower case</td><td>Hello World</td><td>hello world</td></tr>
+<tr><td>Title Case</td><td>hello world</td><td>Hello World</td></tr>
+<tr><td>Sentence case</td><td>hello world. this is pakistan.</td><td>Hello world. This is pakistan.</td></tr>
+<tr><td>Capitalized Case</td><td>hello world</td><td>Hello world</td></tr>
+</table>
+</section>
+<section class="guide">
+<h2>Why Case Converter Matters in Pakistan</h2>
+<p>Pakistan me har student, freelancer aur content creator ko rozana English text likhna parta hai — university assignments, CSS essays, Fiverr gig descriptions, YouTube titles aur office emails. Aik choti si ghalti, jaise heading me capital letters ka ghalat istemal, aap ke kaam ko ghair-pesha-war (unprofessional) dikha sakta hai. Teachers aur clients pehli nazar me formatting dekhte hain, aur saaf-suthra title aap ki mehnat ko behtar tareeqe se dikhata hai.</p>
+<p>Case converter ka asal faida waqt ki bachat hai. Maan lein ke aap ne aik lamba paragraph likha aur aakhir me pata chala ke sara text UPPER CASE me hai ya sara lower case me hai — dobara likhna ghanton ka kaam ho sakta hai. Is tool se aik click me sara text theek ho jata hai, chahe wo das lafz hon ya das hazaar. Fiverr par kaam karne wale Pakistani freelancers ke liye ye khaas tor par mufeed hai, kyunki un ki gig titles aur descriptions ko professional lagna chahiye taake foreign buyers bharosa karein.</p>
+<p>YouTube aur Facebook par bhi title ka case bohat farq dalta hai. Title Case me likha hua video title parhne me aasan hota hai aur zyada clicks lata hai, jab ke sirf lower case ya sirf UPPER CASE wala title log nazar andaz kar dete hain. Isi tarah CSS aur PMS ke essays me headings ka sahi case examiner par acha asar dalta hai. Ye chota sa tool aap ke likhe hue alfaz ko aik polished, professional shakal de deta hai — bilkul free aur baghair kisi sign-up ke.</p>
+<h2>How to Use the Case Converter</h2>
+<ol>
+<li>Paste or type your text in the box above — for example, "hello world. this is pakistan."</li>
+<li>Choose a case: UPPER CASE, lower case, Title Case, Sentence case or Capitalized Case.</li>
+<li>Watch the result update live below the box — no button press is needed.</li>
+<li>Press Copy Result to copy the converted text, or Download .txt to save it as a file.</li>
+</ol>
+<p>Result aap ke type karte hi live update hota hai — koi button dabane ki zaroorat nahi. Neeche words aur characters ki ginti bhi live dikhti hai, taake aap assignment ya Fiverr gig ki word limit check kar sakein.</p>
+<h2>A Worked Example</h2>
+<p>Maan lein ke aap ne ye likha: <b>"hello world. this is pakistan."</b> Ab dekhte hain ke har case is ko kaisa bana deta hai. Sentence case par result hoga <b>"Hello world. This is pakistan."</b> — har jumle ka pehla lafz capital ho jata hai, baaki sab small rehte hain. Ye wohi style hai jo aap aam paragraphs aur essays me use karte hain.</p>
+<p>Title Case par wohi text ban jata hai <b>"Hello World. This Is Pakistan."</b> — har lafz ka pehla harf capital. Is liye Title Case headings, YouTube titles aur Fiverr gig titles ke liye best hai. UPPER CASE par text ban jata hai "HELLO WORLD. THIS IS PAKISTAN." — ye sirf short headings ya warning ke liye use karein, poora paragraph UPPER CASE me parhna mushkil hota hai. Aur lower case par sab kuch small ho jata hai: "hello world. this is pakistan." — jo aam tor par sirf usernames ya hashtags ke liye kaam aata hai.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Kaam ke mutabiq case chunein:</b> Headings aur YouTube titles ke liye Title Case, aam paragraphs ke liye Sentence case, aur short warnings ke liye UPPER CASE use karein.</li>
+<li><b>Pehle text complete kar lein:</b> Pehle apna text mukammal likh lein, phir case convert karein — warna aadha text convert karke dobara type karna parega.</li>
+<li><b>Names aur jagah ka khayal rakhein:</b> Sentence case me "pakistan" small rehta hai, jab ke asal me "Pakistan" capital hota hai — convert karne ke baad proper nouns (naam, shehar, mulk) check kar lein.</li>
+<li><b>Word count par nazar rakhein:</b> Neeche dikhne wala live word count aap ko assignment ki word limit (jaise 500 ya 1000 words) pori karne me madad karta hai.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Poora paragraph UPPER CASE me likhna:</b> Lamba text UPPER CASE me parhna mushkil hota hai aur online is ko "chillana" (shouting) samjha jata hai — sirf short headings ke liye use karein.</li>
+<li><b>Title Case aur Sentence case ko mila dena:</b> Title Case har lafz capital karta hai, Sentence case sirf jumle ka pehla lafz — assignment ke paragraph me Title Case use karna ghalat lagta hai.</li>
+<li><b>Convert ke baad proofread na karna:</b> Tool har lafz ko rule se convert karta hai, lekin "i" jaisa lafz ya "Pakistan" jaisa proper noun aap ko khud check karna chahiye.</li>
+<li><b>Original text ka backup na rakhna:</b> Convert karne se pehle original text kahin save kar lein — Download .txt se aap converted version bhi save kar sakte hain.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>What is a case converter?</h3><p>A case converter is a free online tool that changes the capitalisation of your text. It can turn text into UPPER CASE, lower case, Title Case, Sentence case or Capitalised Case with one click. You just paste your text, choose a case, and copy the result. It saves you from retyping long paragraphs when the capital letters are wrong.</p>
+<h3>How do I convert text to Title Case?</h3><p>Paste your text in the box above, then press the Title Case button. Every word will start with a capital letter, so 'hello world' becomes 'Hello World'. The result updates live as you type, and you can press Copy Result or Download .txt to save it. Title Case is the standard style for headings, book titles and YouTube video titles.</p>
+<h3>What is the difference between Title Case and Capitalized Case?</h3><p>Title Case makes the first letter of every word capital, so 'hello world' becomes 'Hello World'. Capitalized Case only makes the first letter of the first word capital, so 'hello world' becomes 'Hello world'. Use Title Case for headings and titles, and Capitalized Case when you only want the start of a line or sentence to be capital.</p>
+<h3>Is my text uploaded anywhere when I use this tool?</h3><p>No, your text is never uploaded anywhere. All conversion happens inside your own browser on your own device, and nothing is sent to any server. You can even disconnect your internet after the page loads and the tool will still work. That means your assignments, essays and business text stay completely private.</p>
+<h3>Can I use this for Fiverr gig titles and YouTube titles?</h3><p>Yes, this tool is very useful for Fiverr gig titles, YouTube video titles, and assignment headings. On Fiverr, a clean Title Case gig title looks professional and helps buyers trust you. On YouTube, Title Case titles get more clicks because they are easier to read. Just type your title, choose Title Case, and copy it into your gig or video.</p>
+<h3>Does the case converter work with Urdu text?</h3><p>Urdu script has no capital and small letters, so case conversion only changes English (Latin) letters. If your text mixes Urdu and English, the Urdu words will stay exactly the same and only the English words will change case. The tool works fine with mixed text, and the word and character counts will count all the words, Urdu and English alike.</p>
+</section>
+<div class="tools-list"><a href="word-counter.html">📝 Word Counter →</a><a href="english-to-urdu.html">🌐 English to Urdu Translator →</a><a href="urdu-keyboard.html">⌨️ Urdu Keyboard →</a><a href="marks-percentage-calculator.html">📊 Marks Percentage Calculator →</a><a href="index.html">🏠 All Tools →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="case-converter.html">Case Converter</a><br><a href="word-counter.html">Word Counter</a><br><a href="english-to-urdu.html">English to Urdu</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Your text is never uploaded.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+var currentMode="title";
+function setMode(mode, btn){
+  currentMode=mode;
+  var ps=document.querySelectorAll("#modeRow .preset");
+  for(var i=0;i<ps.length;i++){ ps[i].classList.remove("active"); }
+  if(btn) btn.classList.add("active");
+  convertCase();
+}
+function countWords(t){
+  t=(t||"").trim();
+  return t? t.split(/\s+/).length : 0;
+}
+function convertCase(){
+  var input=document.getElementById("caseInput").value;
+  var out=pftCase(input, currentMode);
+  document.getElementById("caseOutput").value=out;
+  document.getElementById("caseStats").innerHTML =
+    "<b>Input:</b> "+countWords(input)+" words · "+input.length+" characters &nbsp;·&nbsp; "+
+    "<b>Output:</b> "+countWords(out)+" words · "+out.length+" characters";
+}
+function downloadTxt(){
+  var out=document.getElementById("caseOutput").value;
+  if(!out || !out.trim()){ showToast("Pehle kuch likhein"); return; }
+  var blob=new Blob([out], {type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="converted-text-"+currentMode+".txt";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  showToast("File download ho gayi!");
+}
+document.getElementById("caseInput").addEventListener("input", convertCase);
+convertCase();
+</script>
+</body>
+</html>

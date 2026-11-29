@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word Counter — Count Words Free | Pak Free Tools</title>
+<meta name="description" content="Word Counter: count words, characters, sentences and reading time instantly. Free word counter for students in Pakistan, with goals, free, no upload.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/word-counter.html">
+<meta property="og:title" content="Word Counter — Count Words Free | Pak Free Tools">
+<meta property="og:description" content="Word Counter: count words, characters, sentences and reading time instantly. Free word counter for students in Pakistan, with goals, free, no upload.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/word-counter.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Word Counter","url":"https://ahmadlashari55.github.io/pak-free-tools/word-counter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this word counter free?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is 100 percent free with no sign-up and no payment. Paste any text and get the word count, character count, sentence count, paragraph count and reading time instantly. Your text is never uploaded anywhere — everything is counted inside your own browser, so it is safe for private assignments and personal writing."}},{"@type":"Question","name":"Does it count Urdu words too?","acceptedAnswer":{"@type":"Answer","text":"Yes. The counter counts words separated by spaces, so Urdu and Roman Urdu text work the same way as English. For example, “Pakistan aik khubsurat mulk hai” counts as 5 words. The most-common-words list also works for Urdu, because it looks at words longer than two letters in both English and Urdu script."}},{"@type":"Question","name":"How is reading time calculated?","acceptedAnswer":{"@type":"Answer","text":"Reading time is calculated at 200 words per minute, which is the average reading speed for adults. A 200-word paragraph takes about 1 minute to read, a 500-word essay takes about 2.5 minutes, and a 1000-word report takes about 5 minutes. This helps you plan speeches, presentations and exam answers."}},{"@type":"Question","name":"What is keyword density?","acceptedAnswer":{"@type":"Answer","text":"Keyword density shows how often you used a word, as a percentage of all words. If your essay has 100 words and the word “important” appears 6 times, its density is 6 percent. A density above 8 to 10 percent for one word usually means you are repeating it too much, and you should use other words instead."}},{"@type":"Question","name":"What are the essay goal presets?","acceptedAnswer":{"@type":"Answer","text":"The presets are word goals of 250, 500 and 1000 words — the most common essay and assignment lengths in Pakistani schools, colleges and universities. Tap a preset and the tool shows how many words you have written, what percentage of the goal is done, and how many words are still needed to reach it."}},{"@type":"Question","name":"Can I download my text as a file?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tap the “Download .txt” button and your text is saved as a plain text file called my-text.txt on your phone or computer. You can open it in any notes app or Word later. The file is created inside your browser, so your text is never sent to a server or stored anywhere else."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use the Word Counter","step":[{"@type":"HowToStep","text":"Type or paste your text in the box above — an essay, assignment, CV or message."},{"@type":"HowToStep","text":"Watch the counts update live: words, characters, sentences, paragraphs and reading time."},{"@type":"HowToStep","text":"Pick an essay goal preset — 250, 500 or 1000 words — to see your progress."},{"@type":"HowToStep","text":"Check keyword density below to see which words you repeat most."},{"@type":"HowToStep","text":"Tap “Download .txt” to save your text, or “Copy Text” to paste it elsewhere."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Word Counter","item":"https://ahmadlashari55.github.io/pak-free-tools/word-counter.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="urdu-keyboard.html">Urdu Keyboard</a><a class="active" href="word-counter.html">Word Counter</a></nav></div></header>
+<main>
+<section class="toolbox"><p class="breadcrumb"><a href="index.html">Home</a> › Word Counter</p>
+<p class="breadcrumb"><a href="index.html">Home</a> › Word Counter</p>
+<p class="breadcrumb"><a href="index.html">Home</a> › Word Counter</p>
+
+<h1>Word Counter — Count Words, Characters &amp; Reading Time Free</h1>
+<p class="sub">Apna text paste karein — words, characters, sentences, paragraphs aur reading time foran milega. Students aur assignments ke liye best hai.</p>
+<label for="wcInput">Text likhein ya paste karein:</label>
+<textarea id="wcInput" placeholder="Type or paste your text here..." style="min-height:160px">Pakistan is a beautiful country. Its people are kind and hardworking. Students work hard to build a bright future.</textarea>
+<div class="row"><button class="btn btn-outline" onclick="copyText('wcInput')">📋 Copy Text</button><button class="btn btn-outline" onclick="document.getElementById('wcInput').value='';countWords();">Clear</button></div>
+<div class="stats">
+<div class="stat"><b id="wCount">0</b><span>Words</span></div>
+<div class="stat"><b id="cCount">0</b><span>Characters</span></div>
+<div class="stat"><b id="cNoSpace">0</b><span>Characters (no spaces)</span></div>
+<div class="stat"><b id="sCount">0</b><span>Sentences</span></div>
+<div class="stat"><b id="pCount">0</b><span>Paragraphs</span></div>
+<div class="stat"><b id="rTime">0 min</b><span>Reading Time</span></div>
+</div>
+<div class="result"><b>Most common words:</b> <span id="commonWords">—</span></div>
+<div class="result" id="density"><b>Keyword density:</b> —</div>
+<div class="preset-row" id="wcGoals">
+<button class="preset" type="button" data-goal="250" onclick="setGoal(250)">📝 250 words</button>
+<button class="preset" type="button" data-goal="500" onclick="setGoal(500)">📝 500 words</button>
+<button class="preset" type="button" data-goal="1000" onclick="setGoal(1000)">📝 1000 words</button>
+<button class="preset" type="button" data-goal="0" onclick="setGoal(0)">✕ No goal</button>
+</div>
+<p class="muted" id="wcGoalLine">Goal chunein: 250, 500 ya 1000 words — progress yahan dikhega.</p>
+<div class="row"><button class="btn btn-outline" type="button" onclick="downloadTxt()">⬇ Download .txt</button></div>
+<div class="result" id="density"><b>Keyword density:</b> —</div>
+<div class="preset-row" id="wcGoals">
+<button class="preset" type="button" data-goal="250" onclick="setGoal(250)">📝 250 words</button>
+<button class="preset" type="button" data-goal="500" onclick="setGoal(500)">📝 500 words</button>
+<button class="preset" type="button" data-goal="1000" onclick="setGoal(1000)">📝 1000 words</button>
+<button class="preset" type="button" data-goal="0" onclick="setGoal(0)">✕ No goal</button>
+</div>
+<p class="muted" id="wcGoalLine">Goal chunein: 250, 500 ya 1000 words — progress yahan dikhega.</p>
+<div class="row"><button class="btn btn-outline" type="button" onclick="downloadTxt()">⬇ Download .txt</button></div>
+<div class="result" id="density"><b>Keyword density:</b> —</div>
+<div class="preset-row" id="wcGoals">
+<button class="preset" type="button" data-goal="250" onclick="setGoal(250)">📝 250 words</button>
+<button class="preset" type="button" data-goal="500" onclick="setGoal(500)">📝 500 words</button>
+<button class="preset" type="button" data-goal="1000" onclick="setGoal(1000)">📝 1000 words</button>
+<button class="preset" type="button" data-goal="0" onclick="setGoal(0)">✕ No goal</button>
+</div>
+<p class="muted" id="wcGoalLine">Goal chunein: 250, 500 ya 1000 words — progress yahan dikhega.</p>
+<div class="row"><button class="btn btn-outline" type="button" onclick="downloadTxt()">⬇ Download .txt</button></div>
+<p class="muted">🔒 100% in your browser, no sign-up, no upload — your text never leaves your device.</p>
+<p class="muted">🔒 100% in your browser, no sign-up, no upload — your text never leaves your device.</p>
+<p class="muted">🔒 100% in your browser, no sign-up, no upload — your text never leaves your device.</p>
+</section>
+<section class="guide">
+<h2>Why Word Counter Matters in Pakistan</h2><p>Pakistan me students se aksar kaha jata hai: “500 words ka essay likho”, “1000 words ki report likho”, ya “assignment 2000 words ki ho.” Lekin haath se words ginna boht mushkil aur waqt zaya karne wala kaam hai. Aik lafz chhoot jaye ya do dafa gin liya jaye to poora hisaab ghalat ho jata hai, aur teacher ko andaza ho jata hai ke words poore nahi hain.</p><p>Ye word counter is masle ka foran hal hai. Aap apna text paste karte hain aur words, characters, sentences, paragraphs aur reading time aik second me mil jata hai. Characters ginna un logon ke liye bhi zaroori hota hai jo social media bio, SMS ya online form bharte hain jin me characters ki limit hoti hai — jaise 160 characters ka SMS.</p><p>Is tool me keyword density bhi hai, jo batati hai ke aap ne koi lafz kitni dafa aur kitne percent use kiya hai. Ye un students aur writers ke liye kaam ki hai jo essay me aik hi lafz baar-baar likhne se bachna chahte hain. Essay goal presets — 250, 500 ya 1000 words — se aap apni progress bhi dekh sakte hain, aur apna text .txt file ke tor par download bhi kar sakte hain.</p><h2>How to Use the Word Counter</h2><p>Words ginna aik minute ka kaam hai — bas neeche diye gaye steps follow karein:</p><ol><li>Type or paste your text in the box above — an essay, assignment, CV or message.</li><li>Watch the counts update live: words, characters, sentences, paragraphs and reading time.</li><li>Pick an essay goal preset — 250, 500 or 1000 words — to see your progress.</li><li>Check keyword density below to see which words you repeat most.</li><li>Tap “Download .txt” to save your text, or “Copy Text” to paste it elsewhere.</li></ol><h2>A Worked Example</h2><p>Is page par pehle se aik sample text likha hai: “Pakistan is a beautiful country. Its people are kind and hardworking. Students work hard to build a bright future.” Is text me kul 19 words hain, 114 characters (spaces ke saath) aur 96 characters (spaces ke baghair), 3 sentences aur 1 paragraph hai. Reading time 1 minute se kam hai, kyunki aam reading speed 200 words per minute hoti hai.</p><p>Keyword density bhi isi example se samajh aati hai: lafz “a” is text me 2 dafa aaya hai, jo kul words ka 10.5 percent hai. Baqi lafz — “Pakistan”, “beautiful”, “students”, “future” — aik aik dafa aaye hain, yani har aik 5.3 percent hai. Agar aap ke essay me koi lafz 10 percent se zyada ho, to samajh lein ke aap usay baar-baar likh rahe hain aur us ki jagah doosra lafz use karna chahiye.</p><p>Aik bara example lein: agar aap ko 500 words ka essay likhna hai aur aap ne abhi 320 words likhe hain, to goal preset par “500” dabate hi aap ko dikhega ke 64 percent kaam poora hai aur 180 words aur chahiye. 1000 words ki report 200 words per minute ki speed se parhne me 5 minute lagte hain — ye reading time aap ko presentation aur speech ki tayyari me bhi madad karta hai.</p><h2>Tips for Best Results</h2><ul><li><b>Goal pehle chunein:</b> Likhna shuru karne se pehle 250, 500 ya 1000 words ka goal preset dabayein. Progress dekh kar aap ko andaza rehta hai ke kitna likhna baqi hai, aur aap aakhir me jaldi me bekaar jumle nahi likhte.</li><li><b>Density par nazar rakhein:</b> Agar “very”, “good” ya “important” jaise lafz 8 se 10 percent se zyada hon, to un ki jagah doosre lafz use karein. Teacher ko ye pasand aata hai ke essay me lafzon ki variety ho.</li><li><b>Characters bhi check karein:</b> CV, bio ya online form bharte waqt sirf words nahi, characters bhi gine jate hain. “Characters (no spaces)” wala number aksar form ki limit se match karta hai.</li><li><b>Pehle draft yahan likhein:</b> Apna pehla draft isi box me likhein ya paste karein, count check karein, phir final copy apne assignment me lagayein. Is se aap ka waqt bachta hai aur ghalti bhi kam hoti hai.</li></ul><h2>Common Mistakes to Avoid</h2><ul><li><b>Haath se ginna:</b> 500 words ka essay haath se ginne par aap 30 se 40 words ki ghalti kar sakte hain. Hamesha tool se ginwayein, khaas tor par jab teacher ne exact limit di ho.</li><li><b>Words aur characters ko aik samajhna:</b> “Characters” aur “words” alag cheezein hain. 500 characters ka matlab 500 words nahi hota — ye sirf 80 se 100 words ke barabar hota hai. Form bharte waqt sahi number check karein.</li><li><b>References aur headings ginna bhoolna:</b> Agar aap ne essay ke end par references ya bibliography likhi hai, to wo bhi words me ginay jate hain. Apna text paste karte waqt poora text paste karein, taake count sahi ho.</li><li><b>Extra spaces se paragraphs barhana:</b> Enter dabakar khaali lines banane se paragraphs ki ginti barh jati hai, lekin words nahi barhte. Paragraph count ko dekh kar andaza na lagayein ke essay lamba ho gaya hai — words ka number asal cheez hai.</li></ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>Is this word counter free?</h3><p>Yes, it is 100 percent free with no sign-up and no payment. Paste any text and get the word count, character count, sentence count, paragraph count and reading time instantly. Your text is never uploaded anywhere — everything is counted inside your own browser, so it is safe for private assignments and personal writing.</p><h3>Does it count Urdu words too?</h3><p>Yes. The counter counts words separated by spaces, so Urdu and Roman Urdu text work the same way as English. For example, “Pakistan aik khubsurat mulk hai” counts as 5 words. The most-common-words list also works for Urdu, because it looks at words longer than two letters in both English and Urdu script.</p><h3>How is reading time calculated?</h3><p>Reading time is calculated at 200 words per minute, which is the average reading speed for adults. A 200-word paragraph takes about 1 minute to read, a 500-word essay takes about 2.5 minutes, and a 1000-word report takes about 5 minutes. This helps you plan speeches, presentations and exam answers.</p><h3>What is keyword density?</h3><p>Keyword density shows how often you used a word, as a percentage of all words. If your essay has 100 words and the word “important” appears 6 times, its density is 6 percent. A density above 8 to 10 percent for one word usually means you are repeating it too much, and you should use other words instead.</p><h3>What are the essay goal presets?</h3><p>The presets are word goals of 250, 500 and 1000 words — the most common essay and assignment lengths in Pakistani schools, colleges and universities. Tap a preset and the tool shows how many words you have written, what percentage of the goal is done, and how many words are still needed to reach it.</p><h3>Can I download my text as a file?</h3><p>Yes. Tap the “Download .txt” button and your text is saved as a plain text file called my-text.txt on your phone or computer. You can open it in any notes app or Word later. The file is created inside your browser, so your text is never sent to a server or stored anywhere else.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="english-to-urdu.html">🌐 English to Urdu Translator →</a><a href="urdu-keyboard.html">⌨️ Urdu Keyboard →</a><a href="case-converter.html">🔠 Case Converter →</a><a href="marks-percentage-calculator.html">🎓 Marks Percentage Calculator →</a><a href="cgpa-calculator.html">📊 CGPA Calculator Pakistan →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="english-to-urdu.html">🌐 English to Urdu Translator</a><br><a href="urdu-keyboard.html">⌨️ Urdu Keyboard</a><br><a href="case-converter.html">🔠 Case Converter</a><br></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Your text is never sent to any server.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function countWords(){
+  var t=document.getElementById("wcInput").value;
+  var words=t.trim()?t.trim().split(/\s+/):[];
+  var sentences=t.trim()?t.split(/[.!?]+/).filter(function(s){return s.trim().length>0;}):[];
+  var paras=t.trim()?t.split(/\n\s*\n/).filter(function(p){return p.trim().length>0;}):[];
+  document.getElementById("wCount").textContent=words.length;
+  document.getElementById("cCount").textContent=t.length;
+  document.getElementById("cNoSpace").textContent=t.replace(/\s/g,"").length;
+  document.getElementById("sCount").textContent=sentences.length;
+  document.getElementById("pCount").textContent=paras.length;
+  var mins=Math.ceil(words.length/200);
+  document.getElementById("rTime").textContent=words.length===0?"0 min":(mins<1?"< 1 min":mins+" min");
+  var freq={};
+  words.forEach(function(w){ var k=w.toLowerCase().replace(/[^a-z\u0600-\u06FF']/g,""); if(k.length>2) freq[k]=(freq[k]||0)+1; });
+  var top=Object.keys(freq).sort(function(a,b){return freq[b]-freq[a];}).slice(0,5).map(function(k){return k+" ("+freq[k]+")";});
+  document.getElementById("commonWords").textContent=top.length?top.join(", "):"—";
+}
+document.getElementById("wcInput").addEventListener("input",countWords);
+countWords();
+
+var wcGoal=0;
+function setGoal(n){ wcGoal=n; document.querySelectorAll("#wcGoals .preset").forEach(function(b){ b.classList.toggle("active", parseInt(b.dataset.goal)===n); }); updateWcExtra(); }
+function updateWcExtra(){
+  var t=document.getElementById("wcInput").value;
+  var words=t.trim()?t.trim().split(/\s+/):[];
+  var g=document.getElementById("wcGoalLine");
+  if(wcGoal>0){ var pct=Math.min(100, Math.round(words.length/wcGoal*100));
+    g.textContent="Goal: "+wcGoal+" words — "+words.length+" likhe ("+pct+"% poora). "+(words.length>=wcGoal?"Mubarak! Goal poora ho gaya.":"Abhi "+(wcGoal-words.length)+" words aur chahiye.");
+  } else g.textContent="Goal chunein: 250, 500 ya 1000 words — progress yahan dikhega.";
+  var freq={}; words.forEach(function(w){ var k=w.toLowerCase().replace(/[^a-z\u0600-\u06FF']/g,""); if(k.length>2) freq[k]=(freq[k]||0)+1; });
+  var top=Object.keys(freq).sort(function(a,b){return freq[b]-freq[a];}).slice(0,5);
+  var d=document.getElementById("density");
+  d.innerHTML = top.length? "<b>Keyword density:</b> "+top.map(function(k){ return k+" — "+freq[k]+" ("+(words.length?((freq[k]/words.length*100).toFixed(1)):0)+"%)"; }).join(" · ") : "<b>Keyword density:</b> —";
+}
+function downloadTxt(){
+  var t=document.getElementById("wcInput").value;
+  if(!t.trim()){ showToast("Pehle text likhein"); return; }
+  var blob=new Blob([t],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="my-text.txt"; a.click(); showToast("Text download ho gaya!");
+}
+document.getElementById("wcInput").addEventListener("input", updateWcExtra);
+updateWcExtra();
+
+var wcGoal=0;
+function setGoal(n){ wcGoal=n; document.querySelectorAll("#wcGoals .preset").forEach(function(b){ b.classList.toggle("active", parseInt(b.dataset.goal)===n); }); updateWcExtra(); }
+function updateWcExtra(){
+  var t=document.getElementById("wcInput").value;
+  var words=t.trim()?t.trim().split(/\s+/):[];
+  var g=document.getElementById("wcGoalLine");
+  if(wcGoal>0){ var pct=Math.min(100, Math.round(words.length/wcGoal*100));
+    g.textContent="Goal: "+wcGoal+" words — "+words.length+" likhe ("+pct+"% poora). "+(words.length>=wcGoal?"Mubarak! Goal poora ho gaya.":"Abhi "+(wcGoal-words.length)+" words aur chahiye.");
+  } else g.textContent="Goal chunein: 250, 500 ya 1000 words — progress yahan dikhega.";
+  var freq={}; words.forEach(function(w){ var k=w.toLowerCase().replace(/[^a-z\u0600-\u06FF']/g,""); if(k.length>2) freq[k]=(freq[k]||0)+1; });
+  var top=Object.keys(freq).sort(function(a,b){return freq[b]-freq[a];}).slice(0,5);
+  var d=document.getElementById("density");
+  d.innerHTML = top.length? "<b>Keyword density:</b> "+top.map(function(k){ return k+" — "+freq[k]+" ("+(words.length?((freq[k]/words.length*100).toFixed(1)):0)+"%)"; }).join(" · ") : "<b>Keyword density:</b> —";
+}
+function downloadTxt(){
+  var t=document.getElementById("wcInput").value;
+  if(!t.trim()){ showToast("Pehle text likhein"); return; }
+  var blob=new Blob([t],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="my-text.txt"; a.click(); showToast("Text download ho gaya!");
+}
+document.getElementById("wcInput").addEventListener("input", updateWcExtra);
+updateWcExtra();
+
+var wcGoal=0;
+function setGoal(n){ wcGoal=n; document.querySelectorAll("#wcGoals .preset").forEach(function(b){ b.classList.toggle("active", parseInt(b.dataset.goal)===n); }); updateWcExtra(); }
+function updateWcExtra(){
+  var t=document.getElementById("wcInput").value;
+  var words=t.trim()?t.trim().split(/\s+/):[];
+  var g=document.getElementById("wcGoalLine");
+  if(wcGoal>0){ var pct=Math.min(100, Math.round(words.length/wcGoal*100));
+    g.textContent="Goal: "+wcGoal+" words — "+words.length+" likhe ("+pct+"% poora). "+(words.length>=wcGoal?"Mubarak! Goal poora ho gaya.":"Abhi "+(wcGoal-words.length)+" words aur chahiye.");
+  } else g.textContent="Goal chunein: 250, 500 ya 1000 words — progress yahan dikhega.";
+  var freq={}; words.forEach(function(w){ var k=w.toLowerCase().replace(/[^a-z\u0600-\u06FF']/g,""); if(k.length>0) freq[k]=(freq[k]||0)+1; });
+  var top=Object.keys(freq).sort(function(a,b){return freq[b]-freq[a];}).slice(0,5);
+  var d=document.getElementById("density");
+  d.innerHTML = top.length? "<b>Keyword density:</b> "+top.map(function(k){ return k+" — "+freq[k]+" ("+(words.length?((freq[k]/words.length*100).toFixed(1)):0)+"%)"; }).join(" · ") : "<b>Keyword density:</b> —";
+}
+function downloadTxt(){
+  var t=document.getElementById("wcInput").value;
+  if(!t.trim()){ showToast("Pehle text likhein"); return; }
+  var blob=new Blob([t],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="my-text.txt"; a.click(); showToast("Text download ho gaya!");
+}
+document.getElementById("wcInput").addEventListener("input", updateWcExtra);
+updateWcExtra();
+</script>
+</body>
+</html>

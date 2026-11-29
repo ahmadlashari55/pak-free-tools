@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmadlashari55.github.io/pak-free-tools/sitemap.xml

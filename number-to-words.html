@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Number to Words in Rupees — Lakh &amp; Crore Free</title>
+<meta name="description" content="Free number to words in rupees converter. Write any amount up to 99 crore in words — lakh and crore system — for cheques, invoices and legal documents.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/number-to-words.html">
+<meta property="og:title" content="Number to Words in Rupees — Lakh &amp; Crore Free">
+<meta property="og:description" content="Convert any number up to 99 crore into words in rupees, lakh and crore system. Free, in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/number-to-words.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Number to Words in Rupees","url":"https://ahmadlashari55.github.io/pak-free-tools/number-to-words.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I write 125,000 in words in rupees?","acceptedAnswer":{"@type":"Answer","text":"125,000 is written as One Lakh Twenty-Five Thousand Rupees Only. One lakh is 100,000, so 125,000 is one lakh plus twenty-five thousand. On a cheque, always write the full words followed by Only, and draw a line after it so nobody can add extra words later."}},{"@type":"Question","name":"How do I write 12,500,000 in words in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"12,500,000 is written as One Crore Twenty-Five Lakh Rupees Only. One crore is 10,000,000, so 12,500,000 is one crore plus twenty-five lakh. In Pakistan, cheques and legal documents use the lakh and crore system, not the million system, so write crore and lakh exactly like this."}},{"@type":"Question","name":"What is the difference between lakh, crore and million?","acceptedAnswer":{"@type":"Answer","text":"One lakh is 100,000 and one crore is 10,000,000, while one million is 1,000,000. So one crore equals ten million, and one lakh equals one hundred thousand. Pakistan, India and Bangladesh use lakh and crore in daily life, while Western countries use million and billion. One billion equals one hundred crore."}},{"@type":"Question","name":"Can I use this tool for writing cheques in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Yes, this tool is made for cheques, pay orders, invoices and legal documents in Pakistan. Type the amount, copy the words, and write them on the cheque followed by Only. Always match the words with the figures in the small box, and draw a line after the words so the amount cannot be changed later."}},{"@type":"Question","name":"What is the largest number this converter can write?","acceptedAnswer":{"@type":"Answer","text":"This converter works from 0 up to 99 crore, which is 990,000,000. That covers almost every cheque, invoice and property amount in Pakistan. Amounts above 99 crore are very rare in daily use, and for those you can split the amount or write it in two parts. Paise from 0 to 99 can also be added."}},{"@type":"Question","name":"How do I write paise in words on a cheque?","acceptedAnswer":{"@type":"Answer","text":"Write the rupees first, then the paise after the word and. For example, Rs 850.50 is written as Eight Hundred Fifty Rupees and Fifty Paise Only. If there are no paise, just write Rupees Only at the end. This tool has a separate paise box from 0 to 99, so you can add paise easily."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to Use the Number to Words Converter","step":[{"@type":"HowToStep","text":"Type your number in the box, from 0 up to 99 crore."},{"@type":"HowToStep","text":"Add paise from 0 to 99 if your amount has paise."},{"@type":"HowToStep","text":"Press Convert to Words to see the amount in words."},{"@type":"HowToStep","text":"Press Copy Result and paste the words on your cheque or document."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":2,"name":"Finance Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":3,"name":"Number to Words in Rupees","item":"https://ahmadlashari55.github.io/pak-free-tools/number-to-words.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="number-to-words.html">Number to Words</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Finance Tools</a> › Number to Words</p>
+<h1>Number to Words in Rupees — Lakh &amp; Crore Made Easy</h1>
+<p class="sub">Koi bhi number 0 se 99 crore tak likhein — lakh aur crore system me lafzon me badal jayega. Cheque, invoice aur legal documents ke liye behtareen.</p>
+<label for="amount">Number (0 to 99 crore):</label>
+<input type="number" id="amount" value="125000" min="0" max="990000000" placeholder="Example: 125000">
+<div class="preset-row"><button type="button" class="preset" onclick="setAmount(850)">850</button><button type="button" class="preset active" onclick="setAmount(125000)">125,000</button><button type="button" class="preset" onclick="setAmount(12500000)">1,25,00,000</button><button type="button" class="preset" onclick="setAmount(100000000)">10 crore</button></div>
+<label for="paise">Paise (optional, 0–99):</label>
+<input type="number" id="paise" value="0" min="0" max="99" placeholder="Example: 50">
+<div class="row"><button class="btn" onclick="calcWords()">Convert to Words →</button><button class="btn btn-outline" onclick="copyText('wordsResult')">📋 Copy Result</button></div>
+<div class="result" id="wordsResult">Convert dabayein — result yahan dikhega.</div>
+<p class="small muted">100% in your browser · No sign-up · No upload · Works from 0 to 99 crore (990,000,000).</p>
+</section>
+<section class="guide">
+<h2>Why Number to Words Matters in Pakistan</h2>
+<p>Pakistan me har cheque, pay order aur legal document par raqam do tarah se likhni hoti hai — figures me aur lafzon me. Agar lafzon wali raqam galat likhi jaye to cheque bounce ho sakta hai ya payment ruk sakti hai. Bari raqam, jaise lakh aur crore, lafzon me likhna mushkil hota hai, kyunki zehni hisaab me aik zero ki ghalti bhi raqam ko das guna badal deti hai. Is tool se aap aik second me sahi lafz nikal sakte hain aur ghalti se bach sakte hain.</p>
+<p>Dosri wajah ye hai ke Pakistan me lakh aur crore system istemal hota hai, jo million aur billion system se mukhtalif hai. Aik crore 10 million ke barabar hota hai, aur aik lakh 100,000 ke barabar. Jo log bahar ke system se waqif hain, wo aksar lakh aur crore me ulajh jate hain. Ye converter Pakistani system ke mutabiq likhta hai, is liye cheque, property deal ya business invoice par yehi lafz chahiye hote hain.</p>
+<h2>How to Use the Number to Words Converter</h2>
+<ol>
+<li><b>Number likhein</b> — 0 se 99 crore tak koi bhi number likhein. Default 125,000 rakha gaya hai.</li>
+<li><b>Paise likhein (optional)</b> — agar raqam me paise hain to 0 se 99 tak likhein, warna 0 rehne dein.</li>
+<li><b>Convert to Words dabayein</b> — raqam lafzon me badal jayegi, jaise "One Lakh Twenty-Five Thousand Rupees Only".</li>
+<li><b>Copy karein</b> — Copy Result dabayein aur lafz apne cheque, invoice ya document par paste ya likh lein. Cheque par lafzon ke baad line kheenchna na bhoolein.</li>
+</ol>
+<h2>A Worked Example</h2>
+<p>125,000 lafzon me "One Lakh Twenty-Five Thousand Rupees Only" banta hai. Samajhna aasan hai: aik lakh 100,000 hota hai, aur baqi 25,000 "Twenty-Five Thousand" hai. Dono ko mila kar "One Lakh Twenty-Five Thousand" banta hai, aur aakhir me "Rupees Only" lagta hai. Ye wohi tareeqa hai jo Pakistani bank cheque par chahte hain.</p>
+<p>Dosri misaal: 12,500,000 lafzon me "One Crore Twenty-Five Lakh Rupees Only" banta hai. Aik crore 10,000,000 hota hai, aur baqi 2,500,000 "Twenty-Five Lakh" hai. Teesri misaal: 850 lafzon me "Eight Hundred Fifty Rupees Only" banta hai. Agar paise bhi hon, jaise Rs 850.50, to ye "Eight Hundred Fifty Rupees and Fifty Paise Only" ban jata hai. Chauthi misaal: 100,000,000, yani 10 crore, lafzon me "Ten Crore Rupees Only" banta hai — property ya bari business deal me aisi raqam aam hai. Tool 0 se 99 crore tak kaam karta hai, yani 990,000,000 tak, aur har number ke saath "Rupees Only" lagata hai taa ke cheque par raqam poori aur saaf likhi jaye.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Figures se milayein:</b> lafz likhne ke baad hamesha figures wali raqam se milayein. Agar dono me farq ho to bank cheque wapas kar deta hai.</li>
+<li><b>"Only" zaroor likhein:</b> cheque par lafzon ke aakhir me "Only" likhna zaroori hai, aur us ke baad line kheenchein taa ke koi lafz add na kar sake.</li>
+<li><b>Crore aur lakh ki practice karein:</b> 1 crore = 100 lakh, 1 lakh = 100,000. Ye yaad rakhein to bari raqam bhi aasani se samajh aayegi.</li>
+<li><b>Paise alag se likhein:</b> paise ko "and" ke baad likhein, jaise "and Fifty Paise Only". Paise ko rupees ke andar mix na karein.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Million likhna lakh ki jagah:</b> Pakistani cheque par "One Million" ki jagah "Ten Lakh" likhna chahiye. Million system se bank ko confusion ho sakti hai.</li>
+<li><b>Zero bhool jana:</b> 1,25,000 aur 12,50,000 me sirf aik zero ka farq hai, lekin raqam das guna badal jati hai. Likhne se pehle zero gin lein.</li>
+<li><b>"Only" bhool jana:</b> "Only" ke baghair cheque par koi bhi lafz add karke raqam barha sakta hai. Ye chhota lafz bari hifazat hai.</li>
+<li><b>Paise ko rupees samajhna:</b> Rs 850.50 me 50 paise hain, 50 rupees nahi. Paise ko hamesha alag likhein aur "Paise" lafz istemal karein.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I write 125,000 in words in rupees?</h3><p>125,000 is written as One Lakh Twenty-Five Thousand Rupees Only. One lakh is 100,000, so 125,000 is one lakh plus twenty-five thousand. On a cheque, always write the full words followed by Only, and draw a line after it so nobody can add extra words later.</p>
+<h3>How do I write 12,500,000 in words in Pakistan?</h3><p>12,500,000 is written as One Crore Twenty-Five Lakh Rupees Only. One crore is 10,000,000, so 12,500,000 is one crore plus twenty-five lakh. In Pakistan, cheques and legal documents use the lakh and crore system, not the million system, so write crore and lakh exactly like this.</p>
+<h3>What is the difference between lakh, crore and million?</h3><p>One lakh is 100,000 and one crore is 10,000,000, while one million is 1,000,000. So one crore equals ten million, and one lakh equals one hundred thousand. Pakistan, India and Bangladesh use lakh and crore in daily life, while Western countries use million and billion. One billion equals one hundred crore.</p>
+<h3>Can I use this tool for writing cheques in Pakistan?</h3><p>Yes, this tool is made for cheques, pay orders, invoices and legal documents in Pakistan. Type the amount, copy the words, and write them on the cheque followed by Only. Always match the words with the figures in the small box, and draw a line after the words so the amount cannot be changed later.</p>
+<h3>What is the largest number this converter can write?</h3><p>This converter works from 0 up to 99 crore, which is 990,000,000. That covers almost every cheque, invoice and property amount in Pakistan. Amounts above 99 crore are very rare in daily use, and for those you can split the amount or write it in two parts. Paise from 0 to 99 can also be added.</p>
+<h3>How do I write paise in words on a cheque?</h3><p>Write the rupees first, then the paise after the word and. For example, Rs 850.50 is written as Eight Hundred Fifty Rupees and Fifty Paise Only. If there are no paise, just write Rupees Only at the end. This tool has a separate paise box from 0 to 99, so you can add paise easily.</p>
+</section>
+<div class="tools-list"><a href="bijli-bill-calculator.html">⚡ Bijli Bill Calculator →</a><a href="salary-tax-calculator.html">💰 Salary Tax Calculator →</a><a href="usd-to-pkr.html">💵 USD to PKR →</a><a href="zakat-calculator.html">🕌 Zakat Calculator →</a><a href="word-counter.html">📝 Word Counter →</a><a href="index.html">🏠 All Tools →</a></div>
+</main>
+<footer><div class="inner"><div><p><b>Pak Free Tools</b></p><p>Free online tools for Pakistan.</p></div><div><p><b>Tools</b></p><p><a href="number-to-words.html">Number to Words</a><br><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a></p></div><div><p><b>About</b></p><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Words follow the Pakistani lakh and crore system.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)||v<0?0:v; }
+function setAmount(a){ document.getElementById("amount").value=a; calcWords(); }
+function calcWords(){
+  var n=Math.floor(num("amount"));
+  if(n>990000000){ n=990000000; document.getElementById("amount").value=n; }
+  var p=Math.floor(num("paise"));
+  if(p>99){ p=99; document.getElementById("paise").value=p; }
+  var words=pftNumWords(n);
+  var out=words+" Rupees";
+  if(p>0) out+=" and "+pftNumWords(p)+" Paise";
+  out+=" Only";
+  document.getElementById("wordsResult").innerHTML =
+    "<span class='big-num' style='font-size:24px'>"+out+"</span><br>"+
+    "<span class='muted small'>"+n.toLocaleString("en-PK")+(p>0?(" + "+p+" paise"):"")+" · Lakh = 100,000 · Crore = 10,000,000</span>";
+  showToast("Words ban gaye!");
+}
+["amount","paise"].forEach(function(id){ document.getElementById(id).addEventListener("input",calcWords); });
+calcWords();
+</script>
+</body>
+</html>

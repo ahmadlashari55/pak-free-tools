@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SNGPL Bill Calculator — Gas Bill Estimator Pakistan</title>
+<meta name="description" content="Estimate your SNGPL or SSGC gas bill free in Pakistan. Enter units and the bill rate — no fixed slab claimed as official. Estimate only, check your bill.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/gas-bill-calculator.html">
+<meta property="og:title" content="SNGPL Bill Calculator — Gas Bill Estimator Pakistan">
+<meta property="og:description" content="Estimate your SNGPL or SSGC gas bill free in Pakistan. Enter units and the rate from your bill — estimate only.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/gas-bill-calculator.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SNGPL Bill Calculator","url":"https://ahmadlashari55.github.io/pak-free-tools/gas-bill-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my SNGPL gas bill?","acceptedAnswer":{"@type":"Answer","text":"Take your latest SNGPL bill and note the per-unit rate and the fixed charges printed on it. Enter your units for this month, the rate and the fixed charges in this calculator, plus any arrears and the tax percent. The tool multiplies units by the rate, adds the fixed charges and tax, and shows an itemised estimate. Always use the rate from your own bill for the closest result."}},{"@type":"Question","name":"Why does this calculator not show a fixed SNGPL slab?","acceptedAnswer":{"@type":"Answer","text":"Because SNGPL and SSGC slab rates change with OGRA notifications, and a fixed slab printed here would soon become wrong. This calculator therefore asks you to enter the rate from your own bill, so the estimate is always based on the current rate you actually pay. No fixed slab is presented here as an official rate, and your bill remains the final authority."}},{"@type":"Question","name":"Does this gas bill calculator work for SSGC too?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose SSGC in the company box if you live in Sindh or Balochistan, and SNGPL if you live in Punjab, KPK or Islamabad. The calculation is the same — units multiplied by your bill's rate, plus fixed charges and tax — because both companies bill in the same way. Only the rate and fixed charges printed on your bill are different, so enter those from your own bill."}},{"@type":"Question","name":"Why is my actual gas bill higher than this estimate?","acceptedAnswer":{"@type":"Answer","text":"The most common reason is a different rate or fixed charge, because both can change and your bill uses the latest notified values. Another reason is arrears from an earlier month, or a higher tax percent. Check the rate, fixed charges, arrears and tax printed on your bill and enter those exact values here for the closest match to the real bill."}},{"@type":"Question","name":"What are fixed or meter charges on a gas bill?","acceptedAnswer":{"@type":"Answer","text":"Fixed or meter charges are a flat amount charged every month for the gas connection and meter, even if you use very little gas. The amount is printed on your bill and can differ by consumer category. This calculator adds it on top of your energy charges, because leaving it out is a common reason why online estimates look lower than the real bill."}},{"@type":"Question","name":"Can I use this calculator on my mobile phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open this page in your phone's browser, type the units, rate and fixed charges from your bill, and press Calculate. The estimate appears instantly, and you can copy it with one tap. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or create an account."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to estimate your SNGPL gas bill","step":[{"@type":"HowToStep","text":"Choose your gas company — SNGPL for Punjab, KPK and Islamabad, or SSGC for Sindh and Balochistan."},{"@type":"HowToStep","text":"Enter the units used this month from your meter or your last bill."},{"@type":"HowToStep","text":"Enter the per-unit rate and fixed charges printed on your bill."},{"@type":"HowToStep","text":"Enter any arrears and the GST or tax percent from your bill."},{"@type":"HowToStep","text":"Press Calculate and read the itemised estimate and the per-unit all-in cost."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Finance Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":3,"name":"SNGPL Bill Calculator","item":"https://ahmadlashari55.github.io/pak-free-tools/gas-bill-calculator.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="gas-bill-calculator.html">Gas Bill Calculator</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Finance Tools</a> › SNGPL Bill Calculator</p>
+<h1>SNGPL Bill Calculator — Gas Bill Estimator Pakistan</h1>
+<p class="sub">Apne gas units aur bill par likhi rate likhein — andaza foran nikal jayega. Ye sirf estimate hai; asli bill par likhi rate hi final hai.</p>
+<p class="small"><b>⚠️ Estimate only:</b> SNGPL/SSGC ki slab rates waqt ke saath badalti rehti hain aur hum ne yahan koi fixed slab official rate ke tor par nahi likha. Apne bill par likhi per-unit rate aur fixed charge yahan likhein — wahi hisaab sab se qareeb hoga. Last checked 29 Nov 2026.</p>
+<label for="company">Gas company:</label>
+<select id="company"><option>SNGPL (Punjab, KPK, Islamabad)</option><option>SSGC (Sindh, Balochistan)</option></select>
+<label for="units">Gas units used (HM³ ya bill par likhe units):</label>
+<input type="number" id="units" value="5" min="0" step="0.01" placeholder="Example: 5">
+<label for="rate">Per-unit rate (Rs) — apne bill se likhein:</label>
+<input type="number" id="rate" step="0.01" min="0" placeholder="Example: apne bill ki rate likhein">
+<label for="fixed">Fixed / meter charges (Rs) — apne bill se likhein:</label>
+<input type="number" id="fixed" step="0.01" min="0" placeholder="Example: apne bill ka fixed charge">
+<label for="other">Other charges / arrears (Rs) — agar hon:</label>
+<input type="number" id="other" value="0" step="0.01" min="0" placeholder="0">
+<label for="gst">GST / tax % (agar bill par likha ho):</label>
+<input type="number" id="gst" value="18" step="0.1" min="0" placeholder="Example: 18">
+<div class="row"><button class="btn" onclick="calcGas()">Calculate Gas Bill →</button><button class="btn btn-outline" onclick="copyText('gasResult')">📋 Copy Result</button><button class="btn btn-outline" type="button" onclick="downloadResult('gasResult','gas-bill-estimate.txt')">⬇️ Download Result</button></div>
+<div class="result" id="gasResult">Rate aur units likhein — result yahan dikhega.</div>
+<p class="muted">🔒 100% in your browser · No sign-up · No upload</p>
+</section>
+<section class="guide">
+<h2>Why a Gas Bill Calculator Matters in Pakistan</h2>
+<p>Pakistan me gas ka bill sardiyon me achanak barh jata hai. Geyser, heater aur cooking par gas ka istemal barhta hai, aur bill dekh kar aksar log hairan ho jate hain. Wajah ye hai ke bill sirf units ki qeemat nahi hota — us me fixed ya meter charges, arrears aur tax bhi shamil hote hain. Agar aap ko pehle se andaza ho to aap apni khapat ko control kar sakte hain.</p><p>Dosri bari wajah ye hai ke gas ki rates waqt ke saath badalti rehti hain. OGRA ki notification se rate badal jata hai, aur purani rate se hisaab lagane par andaza galat ho jata hai. Isi liye ye tool koi fixed slab official rate ke tor par nahi batata — aap apne bill par likhi rate khud likhte hain, aur tool usi se hisaab karta hai.</p><p>Ye tareeqa imandari se behtar hai: aap ka bill hi sab se sahi source hai. Apne pichle bill se rate aur fixed charge copy karein, is mahine ke units likhein, aur andaza foran dekh lein — bill aane se pehle, bina kisi app ya account ke.</p>
+<h2>How to Use the SNGPL Bill Calculator</h2>
+<p>Is tool ko use karna bohat asaan hai — bas apna bill saamne rakh lein aur neeche diye gaye steps follow karein:</p>
+<ol><li>Choose your gas company — SNGPL for Punjab, KPK and Islamabad, or SSGC for Sindh and Balochistan.</li><li>Enter the units used this month from your meter or your last bill.</li><li>Enter the per-unit rate printed on your bill. This is the most important number — do not guess it.</li><li>Enter the fixed or meter charges from your bill, plus any arrears if you have them.</li><li>Enter the GST or tax percent printed on your bill, then press Calculate and read the itemised estimate.</li></ol>
+<h2>A Worked Example</h2>
+<p>Suppose your SNGPL bill shows a per-unit rate of Rs 500, fixed charges of Rs 460, and you used 5 units this month. Your energy charges are 5 × 500 = Rs 2,500. Add the fixed charges of Rs 460 and the subtotal becomes Rs 2,960.</p><p>If GST is 18% on that subtotal, the tax is Rs 532.80, and the estimated total becomes Rs 3,492.80 — about Rs 698.56 per unit all-in. These numbers are only an example with a rate you typed yourself; your real rate may be different, so always use the rate printed on your own bill.</p><p>Now see why the rate matters so much: if the rate on your next bill is Rs 600 instead of Rs 500, the same 5 units cost Rs 3,000 for energy alone, and the total rises to about Rs 4,069. That is why guessing the rate is the biggest mistake — one wrong rate changes the whole bill.</p>
+<h2>Tips for the Best Result</h2>
+<ul><li><b>Always copy the rate from your bill:</b> The per-unit rate is the biggest part of the bill. Copy it exactly from your latest bill — do not use last year's rate or a rate from a website.</li><li><b>Check fixed charges separately:</b> Fixed or meter charges are charged even if you use very little gas. Check them on your bill and enter them here, or your estimate will look too low.</li><li><b>Watch winter usage:</b> Geysers and heaters use far more gas in winter. If your units double in December, your bill can more than double — plan for it in advance.</li><li><b>Keep old bills for comparison:</b> Keep two or three old bills. Comparing units month by month shows whether a high bill is from more usage or from a rate change.</li></ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul><li><b>Using an old or guessed rate:</b> Gas rates change with OGRA notifications. Using last year's rate, or a rate from a random website, gives a wrong estimate. Only your own bill is reliable.</li><li><b>Forgetting fixed charges:</b> Energy charges are only part of the bill. Fixed charges, arrears and tax are added on top, so leaving them out makes the estimate far too low.</li><li><b>Treating an estimate as the final bill:</b> This tool gives an estimate only. Your SNGPL or SSGC bill is final — if the numbers differ, the bill is right and the estimate needs your bill's exact rates.</li><li><b>Ignoring arrears:</b> Unpaid arrears from earlier months are added to the new bill. If you leave them out here, the estimate will not match the bill you receive.</li></ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I calculate my SNGPL gas bill?</h3><p>Take your latest SNGPL bill and note the per-unit rate and the fixed charges printed on it. Enter your units for this month, the rate and the fixed charges in this calculator, plus any arrears and the tax percent. The tool multiplies units by the rate, adds the fixed charges and tax, and shows an itemised estimate. Always use the rate from your own bill for the closest result.</p>
+<h3>Why does this calculator not show a fixed SNGPL slab?</h3><p>Because SNGPL and SSGC slab rates change with OGRA notifications, and a fixed slab printed here would soon become wrong. This calculator therefore asks you to enter the rate from your own bill, so the estimate is always based on the current rate you actually pay. No fixed slab is presented here as an official rate, and your bill remains the final authority.</p>
+<h3>Does this gas bill calculator work for SSGC too?</h3><p>Yes. Choose SSGC in the company box if you live in Sindh or Balochistan, and SNGPL if you live in Punjab, KPK or Islamabad. The calculation is the same — units multiplied by your bill&#x27;s rate, plus fixed charges and tax — because both companies bill in the same way. Only the rate and fixed charges printed on your bill are different, so enter those from your own bill.</p>
+<h3>Why is my actual gas bill higher than this estimate?</h3><p>The most common reason is a different rate or fixed charge, because both can change and your bill uses the latest notified values. Another reason is arrears from an earlier month, or a higher tax percent. Check the rate, fixed charges, arrears and tax printed on your bill and enter those exact values here for the closest match to the real bill.</p>
+<h3>What are fixed or meter charges on a gas bill?</h3><p>Fixed or meter charges are a flat amount charged every month for the gas connection and meter, even if you use very little gas. The amount is printed on your bill and can differ by consumer category. This calculator adds it on top of your energy charges, because leaving it out is a common reason why online estimates look lower than the real bill.</p>
+<h3>Can I use this calculator on my mobile phone?</h3><p>Yes. Open this page in your phone&#x27;s browser, type the units, rate and fixed charges from your bill, and press Calculate. The estimate appears instantly, and you can copy it with one tap. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or create an account.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="bijli-bill-calculator.html">⚡ Bijli Bill Calculator →</a><a href="salary-tax-calculator.html">💰 Salary Tax Calculator →</a><a href="usd-to-pkr.html">💵 USD to PKR Converter →</a><a href="number-to-words.html">🔢 Number to Words →</a><a href="word-counter.html">📝 Word Counter →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only — your SNGPL/SSGC bill is final. Last checked 29 Nov 2026.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)?0:v; }
+function fmtRs(n){ return "Rs " + Math.round(n).toLocaleString("en-PK"); }
+function fmt2(n){ return "Rs " + n.toLocaleString("en-PK",{minimumFractionDigits:2,maximumFractionDigits:2}); }
+function downloadResult(id, filename){ var el=document.getElementById(id); var text=el?el.innerText:""; if(!text.trim()){ showToast("Pehle result aane dein"); return; } var blob=new Blob([text],{type:"text/plain"}); var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=filename; a.click(); showToast("Result download ho gaya!"); }
+function calcGas(){
+  var units=Math.max(0,num("units")), rate=Math.max(0,num("rate")), fixed=Math.max(0,num("fixed")), other=Math.max(0,num("other")), gstP=Math.max(0,num("gst"));
+  var company=document.getElementById("company").value;
+  var energy=units*rate, subtotal=energy+fixed+other, gst=subtotal*gstP/100, total=subtotal+gst;
+  var warn="";
+  if(!rate) warn="<p class='small'><b>Note:</b> aap ne per-unit rate nahi likhi, is liye energy charges Rs 0 hain. Apne bill par likhi rate likhein — bina rate ke andaza nahi lag sakta.</p>";
+  document.getElementById("gasResult").innerHTML =
+    "<span class='big-num'>"+fmtRs(total)+"</span><br>"+
+    "<span class='muted small'>"+units+" units · "+company+" · Per-unit all-in cost: <b>"+(units?fmt2(total/units):"—")+"</b></span>"+
+    "<table class='bill'><tr><th>Charge</th><th class='num'>Amount</th></tr>"+
+    "<tr><td>Energy charges ("+units+" × "+fmt2(rate)+")</td><td class='num'>"+fmt2(energy)+"</td></tr>"+
+    "<tr><td>Fixed / meter charges</td><td class='num'>"+fmt2(fixed)+"</td></tr>"+
+    "<tr><td>Other charges / arrears</td><td class='num'>"+fmt2(other)+"</td></tr>"+
+    "<tr><td><b>Subtotal</b></td><td class='num'><b>"+fmt2(subtotal)+"</b></td></tr>"+
+    "<tr><td>GST / tax "+gstP+"%</td><td class='num'>"+fmt2(gst)+"</td></tr>"+
+    "<tr class='total-row'><td>ESTIMATED TOTAL — "+company+"</td><td class='num'>"+fmtRs(total)+"</td></tr></table>"+warn+
+    "<p class='small muted'>Estimate only — your SNGPL/SSGC bill is final. Gas rates change with OGRA notifications; check your bill. Last checked 29 Nov 2026.</p>";
+  showToast("Gas bill estimate tayyar hai!");
+}
+["units","rate","fixed","other","gst","company"].forEach(function(id){ document.getElementById(id).addEventListener("input",calcGas); document.getElementById(id).addEventListener("change",calcGas); });
+calcGas();
+</script>
+</body>
+</html>

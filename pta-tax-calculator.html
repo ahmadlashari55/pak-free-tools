@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PTA Tax Calculator Pakistan — Mobile Tax Estimator</title>
+<meta name="description" content="Estimate PTA mobile tax in Pakistan free. Enter your phone price in Rs and the PTA DIRBS rate — estimate only, rates change. No fixed official rate.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/pta-tax-calculator.html">
+<meta property="og:title" content="PTA Tax Calculator Pakistan — Mobile Tax Estimator">
+<meta property="og:description" content="Estimate PTA mobile tax in Pakistan free. Enter your phone price in Rs and the tax rate from PTA DIRBS — estimate only.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/pta-tax-calculator.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"PTA Tax Calculator Pakistan","url":"https://ahmadlashari55.github.io/pak-free-tools/pta-tax-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate PTA tax on my mobile phone?","acceptedAnswer":{"@type":"Answer","text":"Enter your phone price in rupees and the current PTA tax rate from PTA DIRBS in this calculator. The tool multiplies the price by the rate — for example, Rs 100,000 at 20% gives Rs 20,000 tax — and adds any other charges to show the total payable. Always use the rate from PTA DIRBS, because rates change and an old rate gives a wrong estimate."}},{"@type":"Question","name":"Why does this calculator not show a fixed PTA tax rate?","acceptedAnswer":{"@type":"Answer","text":"Because PTA mobile tax rates change over time, and a fixed rate printed here would soon become wrong. This calculator therefore asks you to enter the current rate from PTA DIRBS, so the estimate is always based on the rate you actually have to pay. No fixed official rate is presented here as a fact, and the PTA DIRBS figure remains the final authority."}},{"@type":"Question","name":"How do I check my phone tax on PTA DIRBS?","acceptedAnswer":{"@type":"Answer","text":"Open the PTA DIRBS website or app, enter your phone's IMEI number, and it will show whether the phone is compliant and how much tax is due. You can find the IMEI by dialling *#06# on your phone. Use the rate and tax figure shown there in this calculator, and keep the payment receipt after you pay."}},{"@type":"Question","name":"Is PTA tax the same for every phone?","acceptedAnswer":{"@type":"Answer","text":"No. The tax depends on the phone's price and on the current PTA rate, so a costly phone pays more tax than a cheap one. That is why this calculator asks for your phone price and the rate — the same rate on a Rs 50,000 phone and a Rs 200,000 phone gives very different tax amounts. Check DIRBS for the exact figure for your model."}},{"@type":"Question","name":"Do I have to pay PTA tax on a phone bought in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"A phone bought from an official shop in Pakistan is usually already PTA-approved, so no extra tax is due. PTA tax mainly applies to phones brought from abroad or bought without PTA approval. Check your IMEI on DIRBS first — if it says compliant, you do not need to pay anything extra for that phone."}},{"@type":"Question","name":"Can I use this calculator on my mobile phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open this page in your phone's browser, type the phone price and the PTA tax rate from DIRBS, and press Calculate. The estimate appears instantly, and you can copy it with one tap. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or create an account."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to estimate PTA mobile tax","step":[{"@type":"HowToStep","text":"Enter your phone price in rupees — the price you paid, or the price PTA uses for your model."},{"@type":"HowToStep","text":"Check the current PTA tax rate on PTA DIRBS and enter that percent here."},{"@type":"HowToStep","text":"Enter any other charges or duty, if they apply to your case."},{"@type":"HowToStep","text":"Press Calculate and read the tax amount and the total payable."},{"@type":"HowToStep","text":"Compare the result with the figure PTA DIRBS shows for your IMEI — the PTA figure is final."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Finance Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":3,"name":"PTA Tax Calculator","item":"https://ahmadlashari55.github.io/pak-free-tools/pta-tax-calculator.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="pta-tax-calculator.html">PTA Tax Calculator</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Finance Tools</a> › PTA Tax Calculator</p>
+<h1>PTA Tax Calculator Pakistan — Mobile Tax Estimator</h1>
+<p class="sub">Apne mobile ki qeemat aur PTA DIRBS ki tax rate likhein — tax ka andaza foran nikal jayega. Rate badalti rehti hai, is liye official rate PTA se check karein.</p>
+<p class="small"><b>⚠️ Estimate only:</b> PTA mobile tax rates waqt ke saath badalti rehti hain. Yahan koi fixed official rate fact ke tor par nahi likha — aap khud PTA DIRBS ki current rate likhein. Final tax wahi hoga jo PTA bataye. Last checked 29 Nov 2026.</p>
+<label for="price">Mobile phone price (Rs):</label>
+<input type="number" id="price" value="100000" min="0" step="1000" placeholder="Example: 100000">
+<label for="rate">PTA tax rate % — PTA DIRBS se check karke likhein:</label>
+<input type="number" id="rate" step="0.1" min="0" placeholder="Example: apni rate likhein">
+<label for="other">Other charges / duty (Rs) — agar hon:</label>
+<input type="number" id="other" value="0" step="100" min="0" placeholder="0">
+<div class="row"><button class="btn" onclick="calcPta()">Calculate PTA Tax →</button><button class="btn btn-outline" onclick="copyText('ptaResult')">📋 Copy Result</button><button class="btn btn-outline" type="button" onclick="downloadResult('ptaResult','pta-tax-estimate.txt')">⬇️ Download Result</button></div>
+<div class="result" id="ptaResult">Price aur rate likhein — result yahan dikhega.</div>
+<p class="small muted">PTA DIRBS par apne phone ka IMEI aur tax check karein — wahi official figure final hai. Is page par koi fixed PTA rate nahi likhi gayi.</p>
+<p class="muted">🔒 100% in your browser · No sign-up · No upload</p>
+</section>
+<section class="guide">
+<h2>Why a PTA Tax Calculator Matters in Pakistan</h2>
+<p>Pakistan me bahar se mobile mangwana ya nayi SIM ke saath phone register karwana ho, to PTA tax sab se bara sawal hota hai. Phone ki qeemat ke saath tax bhi dena parta hai, aur aksar log sirf phone ki qeemat dekh kar budget banate hain — phir PTA tax dekh kar hairan ho jate hain. Tax phone ki qeemat ka aik bara hissa ho sakta hai, is liye pehle se andaza hona bohat zaroori hai.</p><p>Dosri bari wajah ye hai ke PTA ki tax rates waqt ke saath badalti rehti hain. Aik hi phone par tax aik saal pehle kuch aur tha aur aaj kuch aur ho sakta hai. Isi liye ye tool koi fixed official rate fact ke tor par nahi batata — aap PTA DIRBS ki current rate khud likhte hain, aur tool usi se hisaab karta hai.</p><p>Ye tareeqa imandari se behtar hai: PTA DIRBS hi sab se sahi source hai. Wahan se rate aur apne phone ka IMEI status check karein, yahan qeemat aur rate likhein, aur andaza foran dekh lein — phone khareedne se pehle, bina kisi app ya account ke.</p>
+<h2>How to Use the PTA Tax Calculator</h2>
+<p>Is tool ko use karna bohat asaan hai — bas PTA DIRBS se rate check kar lein aur neeche diye gaye steps follow karein:</p>
+<ol><li>Enter your phone price in rupees — the price you paid, or the price PTA uses for your model.</li><li>Check the current PTA tax rate on PTA DIRBS and enter that percent here. Do not use an old rate from a random website.</li><li>Enter any other charges or duty, if they apply to your case.</li><li>Press Calculate and read the tax amount and the total payable, including the phone price.</li><li>Compare the result with the figure PTA DIRBS shows for your IMEI — the PTA figure is final.</li></ol>
+<h2>A Worked Example</h2>
+<p>Suppose your phone costs Rs 100,000 and the PTA tax rate you checked on DIRBS is 20%. The tax is 100,000 × 20 ÷ 100 = Rs 20,000. Your total payable becomes Rs 100,000 + Rs 20,000 = Rs 120,000.</p><p>Now suppose the same phone is checked later and the rate is 25% instead of 20%. The tax becomes Rs 25,000 and the total becomes Rs 125,000 — Rs 5,000 more for the same phone. These numbers are only an example with a rate you typed yourself; your real rate may be different.</p><p>That is why the rate matters more than anything else here. A small change in the rate changes the tax by thousands of rupees, so always use the current rate from PTA DIRBS and never trust a rate copied from an old post or video.</p>
+<h2>Tips for the Best Result</h2>
+<ul><li><b>Always check PTA DIRBS first:</b> DIRBS is the official system. Check your IMEI and the current tax there before you pay anyone — it is the only figure that counts.</li><li><b>Budget the tax with the phone price:</b> Add the tax to the phone price before you buy. A Rs 100,000 phone with tax can cost Rs 120,000 or more in total.</li><li><b>Keep the payment receipt:</b> Keep the PTA tax payment receipt and the DIRBS confirmation. You may need them if the phone is blocked or checked later.</li><li><b>Do not trust old rates online:</b> PTA rates change, and old blog posts and videos keep showing old rates. A rate from last year can be wrong by thousands of rupees.</li></ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul><li><b>Using an old or guessed rate:</b> PTA tax rates change. Using last year's rate, or a rate from a random website, gives a wrong estimate. Only PTA DIRBS is reliable.</li><li><b>Forgetting the tax in the budget:</b> Many people budget only the phone price and forget the tax. Add the tax first, then decide whether the phone fits your budget.</li><li><b>Treating an estimate as the final tax:</b> This tool gives an estimate only. The tax PTA DIRBS shows for your IMEI is final — if the numbers differ, the PTA figure is right.</li><li><b>Paying a third party without checking:</b> Do not pay a shop or agent for PTA tax without checking DIRBS yourself. Check the IMEI status first, then pay through the official channel.</li></ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I calculate PTA tax on my mobile phone?</h3><p>Enter your phone price in rupees and the current PTA tax rate from PTA DIRBS in this calculator. The tool multiplies the price by the rate — for example, Rs 100,000 at 20% gives Rs 20,000 tax — and adds any other charges to show the total payable. Always use the rate from PTA DIRBS, because rates change and an old rate gives a wrong estimate.</p>
+<h3>Why does this calculator not show a fixed PTA tax rate?</h3><p>Because PTA mobile tax rates change over time, and a fixed rate printed here would soon become wrong. This calculator therefore asks you to enter the current rate from PTA DIRBS, so the estimate is always based on the rate you actually have to pay. No fixed official rate is presented here as a fact, and the PTA DIRBS figure remains the final authority.</p>
+<h3>How do I check my phone tax on PTA DIRBS?</h3><p>Open the PTA DIRBS website or app, enter your phone&#x27;s IMEI number, and it will show whether the phone is compliant and how much tax is due. You can find the IMEI by dialling *#06# on your phone. Use the rate and tax figure shown there in this calculator, and keep the payment receipt after you pay.</p>
+<h3>Is PTA tax the same for every phone?</h3><p>No. The tax depends on the phone&#x27;s price and on the current PTA rate, so a costly phone pays more tax than a cheap one. That is why this calculator asks for your phone price and the rate — the same rate on a Rs 50,000 phone and a Rs 200,000 phone gives very different tax amounts. Check DIRBS for the exact figure for your model.</p>
+<h3>Do I have to pay PTA tax on a phone bought in Pakistan?</h3><p>A phone bought from an official shop in Pakistan is usually already PTA-approved, so no extra tax is due. PTA tax mainly applies to phones brought from abroad or bought without PTA approval. Check your IMEI on DIRBS first — if it says compliant, you do not need to pay anything extra for that phone.</p>
+<h3>Can I use this calculator on my mobile phone?</h3><p>Yes. Open this page in your phone&#x27;s browser, type the phone price and the PTA tax rate from DIRBS, and press Calculate. The estimate appears instantly, and you can copy it with one tap. It works on Android and iPhone, and because everything runs in the browser, you do not need to install any app or create an account.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="bijli-bill-calculator.html">⚡ Bijli Bill Calculator →</a><a href="salary-tax-calculator.html">💰 Salary Tax Calculator →</a><a href="usd-to-pkr.html">💵 USD to PKR Converter →</a><a href="whatsapp-link-generator.html">💬 WhatsApp Link Generator →</a><a href="word-counter.html">📝 Word Counter →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only — check PTA DIRBS for the official tax. Last checked 29 Nov 2026.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)?0:v; }
+function fmtRs(n){ return "Rs " + Math.round(n).toLocaleString("en-PK"); }
+function fmt2(n){ return "Rs " + n.toLocaleString("en-PK",{minimumFractionDigits:2,maximumFractionDigits:2}); }
+function downloadResult(id, filename){ var el=document.getElementById(id); var text=el?el.innerText:""; if(!text.trim()){ showToast("Pehle result aane dein"); return; } var blob=new Blob([text],{type:"text/plain"}); var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=filename; a.click(); showToast("Result download ho gaya!"); }
+function calcPta(){
+  var price=Math.max(0,num("price")), rate=Math.max(0,num("rate")), other=Math.max(0,num("other"));
+  var tax=price*rate/100, total=price+tax+other;
+  var warn="";
+  if(!rate) warn="<p class='small'><b>Note:</b> aap ne tax rate nahi likhi, is liye tax Rs 0 hai. PTA DIRBS ki current rate likhein — bina rate ke andaza nahi lag sakta.</p>";
+  document.getElementById("ptaResult").innerHTML =
+    "<span class='big-num'>"+fmtRs(tax+other)+"</span><br>"+
+    "<span class='muted small'>Phone price: <b>"+fmtRs(price)+"</b> · Tax rate: <b>"+rate+"%</b> · Total payable: <b>"+fmtRs(total)+"</b></span>"+
+    "<table class='bill'><tr><th>Charge</th><th class='num'>Amount</th></tr>"+
+    "<tr><td>Phone price</td><td class='num'>"+fmt2(price)+"</td></tr>"+
+    "<tr><td>PTA tax ("+rate+"% of price)</td><td class='num'>"+fmt2(tax)+"</td></tr>"+
+    "<tr><td>Other charges / duty</td><td class='num'>"+fmt2(other)+"</td></tr>"+
+    "<tr class='total-row'><td>ESTIMATED TOTAL PAYABLE</td><td class='num'>"+fmtRs(total)+"</td></tr></table>"+warn+
+    "<p class='small muted'>Estimate only — check PTA DIRBS for the official tax. Rates change; this page states no fixed official rate. Last checked 29 Nov 2026.</p>";
+  showToast("PTA tax estimate tayyar hai!");
+}
+["price","rate","other"].forEach(function(id){ document.getElementById(id).addEventListener("input",calcPta); document.getElementById(id).addEventListener("change",calcPta); });
+calcPta();
+</script>
+</body>
+</html>

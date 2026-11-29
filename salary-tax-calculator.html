@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salary Tax Calculator Pakistan 2026-27 — FBR Slabs</title>
+<meta name="description" content="Free salary tax calculator Pakistan 2026-27. Find your FBR income tax, monthly deduction and take-home pay from your monthly or annual salary in rupees.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/salary-tax-calculator.html">
+<meta property="og:title" content="Salary Tax Calculator Pakistan 2026-27 — FBR Slabs">
+<meta property="og:description" content="Calculate your FBR salary tax for Tax Year 2026-27, monthly deduction and net take-home pay. Free, in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/salary-tax-calculator.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Salary Tax Calculator Pakistan 2026-27","url":"https://ahmadlashari55.github.io/pak-free-tools/salary-tax-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much tax do I pay on a salary of Rs 150,000 per month in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"On Rs 150,000 per month, your annual salary is Rs 1,800,000 and your tax is Rs 72,000 per year, which is Rs 6,000 per month. The first Rs 600,000 is tax-free, the next Rs 600,000 is taxed at 1% (Rs 6,000), and the remaining Rs 600,000 at 11% (Rs 66,000). Your net take-home pay is Rs 144,000 per month."}},{"@type":"Question","name":"Does my employer deduct this tax from my salary every month in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Yes, in Pakistan your employer deducts income tax at source every month under Section 149 of the Income Tax Ordinance. The amount on your payslip should be close to the monthly tax shown by this calculator. If your salary changes mid-year, or you have other income, the monthly deduction is adjusted so the yearly total stays correct."}},{"@type":"Question","name":"Is salary up to Rs 600,000 per year really tax-free in 2026-27?","acceptedAnswer":{"@type":"Answer","text":"Yes, under the FBR slabs for Tax Year 2026-27, annual salary up to Rs 600,000 is taxed at 0%. That means a monthly salary up to Rs 50,000 has no income tax. Tax starts only on income above Rs 600,000, and the first slab above that is charged at just 1% up to Rs 1,200,000."}},{"@type":"Question","name":"What is the difference between marginal tax rate and effective tax rate?","acceptedAnswer":{"@type":"Answer","text":"The marginal rate is the tax on your next rupee of income, while the effective rate is your total tax divided by your total income. For example, on Rs 1,800,000 a year your marginal rate is 11%, because the top part of your salary falls in the 11% slab, but your effective rate is only 4.0%. The effective rate is always lower because the lower slabs are taxed less."}},{"@type":"Question","name":"Do I still need to file a tax return if my employer already deducts tax?","acceptedAnswer":{"@type":"Answer","text":"Yes, filing a return is separate from the monthly deduction. Your employer deducts tax, but you still need to file your income tax return with FBR every year to declare all income and claim any refund or adjustment. Filing also makes you a filer, which gives lower withholding tax rates on banking, property and vehicle transactions."}},{"@type":"Question","name":"Does this calculator include the surcharge on high salaries?","acceptedAnswer":{"@type":"Answer","text":"No extra surcharge is added here, because the surcharge on high salaries was removed in the 2026-27 slabs used by this calculator. The rates go from 0% up to 35% on income above Rs 7,000,000, applied slab by slab. If a new surcharge or levy is announced later, this page will be updated and the date will change."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to Use the Salary Tax Calculator","step":[{"@type":"HowToStep","text":"Choose Monthly or Annual salary from the toggle."},{"@type":"HowToStep","text":"Enter your salary in rupees."},{"@type":"HowToStep","text":"Press Calculate Tax to see the slab-by-slab breakdown."},{"@type":"HowToStep","text":"Read your annual tax, monthly tax, net monthly pay and effective tax rate."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":2,"name":"Finance Tools","item":"https://ahmadlashari55.github.io/pak-free-tools/index.html"},{"@type":"ListItem","position":3,"name":"Salary Tax Calculator Pakistan 2026-27","item":"https://ahmadlashari55.github.io/pak-free-tools/salary-tax-calculator.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="salary-tax-calculator.html">Salary Tax Calculator</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html">Finance Tools</a> › Salary Tax Calculator</p>
+<h1>Salary Tax Calculator Pakistan 2026-27 — Know Your Monthly Tax</h1>
+<p class="sub">Apni monthly ya annual salary likhein — FBR Tax Year 2026-27 ke slabs ke mutabiq tax, monthly katoti aur take-home pay foran nikal jayega.</p>
+<label for="mode">Salary type:</label>
+<select id="mode"><option value="monthly" selected>Monthly salary</option><option value="annual">Annual salary</option></select>
+<label for="salary">Salary (Rs):</label>
+<input type="number" id="salary" value="150000" min="0" placeholder="Example: 150000">
+<div class="preset-row"><button type="button" class="preset" onclick="setSalary(50000)">Rs 50,000</button><button type="button" class="preset" onclick="setSalary(100000)">Rs 100,000</button><button type="button" class="preset active" onclick="setSalary(150000)">Rs 150,000</button><button type="button" class="preset" onclick="setSalary(300000)">Rs 300,000</button></div>
+<div class="row"><button class="btn" onclick="calcTax()">Calculate Tax →</button><button class="btn btn-outline" onclick="copyText('taxResult')">📋 Copy Result</button></div>
+<div class="result" id="taxResult">Calculate dabayein — result yahan dikhega.</div>
+<p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — FBR notice / employer payslip is final. Last checked 29 Nov 2026.</p>
+</section>
+<section class="guide">
+<h2>Why Salary Tax Calculator Matters in Pakistan</h2>
+<p>Pakistan me har salaried shakhs ki payslip par aik line hoti hai — income tax deduction. Aksar logon ko ye nahi pata hota ke ye katoti kaise nikli, aur kya ye sahi hai. FBR ke tax slabs har saal badal sakte hain, aur Tax Year 2026-27 ke slabs pichle saalon se mukhtalif hain. Agar aap ko apna tax pata ho to aap apni payslip check kar sakte hain, ghalat katoti par sawal utha sakte hain, aur apne monthly budget ki sahi planning kar sakte hain. Take-home pay ka pata hona har ghar ke budget ki buniyad hai.</p>
+<p>Dosri wajah ye hai ke tax slab samajhna aap ko behtar faisle lene me madad karta hai. Jab aap ki salary barhti hai to poori salary par zyada rate nahi lagta — sirf wo hissa jo agle slab me aata hai, us par zyada rate lagta hai. Ise marginal tax kehte hain. Is calculator se aap ye bhi dekh sakte hain ke aik increment ke baad aap ke haath me asal me kitna zyada aayega. Ye samajh job change ya salary negotiation ke waqt bohat kaam aati hai.</p>
+<h2>How to Use the Salary Tax Calculator</h2>
+<ol>
+<li><b>Monthly ya Annual chunein</b> — agar aap ko mahine ki salary pata hai to Monthly chunein, agar saal ki pata hai to Annual.</li>
+<li><b>Salary likhein</b> — apni gross salary Rs me likhein, yani tax katne se pehle wali salary. Default Rs 150,000 monthly rakhi gayi hai.</li>
+<li><b>Calculate Tax dabayein</b> — calculator FBR Tax Year 2026-27 ke slabs ke mutabiq slab-by-slab hisaab karega.</li>
+<li><b>Result parhein</b> — annual tax, monthly tax, net monthly pay aur effective tax rate dekhein. Slab table me har slab ka hissa aur us par tax alag se dikhaya jata hai, taa ke aap samajh sakein ke tax kaise bana.</li>
+</ol>
+<h2>A Worked Example</h2>
+<p>Rs 150,000 mahina salary par saal bhar ki salary Rs 1,800,000 banti hai. FBR Tax Year 2026-27 ke slabs ke mutabiq hisaab is tarah hai: pehle Rs 600,000 par 0% tax = Rs 0. Agle Rs 600,000 (Rs 600,001 se Rs 1,200,000 tak) par 1% tax = Rs 6,000. Baqi Rs 600,000 (Rs 1,200,001 se Rs 1,800,000 tak) par 11% tax = Rs 66,000. Kul annual tax Rs 72,000 banta hai, yani monthly tax Rs 6,000. Net monthly pay Rs 150,000 − Rs 6,000 = Rs 144,000 hai, aur effective tax rate sirf 4.0% hai.</p>
+<p>Dosri misaal: Rs 300,000 mahina salary, yani Rs 3,600,000 saal. Is par tax Rs 416,000 saal banta hai (Rs 34,667 mahina). Hisab: Rs 600,000 par 0%, agle Rs 600,000 par 1% = Rs 6,000, agle Rs 1,000,000 par 11% = Rs 110,000, agle Rs 1,000,000 par 20% = Rs 200,000, aur aakhri Rs 400,000 par 25% = Rs 100,000. Kul Rs 416,000. Net monthly pay Rs 265,333 banta hai aur effective rate 11.6% hai. Dhyan dein: marginal rate 25% hai, lekin effective rate sirf 11.6% hai — kyunki nichle slabs par kam rate laga.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Gross salary likhein:</b> tax hamesha gross salary par lagta hai, net pay par nahi. Agar aap net salary likhein ge to tax galat niklega.</li>
+<li><b>Allowances shamil karein:</b> basic pay ke saath taxable allowances bhi salary ka hissa hote hain. Apni payslip ki gross salary wali line se milayein.</li>
+<li><b>Effective rate dekhein, marginal nahi:</b> increment par faisla karte waqt ye dekhein ke haath me kitna aayega, na ke sirf top slab ka rate.</li>
+<li><b>Saal ke darmiyan increment ho to dobara hisaab karein:</b> salary badle to annual total badalta hai, aur tax bhi. Saal ke aakhir me dobara check kar lein.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Poori salary par top rate lagana:</b> ye sab se bara ghalat fehmi hai. Tax slab by slab lagta hai — nichle hisse par kam rate, sirf upar wale hisse par zyada rate.</li>
+<li><b>Purane saal ke slabs istemal karna:</b> 2026-27 ke slabs naye hain. Purani website ya purana hisaab istemal karein ge to tax galat niklega.</li>
+<li><b>Monthly aur annual mix kar dena:</b> Rs 150,000 mahina likhna hai to Monthly chunein. Agar Annual chunein ge to calculator use Rs 150,000 saal samjhega aur tax zero dikhayega.</li>
+<li><b>Tax return ko katoti samajh lena:</b> employer ki monthly katoti tax return ki jagah nahi leti. Return alag se file karna hota hai, warna filer status nahi milta.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How much tax do I pay on a salary of Rs 150,000 per month in Pakistan?</h3><p>On Rs 150,000 per month, your annual salary is Rs 1,800,000 and your tax is Rs 72,000 per year, which is Rs 6,000 per month. The first Rs 600,000 is tax-free, the next Rs 600,000 is taxed at 1% (Rs 6,000), and the remaining Rs 600,000 at 11% (Rs 66,000). Your net take-home pay is Rs 144,000 per month.</p>
+<h3>Does my employer deduct this tax from my salary every month in Pakistan?</h3><p>Yes, in Pakistan your employer deducts income tax at source every month under Section 149 of the Income Tax Ordinance. The amount on your payslip should be close to the monthly tax shown by this calculator. If your salary changes mid-year, or you have other income, the monthly deduction is adjusted so the yearly total stays correct.</p>
+<h3>Is salary up to Rs 600,000 per year really tax-free in 2026-27?</h3><p>Yes, under the FBR slabs for Tax Year 2026-27, annual salary up to Rs 600,000 is taxed at 0%. That means a monthly salary up to Rs 50,000 has no income tax. Tax starts only on income above Rs 600,000, and the first slab above that is charged at just 1% up to Rs 1,200,000.</p>
+<h3>What is the difference between marginal tax rate and effective tax rate?</h3><p>The marginal rate is the tax on your next rupee of income, while the effective rate is your total tax divided by your total income. For example, on Rs 1,800,000 a year your marginal rate is 11%, because the top part of your salary falls in the 11% slab, but your effective rate is only 4.0%. The effective rate is always lower because the lower slabs are taxed less.</p>
+<h3>Do I still need to file a tax return if my employer already deducts tax?</h3><p>Yes, filing a return is separate from the monthly deduction. Your employer deducts tax, but you still need to file your income tax return with FBR every year to declare all income and claim any refund or adjustment. Filing also makes you a filer, which gives lower withholding tax rates on banking, property and vehicle transactions.</p>
+<h3>Does this calculator include the surcharge on high salaries?</h3><p>No extra surcharge is added here, because the surcharge on high salaries was removed in the 2026-27 slabs used by this calculator. The rates go from 0% up to 35% on income above Rs 7,000,000, applied slab by slab. If a new surcharge or levy is announced later, this page will be updated and the date will change.</p>
+</section>
+<div class="tools-list"><a href="bijli-bill-calculator.html">⚡ Bijli Bill Calculator →</a><a href="usd-to-pkr.html">💵 USD to PKR →</a><a href="number-to-words.html">🔢 Number to Words →</a><a href="zakat-calculator.html">🕌 Zakat Calculator →</a><a href="word-counter.html">📝 Word Counter →</a><a href="index.html">🏠 All Tools →</a></div>
+</main>
+<footer><div class="inner"><div><p><b>Pak Free Tools</b></p><p>Free online tools for Pakistan.</p></div><div><p><b>Tools</b></p><p><a href="salary-tax-calculator.html">Salary Tax Calculator</a><br><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a></p></div><div><p><b>About</b></p><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. This calculator gives an estimate only, not your final FBR tax. Last checked 29 Nov 2026.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)||v<0?0:v; }
+function fmtRs(n){ return "Rs " + Math.round(n).toLocaleString("en-PK"); }
+function fmtPct(n){ return n.toFixed(1)+"%"; }
+function setSalary(s){ document.getElementById("salary").value=s; document.querySelectorAll(".preset").forEach(function(b){ b.classList.toggle("active", b.textContent.indexOf(s.toLocaleString("en-PK"))>-1); }); calcTax(); }
+function calcTax(){
+  var mode=document.getElementById("mode").value;
+  var entered=num("salary");
+  var annual=mode==="monthly"?entered*12:entered;
+  var monthly=mode==="monthly"?entered:entered/12;
+  var r=pftSalaryTax(annual);
+  var rows="";
+  r.slabs.forEach(function(s){
+    var toTxt=s.to===Infinity?"above":("Rs "+s.to.toLocaleString("en-PK"));
+    rows+="<tr><td>Rs "+s.from.toLocaleString("en-PK")+" – "+toTxt+"</td><td class='num'>"+fmtRs(s.portion)+"</td><td class='num'>"+(s.rate*100).toFixed(0)+"%</td><td class='num'>"+fmtRs(s.tax)+"</td></tr>";
+  });
+  rows+="<tr class='total-row'><td>Total tax</td><td class='num'>"+fmtRs(r.annual)+"</td><td class='num'>—</td><td class='num'>"+fmtRs(r.tax)+"</td></tr>";
+  document.getElementById("taxResult").innerHTML =
+    "<span class='big-num'>"+fmtRs(r.monthlyTax)+" / month</span><br>"+
+    "<span class='muted small'>Annual salary "+fmtRs(annual)+" · Annual tax "+fmtRs(r.tax)+" · Net monthly pay <b>"+fmtRs(r.netMonthly)+"</b> · Effective rate <b>"+fmtPct(r.effective)+"</b></span>"+
+    "<table class='bill'><tr><th>Slab (annual)</th><th class='num'>Income in slab</th><th class='num'>Rate</th><th class='num'>Tax</th></tr>"+rows+"</table>"+
+    "<p style='margin-top:10px'>Gross "+(mode==="monthly"?"monthly":"annual")+" salary: <b>"+fmtRs(entered)+"</b> · Net annual pay: <b>"+fmtRs(r.netAnnual)+"</b> · Effective tax rate: <b>"+fmtPct(r.effective)+"</b> (marginal rate is the rate on your top slab only).</p>"+
+    "<p class='small muted'>FBR Tax Year 2026-27 slabs: 0% to Rs 600k, 1% to 1.2M, 11% to 2.2M, 20% to 3.2M, 25% to 4.1M, 29% to 5.6M, 32% to 7M, 35% above. Surcharge removed. Estimate only — FBR notice / employer payslip is final. Last checked 29 Nov 2026.</p>";
+  showToast("Tax calculate ho gaya!");
+}
+["salary","mode"].forEach(function(id){ document.getElementById(id).addEventListener("input",calcTax); document.getElementById(id).addEventListener("change",calcTax); });
+calcTax();
+</script>
+</body>
+</html>

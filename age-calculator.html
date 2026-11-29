@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Age Calculator — Calculate Age in Years &amp; Days</title>
+<meta name="description" content="Free age calculator — find your age in years, months and days, days lived and days to your next birthday. Ideal for CNIC, CSS and school admission checks.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/age-calculator.html">
+<meta property="og:title" content="Age Calculator — Calculate Age in Years &amp; Days">
+<meta property="og:description" content="Free age calculator — find your age in years, months and days, total days lived and days to your next birthday.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/age-calculator.html">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Age Calculator","url":"https://ahmadlashari55.github.io/pak-free-tools/age-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is age calculated in years, months and days?","acceptedAnswer":{"@type":"Answer","text":"Age is counted from your date of birth to the date you choose. First the full years are counted, then the full months after your last birthday, then the remaining days. For example, born on 15 March 2000, on 29 November 2026 you are 26 years, 8 months and 14 days old. The calculator does the same maths instantly, including leap years like 2000, 2004 and 2024."}},{"@type":"Question","name":"What is my age today?","acceptedAnswer":{"@type":"Answer","text":"Type your date of birth in the first box and leave the 'Age on' box on today's date. The calculator shows your exact age in years, months and days, plus how many days you have lived in total and how many days are left until your next birthday. If your date of birth is on your CNIC, use that date so the result matches your official record."}},{"@type":"Question","name":"How do I check my age for CSS or PMS in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"For CSS and PMS, your age is counted on a fixed cut-off date given in the official advertisement — often 1 January of the exam year. Type your date of birth, then put that cut-off date in the 'Age on' box instead of today's date. The calculator will show your exact age on that day, so you can check whether you fall inside the 21 to 30 years limit."}},{"@type":"Question","name":"How many days have I lived?","acceptedAnswer":{"@type":"Answer","text":"The calculator counts every single day from your date of birth to the date you choose, including leap days. For example, a person born on 15 March 2000 has lived 9,755 days by 29 November 2026. That number includes 7 leap days from the years 2000, 2004, 2008, 2012, 2016, 2020 and 2024. You can see your own total just below your age."}},{"@type":"Question","name":"Can I find my age on a past or future date?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 'Age on' box is there for exactly that. Put any date in it — a past date, like the day you joined a job, or a future date, like a school admission cut-off — and the calculator shows how old you were, or will be, on that day. This is useful for checking age limits for admissions, jobs and exams in Pakistan."}},{"@type":"Question","name":"Is my date of birth stored anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Your date of birth is used only in your own browser to work out your age. It is not uploaded to any server, not stored and not shared with anyone, and there is no sign-up. You can close the page and nothing about you is kept. That is why this calculator is safe to use for CNIC and official date-of-birth checks."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to calculate your age","step":[{"@type":"HowToStep","text":"Type or pick your date of birth in the first box — use the date written on your CNIC for official checks."},{"@type":"HowToStep","text":"Leave the 'Age on' box on today's date, or pick another date, like 1 January for a CSS age check."},{"@type":"HowToStep","text":"Tap 'Calculate Age' — your age in years, months and days appears instantly."},{"@type":"HowToStep","text":"Read the extra results below: total days lived, days to your next birthday, and your next birthday date."},{"@type":"HowToStep","text":"Tap 'Copy Result' to copy your age and paste it into a form or message."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://ahmadlashari55.github.io/pak-free-tools/"},{"@type":"ListItem","position":3,"name":"Age Calculator","item":"https://ahmadlashari55.github.io/pak-free-tools/age-calculator.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="age-calculator.html">Age Calculator</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › Calculators › Age Calculator</p>
+<h1>Age Calculator — Your Exact Age in Years &amp; Days</h1>
+<p class="sub">Apni date of birth likhein — aap ki umar saal, maheene aur din me foran nikal aayegi. CNIC, CSS aur school admission ki age check ke liye behtreen.</p>
+<label for="dob">Date of birth:</label>
+<input type="date" id="dob" value="2000-03-15">
+<label for="onDate">Age on (kis tareekh par umar nikalni hai):</label>
+<input type="date" id="onDate">
+<div class="row"><button class="btn" type="button" onclick="calcAge()">🎂 Calculate Age →</button><button class="btn btn-outline" type="button" onclick="copyText('ageResult')">📋 Copy Result</button></div>
+<div class="result" id="ageResult">Date of birth likhein — result yahan dikhega.</div>
+<p class="muted">🔒 100% in your browser · No sign-up · No upload — your date of birth never leaves your device.</p>
+</section>
+<section class="guide">
+<h2>Why an Age Calculator Matters in Pakistan</h2>
+<p>Pakistan me umar har jagah poochi jati hai. School admission form par bache ki umar, CNIC banwane par date of birth ki tasdeeq, CSS aur PMS ke liye age limit, nokri ke liye age eligibility, aur passport form par umar — har jagah sahi umar saal, maheene aur din me chahiye hoti hai. Sirf "26 saal" kehna kaafi nahi hota, kyunki aksar form poochta hai ke aap ki umar aik khaas tareekh par kitni thi.</p>
+<p>Haath se umar nikalna mushkil hai, khaas tor par jab leap years beech me aayein. 2000, 2004, 2008, 2012, 2016, 2020 aur 2024 — ye sab leap years hain, aur in ke extra din hisaab ko ghalat kar dete hain. Aik din ki ghalti bhi kabhi kabhi age limit se bahar kar sakti hai, jaise CSS ki 30 saal ki limit.</p>
+<p>Is liye ye calculator banaya gaya hai: aap apni date of birth likhte hain, tareekh chunte hain, aur aap ki bilkul sahi umar — saal, maheene, din, kul din aur agli birthday tak ke din — aik second me nikal aati hai. Aap ka data aap ke browser se kahin nahi jata.</p>
+<h2>How to Use the Age Calculator</h2>
+<p>Umar nikalna aik minute ka kaam hai — bas neeche diye gaye steps follow karein:</p>
+<ol>
+<li>Type or pick your date of birth in the first box — use the date written on your CNIC for official checks.</li>
+<li>Leave the 'Age on' box on today's date, or pick another date, like 1 January for a CSS age check.</li>
+<li>Tap 'Calculate Age' — your age in years, months and days appears instantly.</li>
+<li>Read the extra results below: total days lived, days to your next birthday, and your next birthday date.</li>
+<li>Tap 'Copy Result' to copy your age and paste it into a form or message.</li>
+</ol>
+<h2>A Worked Example</h2>
+<p>Suppose you were born on 15 March 2000, and you want your age on 29 November 2026. First, count the full years: from 15 March 2000 to 15 March 2026 is exactly 26 years. Then count the full months after that birthday: from 15 March 2026 to 15 November 2026 is 8 months. Then count the remaining days: from 15 November to 29 November is 14 days.</p>
+<p>So the answer is 26 years, 8 months and 14 days. The calculator also counts every single day you have lived: from 15 March 2000 to 29 November 2026 is 9,755 days in total, including 7 leap days from the years 2000, 2004, 2008, 2012, 2016, 2020 and 2024.</p>
+<p>Aap is example ko khud check kar sakte hain: date of birth wale box me 15 March 2000 aur 'Age on' wale box me 29 November 2026 pehle se bhara hua hai — 'Calculate Age' dabayein aur yehi jawab aayega. Apni asli date of birth likh kar aap apni umar nikal sakte hain.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Use the CNIC date of birth:</b> Official kaam — CNIC, passport, CSS — ke liye hamesha wohi date likhein jo aap ke CNIC par hai, na ke wo jo aap ko yaad hai. Dono me farq ho sakta hai.</li>
+<li><b>Pick the right 'Age on' date:</b> CSS aur PMS ki age aksar 1 January ko count hoti hai. Apne advertisement me di gayi cut-off date check karein aur wohi tareekh 'Age on' wale box me likhein.</li>
+<li><b>Check before the last date:</b> Admission ya job ki last date se pehle apni umar check kar lein. Agar aap limit ke bohat qareeb hain, to aik din bhi farq par sakta hai.</li>
+<li><b>Copy the full result:</b> 'Copy Result' se poori umar — saal, maheene, din aur kul din — copy ho jati hai. Use form ya message me paste karein, taake koi digit ghalat na likha jaye.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Subtracting only the years:</b> Sirf 2026 me se 2000 minus karna ghalat hai — is se maheene aur din nahi nikalte. Agar aap ki birthday is saal abhi aani hai, to aap aik saal kam ke hain. Calculator maheene aur din bhi count karta hai.</li>
+<li><b>Forgetting leap years:</b> Kul din ginne waqt leap years bhool jana — 2000 se 2026 ke darmiyan 7 leap days hain. Haath se gine gaye din is liye aksar 7 din kam hote hain.</li>
+<li><b>Using today's date for an exam cut-off:</b> CSS ya admission ke liye aaj ki tareekh par umar nikalna ghalat hai. Hamesha advertisement me di gayi cut-off date use karein, warna aap limit ke andar hote hue bhi bahar samjhe jayenge — ya ulta.</li>
+<li><b>Typing the wrong year:</b> Date likhte waqt saal ghalat likhna aik aam ghalti hai, jaise 2000 ki jagah 2002. Result check karte waqt date of birth ko aik dafa phir dekh lein.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How is age calculated in years, months and days?</h3><p>Age is counted from your date of birth to the date you choose. First the full years are counted, then the full months after your last birthday, then the remaining days. For example, born on 15 March 2000, on 29 November 2026 you are 26 years, 8 months and 14 days old. The calculator does the same maths instantly, including leap years like 2000, 2004 and 2024.</p>
+<h3>What is my age today?</h3><p>Type your date of birth in the first box and leave the 'Age on' box on today's date. The calculator shows your exact age in years, months and days, plus how many days you have lived in total and how many days are left until your next birthday. If your date of birth is on your CNIC, use that date so the result matches your official record.</p>
+<h3>How do I check my age for CSS or PMS in Pakistan?</h3><p>For CSS and PMS, your age is counted on a fixed cut-off date given in the official advertisement — often 1 January of the exam year. Type your date of birth, then put that cut-off date in the 'Age on' box instead of today's date. The calculator will show your exact age on that day, so you can check whether you fall inside the 21 to 30 years limit.</p>
+<h3>How many days have I lived?</h3><p>The calculator counts every single day from your date of birth to the date you choose, including leap days. For example, a person born on 15 March 2000 has lived 9,755 days by 29 November 2026. That number includes 7 leap days from the years 2000, 2004, 2008, 2012, 2016, 2020 and 2024. You can see your own total just below your age.</p>
+<h3>Can I find my age on a past or future date?</h3><p>Yes. The 'Age on' box is there for exactly that. Put any date in it — a past date, like the day you joined a job, or a future date, like a school admission cut-off — and the calculator shows how old you were, or will be, on that day. This is useful for checking age limits for admissions, jobs and exams in Pakistan.</p>
+<h3>Is my date of birth stored anywhere?</h3><p>No. Your date of birth is used only in your own browser to work out your age. It is not uploaded to any server, not stored and not shared with anyone, and there is no sign-up. You can close the page and nothing about you is kept. That is why this calculator is safe to use for CNIC and official date-of-birth checks.</p>
+</section>
+<h2>Related Tools</h2>
+<div class="tools-list"><a href="marks-percentage-calculator.html">🎓 Marks Percentage Calculator →</a><a href="cgpa-calculator.html">📊 CGPA Calculator Pakistan →</a><a href="zakat-calculator.html">🤲 Zakat Calculator →</a><a href="word-counter.html">📝 Word Counter →</a><a href="compress-image-to-20kb.html">🪪 Compress Image to 20KB →</a></div>
+</main>
+<footer><div class="inner"><div><h3>Pak Free Tools</h3><p>Free online tools for Pakistan.</p></div><div><h3>Tools</h3><p><a href="zakat-calculator.html">Zakat Calculator</a><br><a href="english-to-urdu.html">English to Urdu</a><br><a href="word-counter.html">Word Counter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. This calculator gives an estimate only.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+function todayISO(){
+  var d = new Date();
+  var m = d.getMonth() + 1, day = d.getDate();
+  return d.getFullYear() + "-" + (m < 10 ? "0" + m : m) + "-" + (day < 10 ? "0" + day : day);
+}
+function fmtDate(d){
+  var months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  return d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
+}
+function calcAge(){
+  var dob = document.getElementById("dob").value;
+  var on = document.getElementById("onDate").value || todayISO();
+  var res = document.getElementById("ageResult");
+  if(!dob){ res.textContent = "Pehle apni date of birth likhein."; return; }
+  var r = pftAge(dob, on);
+  if(!r){ res.innerHTML = "Tareekh theek nahi hai — 'Age on' ki tareekh date of birth se pehle nahi ho sakti."; return; }
+  res.innerHTML =
+    "<span class='big-num'>" + r.years + " years, " + r.months + " months, " + r.days + " days</span><br>" +
+    "<b>Date of birth:</b> " + fmtDate(new Date(dob + "T00:00:00")) + "<br>" +
+    "<b>Age on:</b> " + fmtDate(new Date(on + "T00:00:00")) + "<br>" +
+    "<b>Total days lived:</b> " + r.totalDays.toLocaleString("en-PK") + " days<br>" +
+    "<b>Next birthday:</b> " + fmtDate(r.nextBirthday) + " (" + r.daysToBirthday + " days to go)";
+  showToast("Umar calculate ho gayi!");
+}
+document.getElementById("onDate").value = todayISO();
+document.getElementById("dob").addEventListener("change", calcAge);
+document.getElementById("onDate").addEventListener("change", calcAge);
+calcAge();
+</script>
+</body>
+</html>
