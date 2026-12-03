@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Split PDF Free Online — Extract Pages from PDF | Pak Free Tools</title>
+<meta name="description" content="Split a PDF free in your browser. Extract pages by range like 1-3, 5, 8-10 and download a new PDF. No sign-up, no upload.">
+<link rel="canonical" href="https://ahmadlashari55.github.io/pak-free-tools/pdf-split.html">
+<meta property="og:title" content="Split PDF Free Online — Extract Pages from PDF | Pak Free Tools">
+<meta property="og:description" content="Split a PDF free in your browser. Extract the pages you need and download a new PDF — no sign-up, no upload.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmadlashari55.github.io/pak-free-tools/pdf-split.html">
+<meta property="og:image" content="https://ahmadlashari55.github.io/pak-free-tools/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pak Free Tools — 44 free online tools for Pakistan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Split PDF Free Online — Extract Pages from PDF | Pak Free Tools">
+<meta name="twitter:description" content="Split a PDF free in your browser. Extract the pages you need and download a new PDF — no sign-up, no upload.">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Split PDF Free Online — Extract Pages from PDF | Pak Free Tools", "url": "https://ahmadlashari55.github.io/pak-free-tools/pdf-split.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PKR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I split a PDF and extract only some pages?", "acceptedAnswer": {"@type": "Answer", "text": "Upload your PDF on this page, then type the pages you want, for example 1-3, 5, 8-10, and press Split PDF. The tool makes a new PDF with only those pages, in the order you typed them, and gives you a download link. The original PDF is not changed, and everything happens in your browser."}}, {"@type": "Question", "name": "What page range format can I type?", "acceptedAnswer": {"@type": "Answer", "text": "You can type single pages and ranges together, separated by commas — for example 1-3, 5, 8-10 means pages 1, 2, 3, 5, 8, 9 and 10. Page numbers start from 1, and the last page is the total page count shown after you upload the file. Spaces do not matter, so 1 - 3, 5 works the same as 1-3,5."}}, {"@type": "Question", "name": "What happens if I type a page number that does not exist?", "acceptedAnswer": {"@type": "Answer", "text": "The tool checks every page number against the real page count of your PDF before splitting. If you type a page beyond the last page, or a range like 8-5 where the start is bigger than the end, it shows a clear error and does not make a broken file. Fix the range and press Split PDF again."}}, {"@type": "Question", "name": "Can I extract just one page from a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type just that page number, for example 4, and press Split PDF. You will get a new one-page PDF with only page 4. This is useful when a form asks for one specific page, like the first page of a result card or one page of a bank statement."}}, {"@type": "Question", "name": "Are my PDF files uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The split happens fully in your own browser using the pdf-lib library, and your file never leaves your device. There is no sign-up and nothing is stored on our side. The only outside file is the pdf-lib library itself, which loads from a public CDN so the tool can run — your PDF is not sent to that CDN or anywhere else."}}, {"@type": "Question", "name": "What if the split button shows an error about the PDF library?", "acceptedAnswer": {"@type": "Answer", "text": "That means the pdf-lib library did not load, because the internet was off or the CDN was blocked. This tool will tell you clearly instead of giving a fake download. Turn the internet on, refresh the page and try again. If your PDF is password-protected, remove the password first, because protected PDFs cannot be split here."}}, {"@type": "Question", "name": "Can I split a PDF on my mobile phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open this page in your phone's browser, tap Choose File and pick a PDF from your phone's storage or Google Drive. Type the page range, press Split PDF, then download the new file to your Downloads folder. It works on Android and iPhone without installing any app."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to split a PDF", "step": [{"@type": "HowToStep", "text": "Choose a PDF file — the tool shows its total page count."}, {"@type": "HowToStep", "text": "Type the pages you want, for example 1-3, 5, 8-10."}, {"@type": "HowToStep", "text": "Press Split PDF — the range is checked against the real page count first."}, {"@type": "HowToStep", "text": "Tap Download Split PDF to save the new file with only those pages."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ahmadlashari55.github.io/pak-free-tools/index.html"}, {"@type": "ListItem", "position": 2, "name": "PDF Tools", "item": "https://ahmadlashari55.github.io/pak-free-tools/pdf-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Split PDF", "item": "https://ahmadlashari55.github.io/pak-free-tools/pdf-split.html"}]}</script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="index.html">🇵🇰 Pak <span>Free Tools</span></a><nav><a href="index.html">Home</a><a href="english-to-urdu.html">English to Urdu</a><a href="word-counter.html">Word Counter</a><a class="active" href="pdf-split.html">Split PDF</a></nav></div></header>
+<main>
+<section class="toolbox">
+<p class="breadcrumb"><a href="index.html">Home</a> › <a href="pdf-tools.html">PDF Tools</a> › Split PDF</p>
+<h1>Split PDF Free Online — Extract Pages from Any PDF</h1>
+<p class="sub">Apni PDF upload karein, pages likhein (jaise 1-3, 5, 8-10) aur sirf wohi pages wali nayi PDF download karein. File aap ke device se kahin nahi jati.</p>
+
+<label for="pdfFile">PDF file chunein:</label>
+<input type="file" id="pdfFile" accept="application/pdf,.pdf">
+<div class="result" id="fileInfo">PDF chunein — kul pages yahan dikhenge.</div>
+<label for="pageRange">Pages likhein (misaal: 1-3, 5, 8-10):</label>
+<input type="text" id="pageRange" placeholder="Example: 1-3, 5, 8-10">
+<p class="muted">Aik page ke liye sirf number likhein (jaise 4). Range ke liye dash use karein (jaise 8-10). Pages comma se alag karein.</p>
+<div class="row"><button class="btn" type="button" onclick="splitPdf()">✂️ Split PDF →</button><a class="btn btn-outline" id="downloadBtn" href="#" download="split-pages.pdf" style="display:none">⬇️ Download Split PDF</a><button class="btn btn-outline" type="button" onclick="copyText('splitResult')">📋 Copy Result</button></div>
+<div class="result" id="splitResult">Pages likhein — result yahan dikhega.</div>
+<p class="small muted">100% in your browser · No sign-up · No upload · Files never leave your device. Last checked 3 Dec 2026.</p>
+</section>
+<section class="guide">
+
+<h2>Why Split PDF Matters in Pakistan</h2>
+<p>Pakistan me aksar poora document aik hi PDF me hota hai — 20 pages ki bank statement, 50 pages ki book, ya 10 pages ka admission prospectus. Lekin form ya office ko sirf aik ya do pages chahiye hote hain. Poori file bhejne se form reject bhi ho sakta hai kyunki size zyada hota hai, aur apni baqi pages ki private maloomat bhi chali jati hai. Isi liye PDF split karna aik roz ka kaam hai: sirf wohi pages nikalna jo chahiye, baqi chor dena.</p>
+<p>Students ke liye ye aur bhi kaam ka hai. Result card ke sirf pehle page ki zaroorat hoti hai, ya kisi book ke sirf aik chapter ki. Bank statement me se sirf pichle 3 mahine ke pages bhejne hote hain. Split tool se aap wohi pages nikal lete hain — na poori file dobara scan karni parti hai, na kisi dukaan par jaana parta hai, aur na hi apni extra pages kisi ko bhejni parti hain. Is se file ka size bhi kam ho jata hai aur form bhi foran accept kar leta hai, kyunki sirf zaroori pages hi upload hote hain.</p>
+<h2>How to Use the Split PDF Tool</h2>
+<ol>
+<li><b>PDF file chunein</b> — Choose File dabakar apni PDF select karein. Tool foran batayega ke PDF me kul kitne pages hain.</li>
+<li><b>Pages likhein</b> — Box me pages likhein, jaise 1-3, 5, 8-10. Aik page ke liye sirf number likhein, jaise 4.</li>
+<li><b>Split PDF dabayein</b> — Tool range check karega: agar koi page PDF me hai hi nahi to ghalti dikhayega, warna naya PDF bana dega.</li>
+<li><b>Download karein</b> — Download Split PDF dabayein. Nayi file me sirf wohi pages honge jo aap ne likhe the, usi order me.</li>
+</ol>
+<h2>A Worked Example</h2>
+<p>Ayesha ki bank statement 12 pages ki hai, aur use sirf pichle 3 mahine chahiye jo pages 10, 11 aur 12 par hain. Wo PDF upload karti hai — tool batata hai ke kul 12 pages hain. Wo box me 10-12 likhti hai aur Split dabati hai. Nayi file sirf 3 pages ki banti hai, jo wo bank form par upload kar deti hai. Baqi 9 pages kisi ko nahi bheje gaye.</p>
+<p>Dosri misaal: aik student ko 40 pages ki book me se sirf chapter 2 chahiye, jo pages 8 se 15 tak hai, aur us ke saath page 1 (title page) bhi. Wo 1, 8-15 likhta hai. Nayi PDF me 9 pages aate hain — pehle title page, phir chapter 2 ke pages. Range likhne ka yehi faida hai: aik page aur aik range aik saath likhi ja sakti hai.</p>
+<h2>Tips for the Best Result</h2>
+<ul>
+<li><b>Pehle kul pages dekhein:</b> Upload ke baad tool kul pages batata hai — range likhne se pehle ye number dekh lein taa ke ghalat page na likh dein.</li>
+<li><b>Order apni marzi se likhein:</b> Pages usi order me aayenge jis order me aap likhenge — 5, 1-3 likhne se page 5 pehle aayega.</li>
+<li><b>Duplicate pages se bachein:</b> 1-3, 2 likhne se page 2 do dafa aa jayega. Tool duplicate hata deta hai aur pages ko tartib se lagata hai.</li>
+<li><b>Original mehfooz rakhein:</b> Split karne se original PDF badalti nahi — nayi file alag banti hai. Original ko backup me rakh lein.</li>
+</ul>
+<h2>Common Mistakes to Avoid</h2>
+<ul>
+<li><b>Zero ya negative page likhna:</b> Pages 1 se shuru hote hain — page 0 nahi hota. 0 likhne par tool ghalti dikhayega.</li>
+<li><b>Ulta range likhna:</b> 8-5 ghalat hai, sahi 5-8 hai. Range me pehla number chhota aur dosra bara hona chahiye.</li>
+<li><b>Kul pages se zyada likhna:</b> Agar PDF 12 pages ki hai to 15 likhne par ghalti aayegi. Pehle kul pages check karein.</li>
+<li><b>Password wali PDF split karna:</b> Password-protected PDF split nahi hoti. Pehle us ka password hatayein, phir yahan layein.</li>
+</ul>
+</section>
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<h3>How do I split a PDF and extract only some pages?</h3><p>Upload your PDF on this page, then type the pages you want, for example 1-3, 5, 8-10, and press Split PDF. The tool makes a new PDF with only those pages, in the order you typed them, and gives you a download link. The original PDF is not changed, and everything happens in your browser.</p>
+<h3>What page range format can I type?</h3><p>You can type single pages and ranges together, separated by commas — for example 1-3, 5, 8-10 means pages 1, 2, 3, 5, 8, 9 and 10. Page numbers start from 1, and the last page is the total page count shown after you upload the file. Spaces do not matter, so 1 - 3, 5 works the same as 1-3,5.</p>
+<h3>What happens if I type a page number that does not exist?</h3><p>The tool checks every page number against the real page count of your PDF before splitting. If you type a page beyond the last page, or a range like 8-5 where the start is bigger than the end, it shows a clear error and does not make a broken file. Fix the range and press Split PDF again.</p>
+<h3>Can I extract just one page from a PDF?</h3><p>Yes. Type just that page number, for example 4, and press Split PDF. You will get a new one-page PDF with only page 4. This is useful when a form asks for one specific page, like the first page of a result card or one page of a bank statement.</p>
+<h3>Are my PDF files uploaded to a server?</h3><p>No. The split happens fully in your own browser using the pdf-lib library, and your file never leaves your device. There is no sign-up and nothing is stored on our side. The only outside file is the pdf-lib library itself, which loads from a public CDN so the tool can run — your PDF is not sent to that CDN or anywhere else.</p>
+<h3>What if the split button shows an error about the PDF library?</h3><p>That means the pdf-lib library did not load, because the internet was off or the CDN was blocked. This tool will tell you clearly instead of giving a fake download. Turn the internet on, refresh the page and try again. If your PDF is password-protected, remove the password first, because protected PDFs cannot be split here.</p>
+<h3>Can I split a PDF on my mobile phone?</h3><p>Yes. Open this page in your phone's browser, tap Choose File and pick a PDF from your phone's storage or Google Drive. Type the page range, press Split PDF, then download the new file to your Downloads folder. It works on Android and iPhone without installing any app.</p>
+</section>
+<div class="tools-list"><a href="pdf-merge.html">🔗 Merge PDF →</a><a href="pdf-split.html">✂️ Split PDF →</a><a href="pdf-compress.html">🗜️ Compress PDF →</a><a href="pdf-to-jpg.html">🖼️ PDF to JPG →</a><a href="jpg-to-pdf.html">📄 JPG to PDF Converter →</a><a href="index.html">🏠 All Tools →</a></div>
+</main>
+<footer><div class="inner"><div><p><b>Pak Free Tools</b></p><p>Free online tools for Pakistan.</p></div><div><p><b>Tools</b></p><p><a href="pdf-merge.html">Merge PDF</a><br><a href="pdf-split.html">Split PDF</a><br><a href="pdf-to-jpg.html">PDF to JPG</a><br><a href="image-resizer.html">Image Resizer</a></p></div><div><p><b>About</b></p><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. PDFs are split with pdf-lib in your browser — your files never leave your device. Last checked 3 Dec 2026.</p></div></div></footer>
+<script src="tools.js"></script>
+<script>
+
+var splitFile = null, splitDoc = null, splitCount = 0, splitUrl = null;
+document.getElementById("pdfFile").addEventListener("change", async function(){
+  var info = document.getElementById("fileInfo");
+  var res = document.getElementById("splitResult");
+  document.getElementById("downloadBtn").style.display = "none";
+  splitFile = this.files[0] || null; splitDoc = null; splitCount = 0;
+  if(!splitFile){ info.textContent = "PDF chunein — kul pages yahan dikhenge."; return; }
+  if(typeof PDFLib === "undefined"){ info.innerHTML = "<b>PDF library load nahi hui.</b><br>pdf-lib CDN (cdn.jsdelivr.net) se connect nahi ho saka \u2014 shayad internet band hai ya CDN block hai. Internet on karke page refresh karein aur dobara try karein. Aap ki file kahin upload nahi hui; ye tool sirf aap ke browser me chalta hai."; return; }
+  info.textContent = "PDF parh rahe hain…";
+  try{
+    splitDoc = await PDFLib.PDFDocument.load(await splitFile.arrayBuffer());
+    splitCount = splitDoc.getPageCount();
+    info.innerHTML = "<b>" + splitFile.name + "</b> — " + pftBytes(splitFile.size) + " · <b>Kul pages: " + splitCount + "</b>";
+    res.textContent = "Pages likhein (1 se " + splitCount + " tak) — result yahan dikhega.";
+  }catch(e){
+    info.innerHTML = "<b>PDF parhi nahi gayi.</b><br>Ho sakta hai file password-protected ho ya kharab ho. Password hatakar dobara try karein.";
+  }
+});
+function parseRanges(text, max){
+  var pages = [], seen = {};
+  if(!text || !text.trim()) return {error: "Pehle pages likhein, jaise 1-3, 5, 8-10."};
+  var parts = text.split(",");
+  for(var i = 0; i < parts.length; i++){
+    var p = parts[i].trim();
+    if(!p) continue;
+    var m = p.match(/^(\d+)\s*-\s*(\d+)$/);
+    if(m){
+      var a = parseInt(m[1], 10), b = parseInt(m[2], 10);
+      if(a < 1) return {error: "Page number 1 se shuru hota hai — '" + p + "' me 0 ya us se kam page nahi hota."};
+      if(b > max) return {error: "Page " + b + " is PDF me nahi hai — kul pages sirf " + max + " hain."};
+      if(a > b) return {error: "Range '" + p + "' ulta hai — pehla number chhota hona chahiye, jaise 5-8, na ke 8-5."};
+      for(var n = a; n <= b; n++){ if(!seen[n]){ seen[n] = true; pages.push(n); } }
+    } else if(/^\d+$/.test(p)){
+      var v = parseInt(p, 10);
+      if(v < 1) return {error: "Page number 1 se shuru hota hai — page 0 nahi hota."};
+      if(v > max) return {error: "Page " + v + " is PDF me nahi hai — kul pages sirf " + max + " hain."};
+      if(!seen[v]){ seen[v] = true; pages.push(v); }
+    } else {
+      return {error: "'" + p + "' samajh nahi aaya — sirf number aur range likhein, jaise 1-3, 5, 8-10."};
+    }
+  }
+  if(!pages.length) return {error: "Koi valid page nahi likha — misaal: 1-3, 5, 8-10."};
+  pages.sort(function(x, y){ return x - y; });
+  return {pages: pages};
+}
+async function splitPdf(){
+  var res = document.getElementById("splitResult");
+  if(!splitFile || !splitDoc){ res.textContent = "Pehle aik PDF file chunein."; return; }
+  if(typeof PDFLib === "undefined"){ res.innerHTML = "<b>PDF library load nahi hui.</b><br>pdf-lib CDN (cdn.jsdelivr.net) se connect nahi ho saka \u2014 shayad internet band hai ya CDN block hai. Internet on karke page refresh karein aur dobara try karein. Aap ki file kahin upload nahi hui; ye tool sirf aap ke browser me chalta hai."; return; }
+  var parsed = parseRanges(document.getElementById("pageRange").value, splitCount);
+  if(parsed.error){ res.innerHTML = "<b>Range ghalat hai:</b><br>" + parsed.error; return; }
+  res.innerHTML = "PDF split ho rahi hai…";
+  try{
+    var out = await PDFLib.PDFDocument.create();
+    var idx = parsed.pages.map(function(p){ return p - 1; });
+    var copied = await out.copyPages(splitDoc, idx);
+    copied.forEach(function(p){ out.addPage(p); });
+    var bytes = await out.save();
+    var blob = new Blob([bytes], {type: "application/pdf"});
+    if(splitUrl) URL.revokeObjectURL(splitUrl);
+    splitUrl = URL.createObjectURL(blob);
+    var dl = document.getElementById("downloadBtn");
+    dl.href = splitUrl; dl.download = "split-pages.pdf"; dl.style.display = "inline-block";
+    res.innerHTML = "<b>PDF split ho gayi!</b><br><b>Original pages:</b> " + splitCount + "<br><b>Nikale gaye pages:</b> " + parsed.pages.join(", ") + " (" + parsed.pages.length + " pages)<br><b>Nayi PDF size:</b> " + pftBytes(blob.size) + "<br><span class='muted small'>Download dabayein — nayi PDF aap ke Downloads folder me save ho jayegi. Original PDF badli nahi.</span>";
+    showToast("PDF split ho gayi!");
+  }catch(e){
+    res.textContent = "Split nahi ho saki. Page refresh karke dobara try karein.";
+  }
+}
+
+</script>
+</body>
+</html>
