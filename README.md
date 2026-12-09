@@ -12,7 +12,7 @@ One page per tool for SEO (keyword in URL / title / H1, guide + FAQs per page).
 3. **Zakat Calculator Pakistan** (`zakat-calculator.html`) — 2.5% Zakat on cash, gold, silver and business assets in Rs, minus debts, with Nisab. Estimate only, not a fatwa.
 4. **USD to PKR** (`usd-to-pkr.html`) — dated snapshot rates (interbank Rs 276.31, 8 Dec 2026 / open-market Rs 280.50 selling, 7 Dec 2026), editable, NOT live. Estimate only.
 5. **Petrol Price in Pakistan** (`petrol-price-pakistan.html`) — petrol Rs 315/litre, diesel Rs 337/litre (OGRA notification 8 Dec 2026, effective 9 Dec 2026), with litres↔rupees and trip-cost calculator. Rates are a dated snapshot, NOT live. Estimate only.
-6. **Currency Converter Pakistan** (`currency-converter.html`) — SAR, AED, GBP and EUR to PKR with NBP rates of 7 Dec 2026. Editable buy/sell rates, remittance amounts and a 10 to 1000 units table. Estimate only.
+6. **Currency Converter Pakistan** (`currency-converter.html`) — SAR, AED, GBP and EUR to PKR with NBP rates of 8 Dec 2026. Editable buy/sell rates, remittance amounts and a 10 to 1000 units table. Estimate only.
 7. **Gold Price Calculator Pakistan** (`gold-price-calculator.html`) — 24K, 22K, 21K and 18K gold price per tola, 10 gram, gram, masha and ratti in rupees, with resale value after kaat. Default rate Rs 400,536 per tola (24K, 8 Dec 2026, APGJSA rate via news), editable, NOT live. Estimate only.
 8. **Filer vs Non-Filer Tax Calculator Pakistan 2026** (`filer-vs-non-filer-tax-calculator.html`) — compare bank profit tax (20% filer vs 40% non-filer) and property purchase tax (1.25% vs 10.5%), plus full property transfer cost. Finance Act 2026 rates, from 1 Jul 2026. Estimate only — FBR notice is final.
 9. **Car Loan EMI Calculator Pakistan** (`car-loan-emi-calculator.html`) — monthly instalment, total markup, bank comparison and Islamic Ijarah mode — KIBOR + spread, editable. SBP rules: minimum 30% down payment, all instalments capped at 40% of monthly income. Estimate only.
@@ -79,7 +79,7 @@ All tools process data in the browser. Nothing is uploaded to a server — excep
 - Gold: 24K Rs 400,536 per tola, 8 Dec 2026 (APGJSA rate via news). Not live — check the latest sarafa rate before buying or selling.
 - USD/PKR: interbank Rs 276.31, snapshot of 8 Dec 2026 (SBP closing) / open-market Rs 280.50 selling / Rs 277.50 buying, snapshot of 7 Dec 2026 (dealers' board, forex.pk). Not live.
 - Petrol: Rs 315/litre, diesel Rs 337/litre, effective 9 Dec 2026 (OGRA notification 8 Dec 2026). Not live.
-- Currency converter: NBP rates of 7 Dec 2026 (SAR buy 73.23 / sell 74.11; AED buy 74.84 / sell 75.73; GBP buy 356.88 / sell 361.14; EUR buy 297.42 / sell 300.96). Not live.
+- Currency converter: NBP rates of 8 Dec 2026 (SAR buy 73.19 / sell 74.10; AED buy 74.83 / sell 75.72; GBP buy 356.90 / sell 361.16; EUR buy 298.58 / sell 302.15). Not live.
 - Bijli: NEPRA S.R.O. 279(I)/2026 (12 Feb 2026), GoP applicable rates. FCA Oct 2026 Rs 1.1086, QTA Rs 0.5194 (Sept–Nov 2026).
 - Salary tax: FBR Tax Year 2026-27.
 - All rate tools are estimates; the official bill/notice is final.
