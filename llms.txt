@@ -1,0 +1,88 @@
+# Pak Free Tools
+
+> Pak Free Tools is a free collection of 45 browser-based tools made for people in Pakistan. It covers household bills, salary and property tax, gold and currency conversion, Islamic tools, education calculators, PDF and image utilities, and Urdu text tools. No account or download is needed, and most tools process information locally in the browser.
+
+Rate-based pages show dated snapshots and identify their sources on the page. Results are estimates for planning; the relevant official bill, notice, bank, dealer, or authority remains final. The English-to-Urdu translator sends text to a free translation service, and the WhatsApp QR feature uses an external QR image service; other tools are designed to run in the browser.
+
+## Start Here
+
+- [Pak Free Tools home](https://ahmadlashari55.github.io/pak-free-tools/): Overview and search-friendly index of all 45 free tools for Pakistan.
+- [Pakistan calculators](https://ahmadlashari55.github.io/pak-free-tools/pakistan-calculators.html): Hub for Pakistan-specific bill, tax, currency, education, and everyday calculators.
+- [Finance calculators](https://ahmadlashari55.github.io/pak-free-tools/finance-calculators.html): Hub for tax, gold, loans, savings, fuel, and other money calculators.
+- [Islamic tools](https://ahmadlashari55.github.io/pak-free-tools/islamic-tools.html): Hub for prayer times, Zakat, and Hijri date tools.
+- [Image tools](https://ahmadlashari55.github.io/pak-free-tools/image-tools.html): Hub for image compression, conversion, resizing, and passport-photo tools.
+- [PDF tools](https://ahmadlashari55.github.io/pak-free-tools/pdf-tools.html): Hub for merging, splitting, compressing, and converting PDF files in the browser.
+- [Text tools](https://ahmadlashari55.github.io/pak-free-tools/text-tools.html): Hub for Urdu translation, typing, counting, case conversion, and number-to-words tools.
+
+## Bills, Tax, and Money
+
+- [Bijli Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/bijli-bill-calculator.html): Estimates an electricity bill in Pakistan from units, consumer category, load, slab rates, surcharges, duty, and tax.
+- [Gas Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/gas-bill-calculator.html): Estimates an SNGPL or SSGC gas bill from entered units and bill rate.
+- [Salary Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/salary-tax-calculator.html): Calculates Pakistani salary income tax, monthly deduction, and take-home pay using the slabs shown on the page.
+- [Filer vs Non-Filer Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/filer-vs-non-filer-tax-calculator.html): Compares selected filer and non-filer tax amounts for bank profit and property transactions.
+- [Gold Price Calculator](https://ahmadlashari55.github.io/pak-free-tools/gold-price-calculator.html): Converts the gold rate shown on the page into prices per tola, gram, masha, and ratti for common karats, with resale adjustment.
+- [USD to PKR Converter](https://ahmadlashari55.github.io/pak-free-tools/usd-to-pkr.html): Converts US dollars and Pakistani rupees using dated reference rates shown on the page, with editable rates.
+- [Currency Converter](https://ahmadlashari55.github.io/pak-free-tools/currency-converter.html): Converts Saudi riyal, UAE dirham, British pound, and euro amounts to Pakistani rupees using dated rates shown on the page.
+- [Petrol Price in Pakistan](https://ahmadlashari55.github.io/pak-free-tools/petrol-price-pakistan.html): Shows the dated petrol and diesel rates on the page and calculates fuel cost by litres or trip distance.
+- [Car Loan EMI Calculator](https://ahmadlashari55.github.io/pak-free-tools/car-loan-emi-calculator.html): Calculates a monthly car-loan instalment and total markup, compares bank-style spreads, and includes an Islamic Ijarah mode.
+- [PTA Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/pta-tax-calculator.html): Estimates PTA mobile tax from phone price and an entered DIRBS rate.
+- [Vehicle Token Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/vehicle-token-tax-calculator.html): Estimates annual vehicle token tax for Pakistani provinces by engine size and invoice price.
+- [Mobile Load Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/mobile-load-tax-calculator.html): Shows usable mobile balance after load tax and explains the PTCL bill tax split.
+- [National Savings Calculator](https://ahmadlashari55.github.io/pak-free-tools/national-savings-calculator.html): Estimates profit before and after tax for Pakistani National Savings schemes using rates shown on the page.
+- [Solar Payback Calculator](https://ahmadlashari55.github.io/pak-free-tools/solar-payback-calculator.html): Estimates solar system size, monthly savings, payback period, and long-term return from bill and quotation inputs.
+
+## Islamic Tools
+
+- [Prayer Times Pakistan](https://ahmadlashari55.github.io/pak-free-tools/prayer-times.html): Shows Fajr, Zuhr, Asr, Maghrib, and Isha times for Pakistani cities, with Ramadan Sehri and Iftar information.
+- [Zakat Calculator](https://ahmadlashari55.github.io/pak-free-tools/zakat-calculator.html): Calculates 2.5% Zakat on cash, gold, silver, and business assets in rupees and checks the nisab.
+- [Hijri Date Converter](https://ahmadlashari55.github.io/pak-free-tools/hijri-date-converter.html): Converts a Gregorian date to an approximate Hijri date in the browser; official observance can vary with moon sighting.
+
+## Education and Everyday Calculators
+
+- [CGPA Calculator](https://ahmadlashari55.github.io/pak-free-tools/cgpa-calculator.html): Calculates CGPA on the HEC 4.0 scale from courses, credit hours, and grades.
+- [University Aggregate Calculator](https://ahmadlashari55.github.io/pak-free-tools/university-aggregate-calculator.html): Calculates admission aggregates and reverse targets for Pakistani universities and tests using weightages shown on the page.
+- [Marks Percentage Calculator](https://ahmadlashari55.github.io/pak-free-tools/marks-percentage-calculator.html): Converts obtained and total marks into a percentage, BISE grade, and division.
+- [Age Calculator](https://ahmadlashari55.github.io/pak-free-tools/age-calculator.html): Calculates exact age in years, months, and days, total days lived, and time until the next birthday.
+- [BMI and BMR Calculator](https://ahmadlashari55.github.io/pak-free-tools/bmi-bmr-calculator.html): Calculates BMI with South Asian cut-offs, basal metabolic rate, and daily calorie needs.
+- [Marla and Kanal Converter](https://ahmadlashari55.github.io/pak-free-tools/marla-kanal-converter.html): Converts marla, kanal, acre, murabba, square yards, square metres, and square feet.
+- [Passport Fee Calculator](https://ahmadlashari55.github.io/pak-free-tools/passport-fee-calculator.html): Estimates Pakistani e-passport fees by pages, validity, and processing speed, plus selected driving-licence fees.
+- [Passport Photo Maker](https://ahmadlashari55.github.io/pak-free-tools/passport-photo-maker.html): Prepares a Pakistan passport-size JPG at the dimensions and file-size target explained on the page.
+
+## PDF and Image Tools
+
+- [Merge PDF](https://ahmadlashari55.github.io/pak-free-tools/pdf-merge.html): Combines multiple PDF files into one PDF in the browser.
+- [Split PDF](https://ahmadlashari55.github.io/pak-free-tools/pdf-split.html): Extracts selected page ranges from a PDF into a new PDF.
+- [Compress PDF](https://ahmadlashari55.github.io/pak-free-tools/pdf-compress.html): Reduces PDF file size in the browser and reports before-and-after sizes.
+- [PDF to JPG](https://ahmadlashari55.github.io/pak-free-tools/pdf-to-jpg.html): Converts PDF pages into downloadable JPG images.
+- [JPG to PDF](https://ahmadlashari55.github.io/pak-free-tools/jpg-to-pdf.html): Combines JPG images into an A4 PDF, including front-and-back document layouts.
+- [Image Compressor](https://ahmadlashari55.github.io/pak-free-tools/image-compressor.html): Shrinks JPG and PNG images in the browser for forms, messages, and websites.
+- [Compress Image to 20KB](https://ahmadlashari55.github.io/pak-free-tools/compress-image-to-20kb.html): Compresses and resizes an image toward a 20KB passport-photo target.
+- [Compress Image to 50KB](https://ahmadlashari55.github.io/pak-free-tools/compress-image-to-50kb.html): Compresses JPG, PNG, or WebP images toward 50KB for online forms.
+- [Compress Image to 100KB](https://ahmadlashari55.github.io/pak-free-tools/compress-image-to-100kb.html): Compresses JPG, PNG, or WebP images toward 100KB for forms, email, and messaging.
+- [Image Resizer](https://ahmadlashari55.github.io/pak-free-tools/image-resizer.html): Resizes or crops images by pixels or percentage and converts PNG images to JPG.
+- [JPG to PNG](https://ahmadlashari55.github.io/pak-free-tools/jpg-to-png.html): Converts JPG images to PNG format in the browser.
+
+## Urdu and Text Tools
+
+- [English to Urdu Translator](https://ahmadlashari55.github.io/pak-free-tools/english-to-urdu.html): Translates English words and sentences into Urdu script using a free translation service.
+- [Roman Urdu to Urdu Converter](https://ahmadlashari55.github.io/pak-free-tools/roman-urdu-to-urdu.html): Converts Roman Urdu typing into Urdu script with live conversion and a copy button.
+- [Urdu Keyboard](https://ahmadlashari55.github.io/pak-free-tools/urdu-keyboard.html): Lets users type Roman Urdu and receive Urdu script through an on-screen keyboard workflow.
+- [Word Counter](https://ahmadlashari55.github.io/pak-free-tools/word-counter.html): Counts words, characters, sentences, paragraphs, and reading time, with essay word goals.
+- [Case Converter](https://ahmadlashari55.github.io/pak-free-tools/case-converter.html): Converts text between upper, lower, title, sentence, and capitalized case.
+- [Number to Words in Rupees](https://ahmadlashari55.github.io/pak-free-tools/number-to-words.html): Writes rupee amounts in words using the lakh and crore system for cheques and documents.
+- [Password Generator](https://ahmadlashari55.github.io/pak-free-tools/password-generator.html): Generates a random password locally with letters, numbers, symbols, and a strength meter.
+- [QR Code Generator](https://ahmadlashari55.github.io/pak-free-tools/qr-code-generator.html): Creates a downloadable QR code for text, a link, or a WhatsApp number.
+- [WhatsApp Link Generator](https://ahmadlashari55.github.io/pak-free-tools/whatsapp-link-generator.html): Creates a wa.me link with a Pakistani number and prefilled message, plus a QR image.
+
+## Guides
+
+- [How to Calculate a Bijli Bill](https://ahmadlashari55.github.io/pak-free-tools/guide-bijli-bill.html): Explains units, consumer category, slab charges, surcharges, duty, and tax with a worked example.
+- [Salary Tax in Pakistan Guide](https://ahmadlashari55.github.io/pak-free-tools/guide-salary-tax.html): Explains salary-tax slabs and payslip deductions with a worked monthly example.
+- [Pakistan Passport Photo Guide](https://ahmadlashari55.github.io/pak-free-tools/guide-passport-photo.html): Explains DGIP and NADRA passport-photo dimensions, format, background, and file-size rules.
+
+## Optional
+
+- [About Pak Free Tools](https://ahmadlashari55.github.io/pak-free-tools/about.html): Background on the site and its maker.
+- [Contact](https://ahmadlashari55.github.io/pak-free-tools/contact.html): Suggest a tool or report an incorrect rate.
+- [Privacy Policy](https://ahmadlashari55.github.io/pak-free-tools/privacy.html): Explains browser processing, external-service exceptions, cookies, and local storage.
+- [Terms and Disclaimer](https://ahmadlashari55.github.io/pak-free-tools/terms.html): Explains that results are estimates and official sources remain final.
