@@ -2,6 +2,8 @@
 
 Live: https://ahmadlashari55.github.io/pak-free-tools/
 
+![Pak Free Tools](og-image.png)
+
 45 free, client-side tools — no backend, no API key, no sign-up, no database.
 One page per tool for SEO (keyword in URL / title / H1, guide + FAQs per page).
 60 pages in total: homepage + 45 tool pages + 4 info pages + 7 category hubs + 3 guides.
@@ -96,6 +98,22 @@ In Google Search Console the property is added and `sitemap.xml` (60 pages) is s
 - `style.css`, `tools.js` (dictionary + Roman Urdu map + shared calculators + image compression engine), `main.js`
 - `robots.txt`, `sitemap.xml` (60 pages), `.nojekyll`, `favicon.svg`, `og-image.png`
 - `google305306aa413598f1.html` — Google Search Console verification file (do not edit or delete)
+
+## Run locally
+
+No build step and no dependencies — clone the repo and open `index.html`, or serve the folder:
+
+```bash
+git clone https://github.com/ahmadlashari55/pak-free-tools.git
+cd pak-free-tools
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000
+
+## License
+
+MIT — see [LICENSE](LICENSE).
 
 Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.
 Portfolio: https://ahmadlashari55.github.io/fiver-portfolio/
