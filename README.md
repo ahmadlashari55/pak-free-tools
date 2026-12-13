@@ -4,9 +4,9 @@ Live: https://ahmadlashari55.github.io/pak-free-tools/
 
 ![Pak Free Tools](og-image.png)
 
-45 free, client-side tools — no backend, no API key, no sign-up, no database.
+46 free, client-side tools — no backend, no API key, no sign-up, no database.
 One page per tool for SEO (keyword in URL / title / H1, guide + FAQs per page).
-60 pages in total: homepage + 45 tool pages + 4 info pages + 7 category hubs + 3 guides.
+61 pages in total: homepage + 46 tool pages + 4 info pages + 7 category hubs + 3 guides.
 
 ## Screenshots
 
@@ -25,57 +25,58 @@ One page per tool for SEO (keyword in URL / title / H1, guide + FAQs per page).
 6. **Currency Converter Pakistan** (`currency-converter.html`) — SAR, AED, GBP and EUR to PKR with NBP rates of 10 Dec 2026. Editable buy/sell rates, remittance amounts and a 10 to 1000 units table. Estimate only.
 7. **Gold Price Calculator Pakistan** (`gold-price-calculator.html`) — 24K, 22K, 21K and 18K gold price per tola, 10 gram, gram, masha and ratti in rupees, with resale value after kaat. Default rate Rs 395,536 per tola (24K, 12 Dec 2026, APGJSA rate via news), editable, NOT live. Estimate only.
 8. **Filer vs Non-Filer Tax Calculator Pakistan 2026** (`filer-vs-non-filer-tax-calculator.html`) — compare bank profit tax (20% filer vs 40% non-filer) and property purchase tax (1.25% vs 10.5%), plus full property transfer cost. Finance Act 2026 rates, from 1 Jul 2026. Estimate only — FBR notice is final.
-9. **Car Loan EMI Calculator Pakistan** (`car-loan-emi-calculator.html`) — monthly instalment, total markup, bank comparison and Islamic Ijarah mode — KIBOR + spread, editable. SBP rules: minimum 30% down payment, all instalments capped at 40% of monthly income. Estimate only.
-10. **National Savings Calculator Pakistan** (`national-savings-calculator.html`) — profit on Behbood, RIC, Special Savings, DSC and Sarwa Islamic rates, before and after tax. Profit rates 2026. Estimate only.
-11. **SNGPL Bill Calculator — Gas Bill Estimator Pakistan** (`gas-bill-calculator.html`) — estimate your SNGPL or SSGC gas bill from units and rate. No fixed slab claimed as official. Estimate only, check your bill.
-12. **PTA Tax Calculator Pakistan** (`pta-tax-calculator.html`) — estimate PTA mobile tax (DIRBS) from your phone price in Rs. Estimate only, rates change, no fixed official rate.
-13. **Mobile Load Tax Calculator Pakistan** (`mobile-load-tax-calculator.html`) — balance on Rs 100, Rs 200 or Rs 500 load after 15% tax, usable balance after GST, and PTCL bill tax split. Estimate only.
-14. **Vehicle Token Tax Calculator Pakistan** (`vehicle-token-tax-calculator.html`) — annual token tax for Punjab, Islamabad, Sindh and KP by engine size and invoice price. Estimate only — Punjab Excise formula to be confirmed against the official schedule.
-15. **Passport Fee Calculator Pakistan 2026** (`passport-fee-calculator.html`) — e-passport fees for 36/72 pages, 5/10 years, normal and urgent, plus Punjab driving licence fees. Last updated 3 Dec 2026. Estimate only.
-16. **Solar Payback Calculator Pakistan** (`solar-payback-calculator.html`) — system size from your bill, monthly savings, payback period and 25-year ROI with net metering. Estimate only.
-17. **Marla to Sq Ft Converter** (`marla-kanal-converter.html`) — 1 marla = 272.25 sq ft, 1 kanal = 20 marla, acre, murabba, square yards and square metres.
+9. **Freelancer Tax Calculator Pakistan** (`freelancer-tax-calculator.html`) — Section 154A tax on foreign freelance income: 0.25% PSEB-registered IT/IT-enabled exports (Tax Years 2024–2029), 1% any other case, no non-ATL increase (Tenth Schedule Rule 10(ca)), final-tax conditions u/s 154A(2), plus normal business-slab estimate. FBR Withholding Tax Rate Card Tax Year 2027 (Finance Act 2026) + Income Tax Ordinance amended to 30 June 2026. Estimate only — bank certificate / FBR notice is final.
+10. **Car Loan EMI Calculator Pakistan** (`car-loan-emi-calculator.html`) — monthly instalment, total markup, bank comparison and Islamic Ijarah mode — KIBOR + spread, editable. SBP rules: minimum 30% down payment, all instalments capped at 40% of monthly income. Estimate only.
+11. **National Savings Calculator Pakistan** (`national-savings-calculator.html`) — profit on Behbood, RIC, Special Savings, DSC and Sarwa Islamic rates, before and after tax. Profit rates 2026. Estimate only.
+12. **SNGPL Bill Calculator — Gas Bill Estimator Pakistan** (`gas-bill-calculator.html`) — estimate your SNGPL or SSGC gas bill from units and rate. No fixed slab claimed as official. Estimate only, check your bill.
+13. **PTA Tax Calculator Pakistan** (`pta-tax-calculator.html`) — estimate PTA mobile tax (DIRBS) from your phone price in Rs. Estimate only, rates change, no fixed official rate.
+14. **Mobile Load Tax Calculator Pakistan** (`mobile-load-tax-calculator.html`) — balance on Rs 100, Rs 200 or Rs 500 load after 15% tax, usable balance after GST, and PTCL bill tax split. Estimate only.
+15. **Vehicle Token Tax Calculator Pakistan** (`vehicle-token-tax-calculator.html`) — annual token tax for Punjab, Islamabad, Sindh and KP by engine size and invoice price. Estimate only — Punjab Excise formula to be confirmed against the official schedule.
+16. **Passport Fee Calculator Pakistan 2026** (`passport-fee-calculator.html`) — e-passport fees for 36/72 pages, 5/10 years, normal and urgent, plus Punjab driving licence fees. Last updated 3 Dec 2026. Estimate only.
+17. **Solar Payback Calculator Pakistan** (`solar-payback-calculator.html`) — system size from your bill, monthly savings, payback period and 25-year ROI with net metering. Estimate only.
+18. **Marla to Sq Ft Converter** (`marla-kanal-converter.html`) — 1 marla = 272.25 sq ft, 1 kanal = 20 marla, acre, murabba, square yards and square metres.
 
 ## Islamic tools
-18. **Prayer Times Pakistan** (`prayer-times.html`) — Fajr, Zuhr, Asr, Maghrib, Isha for 19 cities, Karachi method with Hanafi Asr, plus Ramadan 2027 Sehri and Iftar table. Estimate only — confirm with your local mosque.
-19. **Hijri Date Converter** (`hijri-date-converter.html`) — Gregorian date to Hijri date, Islamic month and year. Approximate, varies by moon sighting.
+19. **Prayer Times Pakistan** (`prayer-times.html`) — Fajr, Zuhr, Asr, Maghrib, Isha for 19 cities, Karachi method with Hanafi Asr, plus Ramadan 2027 Sehri and Iftar table. Estimate only — confirm with your local mosque.
+20. **Hijri Date Converter** (`hijri-date-converter.html`) — Gregorian date to Hijri date, Islamic month and year. Approximate, varies by moon sighting.
 
 ## Education calculators
-20. **Marks Percentage Calculator** (`marks-percentage-calculator.html`) — obtained/total, BISE grade + division. Example: 850/1100 = 77.27%, Grade A, 1st Division.
-21. **CGPA Calculator Pakistan** (`cgpa-calculator.html`) — HEC 4.0 scale, per-course GPA, NUST/FAST note.
-22. **University Aggregate Calculator Pakistan** (`university-aggregate-calculator.html`) — MDCAT, NUMS, NUST, UET ECAT, FAST, COMSATS, GIKI, PIEAS with official weightage, reverse calculator and custom weights. 2026-27.
-23. **Age Calculator** (`age-calculator.html`) — years/months/days, total days lived, days to next birthday. For CNIC, CSS and school admission checks.
-24. **Number to Words in Rupees** (`number-to-words.html`) — lakh/crore words, up to 99 crore. Example: 125,000 → One Lakh Twenty-Five Thousand Rupees Only.
+21. **Marks Percentage Calculator** (`marks-percentage-calculator.html`) — obtained/total, BISE grade + division. Example: 850/1100 = 77.27%, Grade A, 1st Division.
+22. **CGPA Calculator Pakistan** (`cgpa-calculator.html`) — HEC 4.0 scale, per-course GPA, NUST/FAST note.
+23. **University Aggregate Calculator Pakistan** (`university-aggregate-calculator.html`) — MDCAT, NUMS, NUST, UET ECAT, FAST, COMSATS, GIKI, PIEAS with official weightage, reverse calculator and custom weights. 2026-27.
+24. **Age Calculator** (`age-calculator.html`) — years/months/days, total days lived, days to next birthday. For CNIC, CSS and school admission checks.
+25. **Number to Words in Rupees** (`number-to-words.html`) — lakh/crore words, up to 99 crore. Example: 125,000 → One Lakh Twenty-Five Thousand Rupees Only.
 
 ## Text tools
-25. **English to Urdu Translator** (`english-to-urdu.html`) — free MyMemory API, plus a built-in dictionary of 200+ common words as offline fallback. Copy button + Roman Urdu hint.
-26. **Roman Urdu to Urdu Converter** (`roman-urdu-to-urdu.html`) — type Roman Urdu, get Urdu script instantly, live conversion, copy button, common words table.
-27. **Urdu Keyboard Online** (`urdu-keyboard.html`) — live Roman-to-Urdu phonetic conversion + on-screen Urdu keyboard. Works offline.
-28. **Word Counter** (`word-counter.html`) — words, characters, sentences, paragraphs, reading time, most common words.
-29. **Case Converter** (`case-converter.html`) — UPPER, lower, Title Case, Sentence case, live.
+26. **English to Urdu Translator** (`english-to-urdu.html`) — free MyMemory API, plus a built-in dictionary of 200+ common words as offline fallback. Copy button + Roman Urdu hint.
+27. **Roman Urdu to Urdu Converter** (`roman-urdu-to-urdu.html`) — type Roman Urdu, get Urdu script instantly, live conversion, copy button, common words table.
+28. **Urdu Keyboard Online** (`urdu-keyboard.html`) — live Roman-to-Urdu phonetic conversion + on-screen Urdu keyboard. Works offline.
+29. **Word Counter** (`word-counter.html`) — words, characters, sentences, paragraphs, reading time, most common words.
+30. **Case Converter** (`case-converter.html`) — UPPER, lower, Title Case, Sentence case, live.
 
 ## Image tools
-30. **Image Compressor** (`image-compressor.html`) — JPG/PNG via canvas, quality slider, before/after size, download. Fully offline.
-31. **Compress Image to 100KB** (`compress-image-to-100kb.html`) — binary-search quality 5–95 then downscale, presets 20/50/100/200KB.
-32. **Compress Image to 50KB** (`compress-image-to-50kb.html`) — same engine, for BISE, HEC and job forms.
-33. **Compress Image to 20KB** (`compress-image-to-20kb.html`) — same engine, DGIP/NADRA preset 350×467 px, max 20KB.
-34. **Image Resizer** (`image-resizer.html`) — resize by pixels or percent, crop, convert PNG to JPG. For forms and job portals. No upload.
-35. **JPG to PNG Converter** (`jpg-to-png.html`) — JPG → PNG via canvas, download. Fully offline.
-36. **Passport Size Photo Maker Pakistan** (`passport-photo-maker.html`) — resize to 350×467 px JPG under 20KB for DGIP and NADRA, white background. No upload.
+31. **Image Compressor** (`image-compressor.html`) — JPG/PNG via canvas, quality slider, before/after size, download. Fully offline.
+32. **Compress Image to 100KB** (`compress-image-to-100kb.html`) — binary-search quality 5–95 then downscale, presets 20/50/100/200KB.
+33. **Compress Image to 50KB** (`compress-image-to-50kb.html`) — same engine, for BISE, HEC and job forms.
+34. **Compress Image to 20KB** (`compress-image-to-20kb.html`) — same engine, DGIP/NADRA preset 350×467 px, max 20KB.
+35. **Image Resizer** (`image-resizer.html`) — resize by pixels or percent, crop, convert PNG to JPG. For forms and job portals. No upload.
+36. **JPG to PNG Converter** (`jpg-to-png.html`) — JPG → PNG via canvas, download. Fully offline.
+37. **Passport Size Photo Maker Pakistan** (`passport-photo-maker.html`) — resize to 350×467 px JPG under 20KB for DGIP and NADRA, white background. No upload.
 
 ## PDF tools
-37. **Merge PDF Free Online** (`pdf-merge.html`) — combine multiple PDF files into one, reorder pages, in your browser. No sign-up, no upload, files never leave your device.
-38. **Split PDF Free Online** (`pdf-split.html`) — extract pages by range like 1-3, 5, 8-10 and download a new PDF. No upload.
-39. **Compress PDF Free Online** (`pdf-compress.html`) — reduce PDF file size in your browser. Honest results — no fake promises. No upload.
-40. **PDF to JPG Free Online** (`pdf-to-jpg.html`) — every PDF page becomes a JPG image you can download. No upload.
-41. **JPG to PDF Converter Free Online** (`jpg-to-pdf.html`) — combine multiple JPGs into one A4 PDF, CNIC front and back on one page. No upload, works on mobile.
+38. **Merge PDF Free Online** (`pdf-merge.html`) — combine multiple PDF files into one, reorder pages, in your browser. No sign-up, no upload, files never leave your device.
+39. **Split PDF Free Online** (`pdf-split.html`) — extract pages by range like 1-3, 5, 8-10 and download a new PDF. No upload.
+40. **Compress PDF Free Online** (`pdf-compress.html`) — reduce PDF file size in your browser. Honest results — no fake promises. No upload.
+41. **PDF to JPG Free Online** (`pdf-to-jpg.html`) — every PDF page becomes a JPG image you can download. No upload.
+42. **JPG to PDF Converter Free Online** (`jpg-to-pdf.html`) — combine multiple JPGs into one A4 PDF, CNIC front and back on one page. No upload, works on mobile.
 
 ## Health calculators
-42. **BMI Calculator Pakistan** (`bmi-bmr-calculator.html`) — BMI with South Asian cut-offs, plus BMR by Mifflin-St Jeor and daily calorie needs (TDEE) for lose, maintain or gain weight. For general information only, not medical advice.
+43. **BMI Calculator Pakistan** (`bmi-bmr-calculator.html`) — BMI with South Asian cut-offs, plus BMR by Mifflin-St Jeor and daily calorie needs (TDEE) for lose, maintain or gain weight. For general information only, not medical advice.
 
 ## Generators
-43. **Strong Password Generator** (`password-generator.html`) — length slider, upper/lower/numbers/symbols, strength meter, copy. Uses `crypto.getRandomValues`.
-44. **QR Code Generator** (`qr-code-generator.html`) — free QR code for any text, link or WhatsApp number. Download the QR image, no sign-up, no upload.
-45. **WhatsApp Link Generator Pakistan** (`whatsapp-link-generator.html`) — +92 auto-format, EN/Urdu/Roman Urdu templates, QR via api.qrserver.com.
+44. **Strong Password Generator** (`password-generator.html`) — length slider, upper/lower/numbers/symbols, strength meter, copy. Uses `crypto.getRandomValues`.
+45. **QR Code Generator** (`qr-code-generator.html`) — free QR code for any text, link or WhatsApp number. Download the QR image, no sign-up, no upload.
+46. **WhatsApp Link Generator Pakistan** (`whatsapp-link-generator.html`) — +92 auto-format, EN/Urdu/Roman Urdu templates, QR via api.qrserver.com.
 
 ## Category hubs & guides
 - Hubs (7): `pakistan-calculators.html`, `finance-calculators.html`, `islamic-tools.html`, `health-calculators.html`, `text-tools.html`, `image-tools.html`, `pdf-tools.html`.
@@ -92,19 +93,20 @@ All tools process data in the browser. Nothing is uploaded to a server — excep
 - Currency converter: NBP rates of 11 Dec 2026 (SAR buy 73.19 / sell 74.07; AED buy 74.81 / sell 75.71; GBP buy 354.51 / sell 358.74; EUR buy 295.89 / sell 299.42). Not live.
 - Bijli: NEPRA S.R.O. 279(I)/2026 (12 Feb 2026), GoP applicable rates. FCA Oct 2026 Rs 1.1086, QTA Rs 0.5194 (Sept–Nov 2026).
 - Salary tax: FBR Tax Year 2026-27.
+- Freelancer tax: Section 154A — 0.25% PSEB-registered IT/IT-enabled exports (Tax Years 2024–2029), 1% any other case; no non-ATL increase (Tenth Schedule Rule 10(ca)). FBR Withholding Tax Rate Card Tax Year 2027 (Finance Act 2026), checked 13 Dec 2026.
 - All rate tools are estimates; the official bill/notice is final.
 
 ## Hosting (free, GitHub Pages)
 Live at https://ahmadlashari55.github.io/pak-free-tools/ (repo `ahmadlashari55/pak-free-tools`, branch `main`, Pages enabled, deploy from branch `main` / `/ (root)`).
-In Google Search Console the property is added and `sitemap.xml` (60 pages) is submitted. Indexing usually takes 2–7 days; ranking for long-tail keywords typically takes 2–4 weeks. No ranking is guaranteed.
+In Google Search Console the property is added and `sitemap.xml` (61 pages) is submitted. Indexing usually takes 2–7 days; ranking for long-tail keywords typically takes 2–4 weeks. No ranking is guaranteed.
 
 ## Files
-- `index.html` — homepage, search + category filters, all 45 tools, FAQ, author box
-- 45 tool pages (one per tool, see above)
+- `index.html` — homepage, search + category filters, all 46 tools, FAQ, author box
+- 46 tool pages (one per tool, see above)
 - 4 info pages (`about.html`, `contact.html`, `privacy.html`, `terms.html`)
 - 7 category hubs + 3 guides (see above)
 - `style.css`, `tools.js` (dictionary + Roman Urdu map + shared calculators + image compression engine), `main.js`
-- `robots.txt`, `sitemap.xml` (60 pages), `.nojekyll`, `favicon.svg`, `og-image.png`
+- `robots.txt`, `sitemap.xml` (61 pages), `.nojekyll`, `favicon.svg`, `og-image.png`
 - `google305306aa413598f1.html` — Google Search Console verification file (do not edit or delete)
 
 ## Run locally
