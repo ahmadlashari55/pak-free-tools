@@ -150,6 +150,8 @@ function romanToUrdu(text){
 /* ---- Shared pure calculators (also used by the new tool pages) ----
    Rates verified 29 Nov 2026. Bijli: NEPRA S.R.O. 279(I)/2026, 12 Feb 2026,
    "GoP applicable" residential table (NOT the higher NEPRA-determined rates).
+   FFCA Rs 2.86 (S.R.O. 2353(I)/2026, 8 Dec 2026) aur QTA Rs 1.1948
+   (S.R.O. 2356(I)/2026, 9 Dec 2026) Dec 2026–Feb 2027 bills par; lifeline exempt.
    Salary tax: FBR Tax Year 2026-27 slabs. All functions are pure so they can
    be tested with node; they touch no DOM. */
 function pftRs(n){ return "Rs " + Math.round(n).toLocaleString("en-PK"); }
@@ -181,7 +183,11 @@ function pftBijliCore(units, cat, kw, fca, qta, fc, nonFiler){
     energy=units*slab.rate; fixedPerKw=slab.fixed;
     breakdown.push({label:units+" units @ Rs "+slab.rate.toFixed(2)+" (unprotected — aik hi slab)",units:units,rate:slab.rate,amount:energy});
   }
-  var fixed=fixedPerKw*kw, fcaAmt=fca*units, qtaAmt=qta*units, fcAmt=fc*units;
+  var fixed=fixedPerKw*kw;
+  /* Lifeline consumers par FFCA, QTA aur FC surcharge nahi lagta
+     (FFCA S.R.O. 2353(I)/2026 aur QTA S.R.O. 2356(I)/2026 ki exemptions) */
+  var exempt=(cat==="lifeline");
+  var fcaAmt=exempt?0:fca*units, qtaAmt=exempt?0:qta*units, fcAmt=exempt?0:fc*units;
   var subtotal=energy+fixed+fcaAmt+qtaAmt+fcAmt;
   var duty=0.015*energy, gst=0.18*subtotal, preTax=subtotal+duty+gst;
   var incomeTax=(nonFiler && preTax>=25000)?0.075*preTax:0;
