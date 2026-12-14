@@ -162,9 +162,13 @@ var PFT_BIJLI_UNPROTECTED=[
  {max:300, rate:33.10, fixed:350},{max:400, rate:36.46, fixed:400},
  {max:500, rate:38.95, fixed:500},{max:600, rate:40.22, fixed:675},
  {max:700, rate:41.85, fixed:675},{max:Infinity, rate:47.20, fixed:675}];
-function pftBijliCore(units, cat, kw, fca, qta, fc, nonFiler){
+function pftBijliCore(units, cat, kw, fca, qta, fc, nonFiler, dutyRate){
   units=Math.max(0, Math.floor(+units||0)); kw=Math.max(0,+kw||0);
   fca=+fca||0; qta=+qta||0; fc=+fc||0;
+  /* Electricity duty provincial hai: K-Electric domestic 1.5% (ke.com.pk tariff page);
+     Punjab DISCOs par domestic duty collection Jul 2025 se band report hui hai.
+     dutyRate na diya jaye to purana behaviour (1.5%) barqarar rehta hai. */
+  dutyRate=(dutyRate===undefined||dutyRate===null)?0.015:Math.max(0,+dutyRate||0);
   var warning="";
   if(cat==="protected" && units>200){ warning="Protected sirf 200 units tak hota hai (pichle 6 mahine me har mahine 200 ya kam). "+units+" units par aap unprotected hissab me aate hain."; cat="unprotected"; }
   if(cat==="lifeline" && units>100){ warning="Lifeline sirf 100 units tak hota hai. "+units+" units par aap unprotected hissab me aate hain."; cat="unprotected"; }
@@ -189,17 +193,17 @@ function pftBijliCore(units, cat, kw, fca, qta, fc, nonFiler){
   var exempt=(cat==="lifeline");
   var fcaAmt=exempt?0:fca*units, qtaAmt=exempt?0:qta*units, fcAmt=exempt?0:fc*units;
   var subtotal=energy+fixed+fcaAmt+qtaAmt+fcAmt;
-  var duty=0.015*energy, gst=0.18*subtotal, preTax=subtotal+duty+gst;
+  var duty=dutyRate*energy, gst=0.18*subtotal, preTax=subtotal+duty+gst;
   var incomeTax=(nonFiler && preTax>=25000)?0.075*preTax:0;
   var total=preTax+incomeTax;
   return {units:units, cat:cat, kw:kw, energy:energy, fixedCharge:fixed, fixedPerKw:fixedPerKw,
-    fcaAmt:fcaAmt, qtaAmt:qtaAmt, fcAmt:fcAmt, subtotal:subtotal, duty:duty, gst:gst,
+    fcaAmt:fcaAmt, qtaAmt:qtaAmt, fcAmt:fcAmt, subtotal:subtotal, duty:duty, dutyRate:dutyRate, gst:gst,
     preTax:preTax, incomeTax:incomeTax, total:total, perUnit:units?total/units:0,
     breakdown:breakdown, warning:warning};
 }
-function pftBijli(units, cat, kw, fca, qta, fc, nonFiler){
-  var r=pftBijliCore(units, cat, kw, fca, qta, fc, nonFiler);
-  var next=pftBijliCore(units+1, cat, kw, fca, qta, fc, nonFiler);
+function pftBijli(units, cat, kw, fca, qta, fc, nonFiler, dutyRate){
+  var r=pftBijliCore(units, cat, kw, fca, qta, fc, nonFiler, dutyRate);
+  var next=pftBijliCore(units+1, cat, kw, fca, qta, fc, nonFiler, dutyRate);
   r.marginal=next.total-r.total; r.nextTotal=next.total;
   return r;
 }
