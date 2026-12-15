@@ -1,12 +1,12 @@
 # Pak Free Tools
 
-> Pak Free Tools is a free collection of 49 browser-based tools made for people in Pakistan. It covers household bills, salary, freelancer and property tax, gold and currency conversion, Islamic tools, education calculators, PDF and image utilities, and Urdu text tools. No account or download is needed, and most tools process information locally in the browser.
+> Pak Free Tools is a free collection of 50 browser-based tools made for people in Pakistan. It covers household bills, salary, freelancer and property tax, gold and currency conversion, Islamic tools, education calculators, PDF and image utilities, and Urdu text tools. No account or download is needed, and most tools process information locally in the browser.
 
 Rate-based pages show dated snapshots and identify their sources on the page. Results are estimates for planning; the relevant official bill, notice, bank, dealer, or authority remains final. The English-to-Urdu translator sends text to a free translation service, and the WhatsApp QR feature uses an external QR image service; other tools are designed to run in the browser.
 
 ## Start Here
 
-- [Pak Free Tools home](https://ahmadlashari55.github.io/pak-free-tools/): Overview and search-friendly index of all 49 free tools for Pakistan.
+- [Pak Free Tools home](https://ahmadlashari55.github.io/pak-free-tools/): Overview and search-friendly index of all 50 free tools for Pakistan.
 - [Pakistan calculators](https://ahmadlashari55.github.io/pak-free-tools/pakistan-calculators.html): Hub for Pakistan-specific bill, tax, currency, education, and everyday calculators.
 - [Finance calculators](https://ahmadlashari55.github.io/pak-free-tools/finance-calculators.html): Hub for tax, gold, loans, savings, fuel, and other money calculators.
 - [Islamic tools](https://ahmadlashari55.github.io/pak-free-tools/islamic-tools.html): Hub for prayer times, Zakat, and Hijri date tools.
@@ -24,6 +24,7 @@ Rate-based pages show dated snapshots and identify their sources on the page. Re
 - [Salary Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/salary-tax-calculator.html): Calculates Pakistani salary income tax, monthly deduction, and take-home pay using the slabs shown on the page.
 - [Filer vs Non-Filer Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/filer-vs-non-filer-tax-calculator.html): Compares selected filer and non-filer tax amounts for bank profit and property transactions.
 - [Freelancer Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/freelancer-tax-calculator.html): Calculates Section 154A tax on foreign freelance income in Pakistan — 0.25% with PSEB registration, 1% without — with filer vs non-filer and business-slab comparison.
+- [Freelancer Payout Calculator](https://ahmadlashari55.github.io/pak-free-tools/freelancer-payout-calculator.html): Compares Payoneer, Wise and bank transfer payouts in Pakistan — fees, Section 154A tax (0.25% PSEB / 1%) and final PKR received at a dated, editable exchange rate.
 - [Gold Price Calculator](https://ahmadlashari55.github.io/pak-free-tools/gold-price-calculator.html): Converts the gold rate shown on the page into prices per tola, gram, masha, and ratti for common karats, with resale adjustment.
 - [USD to PKR Converter](https://ahmadlashari55.github.io/pak-free-tools/usd-to-pkr.html): Converts US dollars and Pakistani rupees using dated reference rates shown on the page, with editable rates.
 - [Currency Converter](https://ahmadlashari55.github.io/pak-free-tools/currency-converter.html): Converts Saudi riyal, UAE dirham, British pound, and euro amounts to Pakistani rupees using dated rates shown on the page.
