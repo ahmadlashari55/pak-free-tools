@@ -4,9 +4,9 @@ Live: https://ahmadlashari55.github.io/pak-free-tools/
 
 ![Pak Free Tools](og-image.png)
 
-50 free, client-side tools — no backend, no API key, no sign-up, no database.
+53 free, client-side tools — no backend, no API key, no sign-up, no database.
 One page per tool for SEO (keyword in URL / title / H1, guide + FAQs per page).
-65 pages in total: homepage + 50 tool pages + 4 info pages + 7 category hubs + 3 guides.
+68 pages in total: homepage + 53 tool pages + 4 info pages + 7 category hubs + 3 guides.
 
 ## Screenshots
 
@@ -17,7 +17,7 @@ One page per tool for SEO (keyword in URL / title / H1, guide + FAQs per page).
 ![Salary Tax Calculator](screenshots/salary-tax-calculator.png)
 
 ## Pakistan calculators & finance
-1. **Bijli Bill Calculator Pakistan** (`bijli-bill-calculator.html`) — NEPRA S.R.O. 279(I)/2026 slabs (lifeline / protected / unprotected), FFCA Rs 2.86 + QTA Rs 1.1948 (Dec 2026–Feb 2027), FC surcharge Rs 3.23, electricity-duty toggle (KE 1.5% default on; Punjab DISCOs 0%), GST 18%, non-filer tax 7.5% ≥ Rs 25,000, itemised bill. Estimate only — your DISCO bill is final. Verified example: 300 units unprotected = Rs 14,858 with duty 1.5% (Rs 49.53/unit, +1 unit = +Rs 1,316), Rs 14,709 with duty off. Per-DISCO pages (same engine): `lesco-bill-calculator.html`, `iesco-bill-calculator.html`, `k-electric-bill-calculator.html`.
+1. **Bijli Bill Calculator Pakistan** (`bijli-bill-calculator.html`) — NEPRA S.R.O. 279(I)/2026 slabs (lifeline / protected / unprotected), FFCA Rs 2.86 + QTA Rs 1.1948 (Dec 2026–Feb 2027), FC surcharge Rs 3.23, electricity-duty toggle (KE 1.5% default on; Punjab DISCOs 0%), GST 18%, non-filer tax 7.5% ≥ Rs 25,000, itemised bill. Estimate only — your DISCO bill is final. Verified example: 300 units unprotected = Rs 14,858 with duty 1.5% (Rs 49.53/unit, +1 unit = +Rs 1,316), Rs 14,709 with duty off. Per-DISCO pages (same engine): `lesco-bill-calculator.html`, `iesco-bill-calculator.html`, `k-electric-bill-calculator.html`, `mepco-bill-calculator.html`, `fesco-bill-calculator.html`, `gepco-bill-calculator.html`.
 2. **Salary Tax Calculator Pakistan 2026-27** (`salary-tax-calculator.html`) — FBR slabs 0% to 600k, 1% to 1.2M, 11% to 2.2M, 20% to 3.2M, 25% to 4.1M, 29% to 5.6M, 32% to 7M, 35% above. Slab-by-slab breakdown, monthly + annual. Estimate only.
 3. **Zakat Calculator Pakistan** (`zakat-calculator.html`) — 2.5% Zakat on cash, gold, silver and business assets in Rs, minus debts, with Nisab. Estimate only, not a fatwa.
 4. **USD to PKR** (`usd-to-pkr.html`) — dated snapshot rates (interbank Rs 276.25, 14 Dec 2026 / open-market Rs 280.50 selling, 7 Dec 2026), editable, NOT live. Estimate only.
@@ -99,15 +99,15 @@ All tools process data in the browser. Nothing is uploaded to a server — excep
 
 ## Hosting (free, GitHub Pages)
 Live at https://ahmadlashari55.github.io/pak-free-tools/ (repo `ahmadlashari55/pak-free-tools`, branch `main`, Pages enabled, deploy from branch `main` / `/ (root)`).
-In Google Search Console the property is added and `sitemap.xml` (65 pages) is submitted. Indexing usually takes 2–7 days; ranking for long-tail keywords typically takes 2–4 weeks. No ranking is guaranteed.
+In Google Search Console the property is added and `sitemap.xml` (68 pages) is submitted. Indexing usually takes 2–7 days; ranking for long-tail keywords typically takes 2–4 weeks. No ranking is guaranteed.
 
 ## Files
-- `index.html` — homepage, search + category filters, all 50 tools, FAQ, author box
+- `index.html` — homepage, search + category filters, all 53 tools, FAQ, author box
 - 50 tool pages (one per tool, see above)
 - 4 info pages (`about.html`, `contact.html`, `privacy.html`, `terms.html`)
 - 7 category hubs + 3 guides (see above)
 - `style.css`, `tools.js` (dictionary + Roman Urdu map + shared calculators + image compression engine), `main.js`
-- `robots.txt`, `sitemap.xml` (65 pages), `.nojekyll`, `favicon.svg`, `og-image.png`
+- `robots.txt`, `sitemap.xml` (68 pages), `.nojekyll`, `favicon.svg`, `og-image.png`
 - `google305306aa413598f1.html` — Google Search Console verification file (do not edit or delete)
 
 ## Run locally

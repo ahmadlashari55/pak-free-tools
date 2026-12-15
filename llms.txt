@@ -6,7 +6,7 @@ Rate-based pages show dated snapshots and identify their sources on the page. Re
 
 ## Start Here
 
-- [Pak Free Tools home](https://ahmadlashari55.github.io/pak-free-tools/): Overview and search-friendly index of all 50 free tools for Pakistan.
+- [Pak Free Tools home](https://ahmadlashari55.github.io/pak-free-tools/): Overview and search-friendly index of all 53 free tools for Pakistan.
 - [Pakistan calculators](https://ahmadlashari55.github.io/pak-free-tools/pakistan-calculators.html): Hub for Pakistan-specific bill, tax, currency, education, and everyday calculators.
 - [Finance calculators](https://ahmadlashari55.github.io/pak-free-tools/finance-calculators.html): Hub for tax, gold, loans, savings, fuel, and other money calculators.
 - [Islamic tools](https://ahmadlashari55.github.io/pak-free-tools/islamic-tools.html): Hub for prayer times, Zakat, and Hijri date tools.
@@ -17,9 +17,12 @@ Rate-based pages show dated snapshots and identify their sources on the page. Re
 ## Bills, Tax, and Money
 
 - [Bijli Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/bijli-bill-calculator.html): Estimates an electricity bill in Pakistan from units, consumer category, load, slab rates, surcharges, duty, and tax.
-- [LESCO Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/lesco-bill-calculator.html): Estimates a LESCO (Lahore) electricity bill with NEPRA 2026 slabs, Dec 2026–Feb 2027 FFCA Rs 2.86 and QTA Rs 1.1948, duty toggle, and official duplicate-bill steps. 300 units = Rs 14,709.
+- [LESCO Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/lesco-bill-calculator.html): Estimates a LESCO (Lahore) electricity bill with NEPRA 2026 slabs, Dec 2026–Feb 2027 FFCA Rs 2.86 and QTA Rs 1.1948, duty toggle, and official duplicate-bill steps. 300 units = Rs 14,858.
 - [IESCO Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/iesco-bill-calculator.html): Estimates an IESCO (Islamabad/Rawalpindi) electricity bill with NEPRA 2026 slabs, Dec 2026–Feb 2027 FFCA Rs 2.86 and QTA Rs 1.1948, duty toggle, and official duplicate-bill steps. 300 units = Rs 14,709.
 - [K-Electric Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/k-electric-bill-calculator.html): Estimates a K-Electric (Karachi) bill with NEPRA 2026 slabs, Dec 2026–Feb 2027 FFCA Rs 2.86 and QTA Rs 1.1948, 1.5% electricity duty, KE duplicate-bill steps and ToU peak hours. 300 units = Rs 14,858.
+- [MEPCO Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/mepco-bill-calculator.html): Estimates a MEPCO (Multan / South Punjab) electricity bill with NEPRA 2026 slabs, Dec 2026–Feb 2027 FFCA Rs 2.86 and QTA Rs 1.1948, duty toggle, and official PITC duplicate-bill steps. 300 units = Rs 14,709.
+- [FESCO Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/fesco-bill-calculator.html): Estimates a FESCO (Faisalabad / Central Punjab) electricity bill with NEPRA 2026 slabs, Dec 2026–Feb 2027 FFCA Rs 2.86 and QTA Rs 1.1948, duty toggle, and official PITC duplicate-bill steps. 300 units = Rs 14,709.
+- [GEPCO Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/gepco-bill-calculator.html): Estimates a GEPCO (Gujranwala / Sialkot) electricity bill with NEPRA 2026 slabs, Dec 2026–Feb 2027 FFCA Rs 2.86 and QTA Rs 1.1948, duty toggle, and official PITC duplicate-bill steps. 300 units = Rs 14,709.
 - [Gas Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/gas-bill-calculator.html): Estimates an SNGPL or SSGC gas bill from entered units and bill rate.
 - [Salary Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/salary-tax-calculator.html): Calculates Pakistani salary income tax, monthly deduction, and take-home pay using the slabs shown on the page.
 - [Filer vs Non-Filer Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/filer-vs-non-filer-tax-calculator.html): Compares selected filer and non-filer tax amounts for bank profit and property transactions.
