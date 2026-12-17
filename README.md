@@ -2,6 +2,15 @@
 
 Live: https://ahmadlashari55.github.io/pak-free-tools/
 
+Popular calculators:
+
+- [Bijli Bill Calculator](https://ahmadlashari55.github.io/pak-free-tools/bijli-bill-calculator.html) — LESCO, IESCO, MEPCO, FESCO, GEPCO and K-Electric pages included
+- [Freelancer Tax Calculator](https://ahmadlashari55.github.io/pak-free-tools/freelancer-tax-calculator.html) — Section 154A: 0.25% with PSEB, 1% without
+- [Freelancer Payout Calculator](https://ahmadlashari55.github.io/pak-free-tools/freelancer-payout-calculator.html) — Payoneer vs Wise vs bank, final PKR after fees and tax
+- [Gold Price Calculator](https://ahmadlashari55.github.io/pak-free-tools/gold-price-calculator.html) — per tola, gram, masha and ratti
+- [Petrol Price in Pakistan](https://ahmadlashari55.github.io/pak-free-tools/petrol-price-pakistan.html) — OGRA rates
+- [USD to PKR](https://ahmadlashari55.github.io/pak-free-tools/usd-to-pkr.html) — SBP interbank and open-market rates
+
 ![Pak Free Tools](og-image.png)
 
 53 free, client-side tools — no backend, no API key, no sign-up, no database.
