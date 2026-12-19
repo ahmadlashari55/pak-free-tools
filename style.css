@@ -107,3 +107,4 @@ table.bill tr.total-row td{font-weight:800;background:#f0fdf4;color:var(--dark)}
 .course-row select{flex:1;min-width:100px}
 .big-num{font-size:30px;font-weight:800;color:var(--dark)}
 @media(max-width:640px){.kv{grid-template-columns:1fr 1fr}table.bill{font-size:14px}}
+.short-answer{background:#f0fdf4;border:1px solid #bbf7d0;border-left:4px solid var(--green);border-radius:10px;padding:12px 14px;margin:0 0 16px}
